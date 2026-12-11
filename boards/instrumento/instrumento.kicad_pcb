@@ -13225,19 +13225,6 @@
 				)
 			)
 		)
-		(property "MPN" "DSHP-02-R"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "11ce3317-4114-4eb2-9db3-07e46efe25ec")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "Manufacturer" "USAKRO"
 			(at 0 0 0)
 			(unlocked yes)
