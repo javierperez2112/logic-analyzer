@@ -9266,6 +9266,17 @@
 			(uuid "864ad45f-e4a1-43e3-9dae-193b27e4858a")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/instrumento.3dshapes/TestPoint_Pad_D1.5mm.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
@@ -12541,6 +12552,17 @@
 			(uuid "dce4cb55-1ca2-41d9-9451-97f12e720fa0")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/instrumento.3dshapes/TestPoint_Pad_D1.5mm.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
@@ -15581,6 +15603,17 @@
 			(uuid "b00ae208-1689-45f2-956a-890aa4a5731d")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/instrumento.3dshapes/TestPoint_Pad_D1.5mm.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
@@ -25079,6 +25112,17 @@
 			(uuid "19d9a18e-131a-4d5d-8b2e-65db80a3f01c")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/instrumento.3dshapes/TestPoint_Pad_D1.5mm.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
@@ -25948,6 +25992,17 @@
 			(uuid "22eb723b-a87f-45eb-b39e-2406fd6a8ab0")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/instrumento.3dshapes/TestPoint_Pad_D1.5mm.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
@@ -37451,6 +37506,17 @@
 			(uuid "4971c915-e904-4409-8a07-fe9dc93e29ae")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/instrumento.3dshapes/TestPoint_Pad_D1.5mm.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
@@ -42798,6 +42864,17 @@
 			(uuid "7d31008e-68ea-4526-9c4a-39955858bd15")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/instrumento.3dshapes/TestPoint_Pad_D1.5mm.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
@@ -46063,6 +46140,17 @@
 			(uuid "09550cf5-5792-4516-b70e-c5f22017fa2f")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/instrumento.3dshapes/TestPoint_Pad_D1.5mm.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_1206_3216Metric"
 		(layer "F.Cu")
@@ -51210,6 +51298,17 @@
 			(uuid "c3e00cc0-03b4-4ada-878d-71d644989189")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/instrumento.3dshapes/TestPoint_Pad_D1.5mm.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
@@ -54822,6 +54921,17 @@
 			(uuid "73b1e873-9723-4900-b953-3c23e6ccbb3f")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/instrumento.3dshapes/TestPoint_Pad_D1.5mm.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
