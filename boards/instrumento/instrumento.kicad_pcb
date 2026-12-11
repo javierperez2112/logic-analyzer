@@ -4623,14 +4623,14 @@
 		(layer "F.Cu")
 		(uuid "14f4a26d-6765-4e96-993a-ffe893866937")
 		(transform
-			(translate 95 64.25)
-			(rotate 0)
+			(translate 52 55)
+			(rotate 90)
 			(scale 1 1)
 		)
 		(descr "SMD Tactile Switch, http://www.helloxkb.com/public/images/pdf/TS-1187A-X-X-X.pdf")
 		(tags "SPST Tactile Switch")
 		(property "Reference" "SW301"
-			(at 5.825 0 0)
+			(at -9.25 48.825 90)
 			(layer "F.Fab")
 			(uuid "a3830326-639a-456b-aaa1-a9487d1a25de")
 			(effects
@@ -4641,7 +4641,7 @@
 			)
 		)
 		(property "Value" "BOOTSEL"
-			(at 0 0 0)
+			(at -9.25 43 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "b090ad8d-b287-4a38-b146-df2d59155c17")
@@ -4653,7 +4653,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at -9.25 43 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a837d5c4-faf3-4c03-9681-72c63348e2f2")
@@ -4664,7 +4664,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at -9.25 43 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "95c4c4e0-8f02-4f7b-8ee8-3c1871110ce4")
@@ -4675,11 +4675,11 @@
 			)
 		)
 		(property "MPN" "TS-1187A-B-A-B"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "86119c97-d458-460b-bcfa-25f8b20b3283")
+			(uuid "21807987-a895-4ba3-a935-58eb310c7748")
 			(effects
 				(font
 					(size 1 1)
@@ -4688,11 +4688,11 @@
 			)
 		)
 		(property "Manufacturer" "XKB Connection"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "23f6d650-c238-40a9-a5a1-e1b017d282cb")
+			(uuid "9829b818-faed-49d8-8f0e-bae57fab1a18")
 			(effects
 				(font
 					(size 1 1)
@@ -4701,11 +4701,11 @@
 			)
 		)
 		(property "LCSC" "C318884"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5e148b9f-fa7c-47ee-b308-468bd60206b7")
+			(uuid "12b9f944-029b-4456-9665-f31cfeb054ec")
 			(effects
 				(font
 					(size 1 1)
@@ -5085,7 +5085,7 @@
 			(uuid "858e564b-c1bd-4b75-82cd-3cabdb407afc")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 -3.75 0)
+			(at 0 -3.75 90)
 			(layer "F.Fab")
 			(uuid "5d2835cc-3e8d-4f5e-bbd3-56df3cdbaf52")
 			(effects
@@ -5096,28 +5096,28 @@
 			)
 		)
 		(pad "1" smd rect
-			(at -3 -1.875)
+			(at -3 -1.875 90)
 			(size 1 0.75)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(R307-Pad2)")
 			(uuid "cee0fdb1-1caa-4060-8e80-4c0c15811478")
 		)
 		(pad "1" smd rect
-			(at 3 -1.875)
+			(at 3 -1.875 90)
 			(size 1 0.75)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(R307-Pad2)")
 			(uuid "f8b23222-2831-4234-82b0-a0d2db50c853")
 		)
 		(pad "2" smd rect
-			(at -3 1.875)
+			(at -3 1.875 90)
 			(size 1 0.75)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
 			(uuid "8f9dc01c-4382-416f-a01e-22b615ecf3f9")
 		)
 		(pad "2" smd rect
-			(at 3 1.875)
+			(at 3 1.875 90)
 			(size 1 0.75)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
@@ -24221,32 +24221,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "TYPE-C-31-M-12"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "c75de70a-5b2f-413e-8d71-2880af601948")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "Korean Hroparts Elec"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "7e1a30f6-899a-43b8-b91c-df924634b732")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
 				)
 			)
 		)
