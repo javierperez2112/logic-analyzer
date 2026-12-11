@@ -1,6 +1,6 @@
 # Instrumento USB: especificaciones
 
-Última actualización: 11/12/2026 · Estado: esquemático en curso (rev A).
+Última actualización: 11/12/2026 · Estado: esquemático terminado (rev A, ERC sin errores); falta el layout.
 
 Qué puede hacer el equipo, visto desde afuera. El detalle de diseño (piezas, pines, valores) está en `boards/instrumento/DISENO.md`, y el del firmware en `extra/arquitectura_firmware.md`. Todo sale de hojas de datos y cálculos: todavía no se simuló ni se midió nada.
 
