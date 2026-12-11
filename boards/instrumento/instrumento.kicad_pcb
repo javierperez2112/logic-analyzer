@@ -22245,7 +22245,7 @@
 		(layer "F.Cu")
 		(uuid "586d4ac3-03b6-4808-928b-081e12557a05")
 		(transform
-			(translate 50.25 88.9)
+			(translate 53.5 85.75)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -22293,6 +22293,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "aac457e7-1b8a-4116-a949-0dd4f4c13ec6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -55168,7 +55181,7 @@
 		(layer "F.Cu")
 		(uuid "ea9f313b-8888-45ba-b250-55ca1a2b8d58")
 		(transform
-			(translate 54 72.5)
+			(translate 55.5 72.5)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -55216,6 +55229,18 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "package/gullwing"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "134187eb-ffba-4be9-8c1d-4ecd52a06783")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
