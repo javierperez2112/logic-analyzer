@@ -41,9 +41,9 @@ Qué puede hacer el equipo, visto desde afuera. El detalle de diseño (piezas, p
 | Velocidad de muestreo | 30 MS/s por canal (50 entrelazado); 33,3 MS/s (66,7 entrelazado) con overclock |
 | Resolución | 8 bit |
 | Ancho de banda útil | ~6 MHz en ±2 V, más en los otros rangos (limitado también por la velocidad de muestreo) |
-| Rangos | ±20, ±10, ±5 y ±2 V (atenuador ÷20); ±2, ±1, ±0,5 y ±0,2 V (atenuador ÷2) |
+| Rangos | ±20, ±10, ±5 y ±2 V (atenuador ÷20); ±1,95, ±0,975, ±0,49 y ±0,195 V (atenuador ÷2, que en realidad divide por 1,95; nominal ±2/±1/±0,5/±0,2 V) |
 | Impedancia de entrada | 1 MΩ con ÷20 (sirve para puntas ×10); ~2 MΩ con ÷2 (usar punta ×1) |
-| Acople y atenuador | un DIP switch de 2 posiciones y 50 V por canal, detrás del BNC (se mueve con una punta): 1 = AC/DC (ON = DC), 2 = ÷20/÷2 (ON = ÷20). El micro no lo lee: el modo se indica en el software |
+| Acople y atenuador | un DIP switch de 2 posiciones y 50 V por canal, detrás del BNC (se mueve con una punta): 1 = AC/DC (ON = DC), 2 = ÷20/÷2 (ON = ÷20). El equipo no lee el DIP: el modo de cada canal se elige en el programa, y el factor de cada modo es calibrable y se guarda en el equipo |
 | Profundidad | ~225.000 muestras por canal con los dos; ~450.000 con uno o entrelazado |
 | Trigger | analógico por hardware (comparador, nivel ajustable) o desde el analizador lógico, con la posición exacta en los datos |
 | Conectores | BNC |
