@@ -1,7 +1,7 @@
 """Translate every absolute point of a footprint definition (protobuf) by (dx, dy) nm."""
 POINT_FIELDS = {'position', 'start', 'end', 'center', 'top_left', 'bottom_right', 'mid', 'point',
-                'control1', 'control2'}
-SKIP_TYPES = {'kiapi.board.types.Footprint3DModel'}
+                'control1', 'control2', 'radius_point'}
+SKIP_TYPES = {'kiapi.board.types.Footprint3DModel', 'kiapi.board.types.PadStack'}
 
 
 def translate(msg, dx, dy):

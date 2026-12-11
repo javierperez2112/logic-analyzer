@@ -24,7 +24,15 @@ class Api:
         self.c = KiCadClient('ipc://' + sock, 'instrumento-pcb', os.environ.get('KICAD_API_TOKEN', ''), 20000)
 
     def call(self, cmd, resp):
-        return self.c.send(cmd, M(resp))
+        import time
+        for i in range(120):
+            try:
+                return self.c.send(cmd, M(resp))
+            except Exception as e:
+                if 'task is running' in str(e) and i < 119:
+                    time.sleep(1.0)
+                    continue
+                raise
 
     def board_doc(self, proj_dir, fname='instrumento.kicad_pcb', name='instrumento'):
         d = M('kiapi.common.types.DocumentSpecifier')()
