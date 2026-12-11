@@ -1,0 +1,126 @@
+# instrumento: especificación del esquemático (rev A)
+
+RP2350B con ADC, front-end analógico y DAC externos. Se va a pedir al fab con ensamblado (o los componentes sueltos), así que **todo símbolo lleva el campo `MPN`** con una pieza con stock en el fab.
+
+## Objetivos
+
+| Función | Objetivo |
+|---|---|
+| Analizador lógico | 16 canales, 100 MS/s (PIO hasta 150; más con overclock), 1,8–5 V; los dos bancos de 8 pueden ser salida |
+| Osciloscopio | 2 canales, 8 bit, 35 MS/s; 1 canal a 70 MS/s entrelazado; ±20 / ±10 / ±5 / ±2 V; 1 MΩ |
+| Generador | 1 salida, 8 bit, ±4,5 V, 50 Ω, hasta unos MHz |
+| Extras | trigger analógico por hardware, fuente V+ 1,8 / 2,5 / 3,3 / 4,0 V, USB-C (12 Mbit) |
+
+## Mapa de GPIO (acordado con el firmware; avisar antes de cambiarlo)
+
+| GPIO | Señal |
+|---|---|
+| 0–15 | LA0–LA15 (se puede permutar dentro del grupo para rutear) |
+| 16–23 | ADC1 D2–D9 (en orden) |
+| 24–31 | ADC2 D2–D9 (en orden) |
+| 32–39 | DAC DB0–DB7 (en orden) |
+| 40 | reloj del DAC |
+| 41 | TRIG1 (comparador CH1) |
+| 42, 43 | reloj ADC1, reloj ADC2 |
+| 44, 45 | I2C0 SDA, SCL (pull-up 2,2 kΩ) |
+| 46 | TRIG2 (comparador CH2) |
+| 47 | 0 Ω a un divisor de VREF (100 k / 120 k, montado) o 0 Ω a CS de la PSRAM (DNP) |
+
+## Expansor I2C: TCA9535PWR (dirección 0x20, 3V3)
+
+Al arrancar sus pines son entradas, así que las resistencias fijan el estado seguro.
+
+| Bit | Señal | Resistencia |
+|---|---|---|
+| P00, P01 | CH1_G0, CH1_G1 | 100 k a GND (00 = ±20 V) |
+| P02, P03 | CH2_G0, CH2_G1 | 100 k a GND |
+| P04 | ILV_SEL (1 = ADC2 mira CH1) | 100 k a GND |
+| P05, P06 | VSUP_S0, VSUP_S1 | 100 k a GND |
+| P07 | VSUP_EN | 100 k a GND |
+| P10 | LA_DIR_L (canales 0–7) | 10 k a VIO (entrada) |
+| P11 | LA_OE_L# | 10 k a VIO (deshabilitado) |
+| P12 | LA_DIR_H (canales 8–15) | 10 k a VIO |
+| P13 | LA_OE_H# | 10 k a VIO |
+| P14, P15 | LED de estado, LED de captura | LED + 1 k a GND |
+| P16, P17 | libres (test points) | |
+
+DIR y OE# del 74LVC8T245 se referencian a VCCA (= VIO), por eso van con pull-up a VIO y el expansor solo los baja o los suelta.
+
+## DAC I2C: MCP4728 (dirección 0x60, 3V3A, referencia interna 2,048 V)
+
+A = OFFS1, B = OFFS2, C = THR1, D = THR2. LDAC a GND. 100 nF en cada salida de offset y umbral (1 kΩ en serie antes del capacitor).
+
+## Analizador lógico
+
+Por cada línea: conector → ESD (TPD4E05U06, junto al conector) → 220 Ω → lado A del SN74LVC8T245PWR → lado B → 220 Ω → GPIO. 100 kΩ a GND del lado A. Dos integrados: VCCA = VIO, VCCB = 3V3, desacople en ambos.
+
+- **VIO:** jumper 1×3: 3V3 – VIO – VREF (por defecto 3V3). 100 k de VIO a GND.
+- **Conector J_LA 2×12 (2,54 mm):** 1–8 LA0–LA7; 9, 10 GND; 11–18 LA8–LA15; 19, 20 GND; 21 VREF; 22 V+; 23 +5V; 24 GND. ESD en VREF y V+.
+
+## Canal analógico (igual para CH1 y CH2)
+
+1. BNC KH-BNC50-3511 → jumper AC/DC (100 nF / 100 V en paralelo con un header de 2 pines; con el jumper puesto es DC).
+2. Divisor compensado: R1 = 953 k (o 2 × 475 k) con C1 = 10 pF C0G 100 V en paralelo; R2 = 49,9 k con C2 = 180 pF C0G a GND, más un capacitor DNP en paralelo para ajustar. Atenuación 1/20.
+3. Protección: BAV199 del nodo a +5VA y −5VA.
+4. **OPA2810IDR** (±5VA), mitad A: buffer unitario.
+5. Mitad B: ganancia programable no inversora. Escalera desde la salida a GND: 499 → 249 → 150 → 100 Ω (E96, 1 %).
+6. **CD74HC4051PWR** (VCC = 3V3A, VEE = −5VA, E# y S2 a GND): A0 = salida (×1), A1 = ×2, A2 = ×4, A3 = ×10; común → entrada inversora. S0 = CHx_G0, S1 = CHx_G1.
+7. Desplazador de nivel inversor: **TPH2502** (3V3A), Rin = Rf = 1 k (footprint DNP para Cf), entrada + = OFFSx. `V_ADC = 2·OFFSx − V_PGA`; nominal OFFS = 0,5 V. La señal queda invertida (lo corrige el software).
+8. A ADC1: salida CH1 → 33 Ω → AIN, con 22 pF a GND.
+9. A ADC2: **SN74LVC1G3157** (3V3A) elige entre salida CH2 (ILV_SEL = 0) y salida CH1 (ILV_SEL = 1) → 33 Ω → AIN, con 22 pF. Verificar el pinout del símbolo contra la hoja de datos.
+
+**Trigger:** un TLV3202AIDR (3V3A). Por canal: entrada − = salida del desplazador, entrada + = THRx, salida → TRIGx. La salida es alta cuando la señal de entrada supera el nivel.
+
+**Autocalibración:** header 1×3: CH1 – W1 – CH2 (jumper a un lado o al otro).
+
+## ADC: 2 × MS9280 (SSOP-28)
+
+Modo de 2 V, referencia interna: AIN 0–2 V.
+
+| Pin | Conexión |
+|---|---|
+| AVDD 28 | 3V3A (100 nF + 10 µF) |
+| DRVDD 2 | 3V3 (100 nF) |
+| AVSS 1, DRVSS 14 | GND |
+| MODE 23 | AVDD |
+| REFSENSE 18 | GND |
+| REFTS 21 | VREF 26 |
+| REFBS 25 | GND |
+| VREF 26 | 1 µF + 100 nF a GND |
+| REFTF 22, REFBF 24 | 100 nF + 10 µF entre sí; 100 nF de cada uno a GND |
+| THREE_STATE 16, STBY 17, CLAMP 19, CLAMPIN 20 | GND |
+| CLK 15 | GPIO por 33 Ω |
+| D2–D9 | GPIO. D0, D1 y OTR sin conectar |
+
+## Generador: MS9708 (TSSOP-28)
+
+DB0 (pin 8) = GPIO32 … DB7 (pin 1) = GPIO39. CLOCK = GPIO40 por 33 Ω. SLEEP, REFLO, ACOM, DCOM a GND. REFIO 100 nF a GND. FSADJ 1,91 kΩ a GND (20 mA). COMP1 100 nF a AVDD; COMP2 100 nF a GND. AVDD = 3V3A, DVDD = 3V3. IOUTA e IOUTB con 49,9 Ω a GND.
+
+Salida: OPA2810IDR (±5VA) como amplificador diferencial: IOUTA → 1 k → (+), IOUTB → 1 k → (−); 4,53 k ∥ 3,3 pF de (+) a GND y de (−) a la salida. Salida → 49,9 Ω → BNC W1, con BAV199 a ±5VA del lado del conector. La otra mitad del operacional: (+) a GND, seguidor.
+
+## Alimentación
+
+| Riel | Cómo |
+|---|---|
+| +5V | USB-C → PTC ~0,75 A → ferrite |
+| +3V3 | AP2112K-3.3 desde +5V |
+| +3V3A | segundo AP2112K-3.3 desde +5V |
+| +5VA | ferrite desde +5V |
+| −5VA | LM2776DBVR desde +5V → ferrite |
+| V+ | TLV75801PDBVR desde +5V, EN = VSUP_EN. FB: 22 k arriba, 9,76 k a GND; con 2N7002 se suman en paralelo 16,9 k (S0) y 8,06 k (S1) → 1,8 / 2,5 / 3,3 / 4,0 V |
+
+## RP2350B y USB
+
+Seguir la guía "Hardware design with RP2350" de Raspberry Pi para el QFN80: RP2350B (revisión A3/A4), flash W25Q32JVSSIQ, cristal ABM8-272-T3 con 2 × 15 pF y 1 k en XOUT, inductor AOTA-B201610S3R3-101-T (**respetar la polaridad**), 33 Ω + 4,7 µF en VREG_AVDD, un desacople por pin de alimentación. Botón BOOTSEL (1 k a QSPI_SS), botón RUN, header SWD (SWCLK, GND, SWDIO). PSRAM APS6404L-3SQR-SN **DNP** en el bus QSPI, con 10 k de pull-up en CS.
+
+USB-C TYPE-C-31-M-12: CC1 y CC2 con 5,1 k a GND, USBLC6-2SC6, 27 Ω en serie en D+ y D−.
+
+Test points: GND, +5V, +3V3, +3V3A, ±5VA, DVDD, V+, las dos entradas de ADC. LED de encendido en +3V3.
+
+## Fuera de esta revisión
+
+Acople AC/DC por software, aislación, USB de alta velocidad, layout (después del esquemático: 4 capas).
+
+## Costo estimado de componentes
+
+USD 30–35 por unidad (sin PCB, envío ni impuestos).
