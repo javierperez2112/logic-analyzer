@@ -2,7 +2,7 @@
 
 Instrumento de medición accesible que se conecta a la PC por USB, en la línea de un Analog Discovery de Digilent. Está basado en un RP2350B y tiene ADC, front-end analógico y DAC externos. Es una sola placa, sin carcasa.
 
-**Estado (rev A):** esquemático terminado; placa en curso; firmware y biblioteca de PC escritos pero **sin probar en hardware**. Nada se fabricó todavía.
+**Estado (rev A):** esquemático terminado; placa de 100 × 90 mm con todas las piezas ubicadas por bloques funcionales (sin pistas todavía); firmware y biblioteca de PC escritos pero **sin probar en hardware**. Nada se fabricó todavía.
 
 ## Qué hace
 
@@ -43,7 +43,7 @@ Para grabar el firmware: mantener BOOTSEL al conectar y copiar el `.uf2` a la un
 
 ## Pendiente
 
-- Layout y ruteo de la placa (4 capas, máximo 100 × 100 mm).
+- Ruteo de la placa (4 capas, máximo 100 × 100 mm); la ubicación ya está hecha (ver DISENO.md).
 - Interfaz gráfica de PC.
 - Fabricar, probar y medir.
 - VID/PID de USB propio (hoy usa el de prueba de pid.codes).
