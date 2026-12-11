@@ -22321,19 +22321,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "b474d792-a8cd-456e-8f5d-4e956bfc3550")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "0603WAF1692T5E"
 			(at 0 0 0)
 			(unlocked yes)
@@ -55250,18 +55237,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "23678e2d-8898-4bd1-a4dc-622ce7f1cb20")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "KiLib_Generator" "package/gullwing"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "3512b185-3d36-4316-9bf9-88839f700769")
 			(effects
 				(font
 					(size 1 1)
