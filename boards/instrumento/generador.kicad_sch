@@ -7169,7 +7169,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_2010_5025Metric"
 			(at 231.14 96.52 90)
 			(hide yes)
 			(show_name no)
@@ -7202,7 +7202,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF499JT5E"
+		(property "MPN" "FRC2010F49R9TS"
 			(at 231.14 96.52 90)
 			(hide yes)
 			(show_name no)
@@ -7213,7 +7213,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+		(property "Manufacturer" "FOJAN"
 			(at 231.14 96.52 90)
 			(hide yes)
 			(show_name no)
@@ -7224,7 +7224,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C23185"
+		(property "LCSC" "C7467405"
 			(at 231.14 96.52 90)
 			(hide yes)
 			(show_name no)

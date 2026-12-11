@@ -11474,7 +11474,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_0603_1608Metric"
+		(property "Footprint" "Inductor_SMD:L_0805_2012Metric"
 			(at 53.34 38.1 90)
 			(hide yes)
 			(show_name no)
@@ -11507,7 +11507,7 @@
 				)
 			)
 		)
-		(property "MPN" "GZ1608D601TF"
+		(property "MPN" "HCB2012KF-601T20"
 			(at 53.34 38.1 90)
 			(hide yes)
 			(show_name no)
@@ -11518,7 +11518,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Sunlord"
+		(property "Manufacturer" "TAI-TECH"
 			(at 53.34 38.1 90)
 			(hide yes)
 			(show_name no)
@@ -11529,7 +11529,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1002"
+		(property "LCSC" "C304329"
 			(at 53.34 38.1 90)
 			(hide yes)
 			(show_name no)
