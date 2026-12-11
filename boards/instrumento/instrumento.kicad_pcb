@@ -49034,14 +49034,14 @@
 		(layer "F.Cu")
 		(uuid "d8d29538-9562-4624-bc2c-d0cd31bf8072")
 		(transform
-			(translate 207.995 7.413)
+			(translate 212.108 8.537)
 			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C301"
-			(at 0 1.505 0)
+			(at -4.113 0.381 0)
 			(layer "F.SilkS")
 			(uuid "49a12a23-2223-4f4e-84e8-288d054e4d70")
 			(effects
@@ -49052,7 +49052,7 @@
 			)
 		)
 		(property "Value" "4.7uF"
-			(at 0 0 0)
+			(at -4.113 -1.124 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "46786359-1392-40bf-a5ee-61f1b85bc14c")
@@ -49064,7 +49064,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at -4.113 -1.124 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "bca63755-0e65-49dc-a972-e845ce841150")
@@ -49075,7 +49075,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at -4.113 -1.124 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "928f503d-8409-4e12-b480-d4144af0fd0e")
@@ -49089,7 +49089,7 @@
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "6e567e5d-41f5-4e6e-9373-40f632146c57")
+			(uuid "861e0051-7d29-42b5-a934-509542242fcf")
 			(effects
 				(font
 					(size 1 1)
@@ -49102,7 +49102,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "df76f1c3-0208-4191-9943-266fbcc76e3e")
+			(uuid "b47ff72f-dd54-4ab5-8eca-b2c112b0c4a3")
 			(effects
 				(font
 					(size 1 1)
@@ -49114,7 +49114,7 @@
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "1a3259c4-485d-413c-9b4e-c1883e6bf579")
+			(uuid "ace817e3-8a0e-4576-b9c6-d5723a88f4fc")
 			(effects
 				(font
 					(size 1 1)
@@ -49127,7 +49127,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "91bf41ed-1fa3-4d4e-94f1-dada9dc8627d")
+			(uuid "056d6533-da89-4d11-a3aa-0dc8776a9f0b")
 			(effects
 				(font
 					(size 1 1)
@@ -49140,7 +49140,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7e9410b7-a161-4ab3-a38a-80c793bbca97")
+			(uuid "064871b9-ff3d-4d81-b26e-8914153d8c18")
 			(effects
 				(font
 					(size 1 1)
