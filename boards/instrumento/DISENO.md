@@ -36,7 +36,7 @@ Al arrancar sus pines son entradas, así que las resistencias fijan el estado se
 | P02, P03 | CH2_G0, CH2_G1 | 10 k a GND |
 | P04 | ILV_SEL (1 = ADC2 mira CH1) | 10 k a GND |
 | P05, P06 | VSUP_S0, VSUP_S1 | 10 k a GND |
-| P07 | VSUP_EN (a EN del LDO por 10 k; ver "Medición de V+") | 10 k a GND |
+| P07 | VSUP_EN (a EN del LDO por 10 k; ver "Medición de V+") | 100 k a GND en el nodo EN (no 10 k: con 10 k en serie dejaría EN en 1,65 V y P17 leería siempre bajo) |
 | P10 | LA_DIR_L (canales 0–7) | 10 k a VIO (entrada) |
 | P11 | LA_OE_L# | 10 k a VIO (deshabilitado) |
 | P12 | LA_DIR_H (canales 8–15) | 10 k a VIO |
@@ -116,7 +116,8 @@ Salida: LMH6643MMX (±5VA) como amplificador diferencial: IOUTA → 1 k → (+),
 - Shunt de 0,2 Ω 1 % 0805 entre la salida del LDO y el pin V+ (lado alto). IN+ del lado del LDO, IN− y VBUS del lado de V+ (lectura de la tensión real). Rango ±81,92 mV → ~410 mA, 12,5 µA por cuenta.
 - La V+ entrega como máximo unos 200 mA: el USB da 500 mA y la placa usa ~300 mA. El LDO limita por su cuenta a ~500 mA o más.
 - Corte por hardware: ALERT (open-drain) va directo al nodo EN del TLV75801. VSUP_EN (P07) llega a ese nodo por 10 k, así que ALERT bajo apaga la V+ aunque el firmware la tenga habilitada. Firmware: alerta por sobrecorriente con latch; el límite se elige por registro. Tiempo estimado ~0,3 ms (dos conversiones de 140 µs).
-- P17 del expansor lee ese mismo nodo.
+- P17 del expansor lee ese mismo nodo (red VSUP_EN_RD). Con 10 k en serie y 100 k a GND, el nodo queda en ~3,0 V con VSUP_EN alto (VIH del XL9535 = 0,7·VCC = 2,31 V) y por debajo de 0,1 V con ALERT activo.
+- Capacitor de 1 µF en la salida del LDO (antes del shunt) y 1 µF en V+ (después).
 
 ## RP2350B y USB
 

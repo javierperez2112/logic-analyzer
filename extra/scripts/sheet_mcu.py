@@ -282,10 +282,10 @@ def exp_block(sh, x0, y0):
     decap(sh, 'C100n', v[0] + 7.62, v[1] - 2.54)
     pin_gnd(sh, u, '12')
     # I2C pull-ups
-    xs = x0 + 12.7
+    xs = x0 + 5.08
     for i, net in enumerate(('I2C_SDA', 'I2C_SCL')):
-        x = xs + i * 12.7
-        r = two(sh, 'R2k2', (x, y0 + 15.24), 'D', side='L')
+        x = xs + i * 10.16
+        r = two(sh, 'R2k2', (x, y0 + 15.24), 'D', side='R')
         pwr(sh, '+3V3', (x, y0 + 15.24))
         sh.wire(r[2], (x, y0 + 25.4))
         sh.label(net, (x, y0 + 25.4), 'D', 'global')

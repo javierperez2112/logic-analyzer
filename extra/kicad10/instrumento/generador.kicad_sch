@@ -4203,7 +4203,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_2010_5025Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 231.14 96.52 90)
 			(hide yes)
 			(show_name no)
@@ -4236,7 +4236,7 @@
 				)
 			)
 		)
-		(property "MPN" "FRC2010F49R9TS"
+		(property "MPN" "0603WAF499JT5E"
 			(at 231.14 96.52 90)
 			(hide yes)
 			(show_name no)
@@ -4247,7 +4247,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "FOJAN"
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
 			(at 231.14 96.52 90)
 			(hide yes)
 			(show_name no)
@@ -4258,7 +4258,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C7467405"
+		(property "LCSC" "C23185"
 			(at 231.14 96.52 90)
 			(hide yes)
 			(show_name no)
@@ -4734,22 +4734,22 @@
 			(uuid "721187be-7803-579a-abc2-8f59bb31504f")
 		)
 		(pin "1"
-			(uuid "ada48bd1-6b20-48e9-9770-0e98b7dc9547")
+			(uuid "5a256a85-b044-4d7f-baae-2ba19eb3d9f2")
 		)
 		(pin "2"
-			(uuid "5e400933-9abc-4f5e-89dc-b1841ac805c4")
+			(uuid "4a4df64c-4f3b-4d59-87c1-de2a8e030e23")
 		)
 		(pin "3"
-			(uuid "d693db8a-e0ca-460c-99f8-2977000cbc7c")
+			(uuid "1db165c9-5602-47b8-8dca-8f3f47d66310")
 		)
 		(pin "5"
-			(uuid "24fdc8c2-0675-4d27-9294-56e4bc8a683f")
+			(uuid "22c86533-1c85-4079-a7b1-1d950734b240")
 		)
 		(pin "6"
-			(uuid "419c4f0f-c51e-4577-8310-0f2e3520f4d9")
+			(uuid "86f6f876-d486-4356-bbe5-b8819a81226b")
 		)
 		(pin "7"
-			(uuid "b9acbfa3-b9fe-49e2-bbb8-56da297fb065")
+			(uuid "e0b70f81-a1c1-46f0-bbe6-1a739e7a28dc")
 		)
 		(instances
 			(project "instrumento"
@@ -6933,19 +6933,19 @@
 			(uuid "f93f3364-9e8d-56f8-9699-8d478780c874")
 		)
 		(pin "5"
-			(uuid "d49b9e6c-d3b0-4c8f-aafc-42331224909a")
+			(uuid "7612698b-27d2-48c7-a9b9-c24cb48f2677")
 		)
 		(pin "6"
-			(uuid "bf72cb07-419d-44c7-a53f-74e9f77d1cff")
+			(uuid "3b06e7a8-331d-4372-a4db-cc41ca05a7b6")
 		)
 		(pin "7"
-			(uuid "87d7b8f5-b8fa-4899-a837-a1d3dd078525")
+			(uuid "7034cccf-1479-44c9-b040-ba2a1b302971")
 		)
 		(pin "4"
-			(uuid "5ba63f5e-72a7-4f6a-8d17-7a3117cd6403")
+			(uuid "b0b38fd3-8bb3-4dac-a0dc-11317fdaf866")
 		)
 		(pin "8"
-			(uuid "d7a8e227-2c26-4a44-8848-5cad7eb04e02")
+			(uuid "a7a35876-89de-4b9e-9d2b-bbc39abbba60")
 		)
 		(instances
 			(project "instrumento"
@@ -8135,19 +8135,19 @@
 			(uuid "6a5842ae-ed01-51ec-8a81-c72e00bbc55a")
 		)
 		(pin "1"
-			(uuid "9f01aa22-29e0-4915-93bc-951001695727")
+			(uuid "bf0830a7-0a5d-4986-8f35-580b340a24fb")
 		)
 		(pin "2"
-			(uuid "ef4bdc81-0527-464d-9c0c-5522f6d42756")
+			(uuid "33e11480-d301-471b-af7b-aaa5125647a8")
 		)
 		(pin "3"
-			(uuid "b3c79c9f-56de-40be-937b-c2e9e8733c2a")
+			(uuid "7e1dff6b-701f-428f-ab43-0823869324bd")
 		)
 		(pin "4"
-			(uuid "095dbbff-834c-4ea8-99f1-4ceca3149c4e")
+			(uuid "80b840b3-9e80-4af8-8968-64e777d3503b")
 		)
 		(pin "8"
-			(uuid "97f3ae7a-32cb-45d3-a39b-40de398430ed")
+			(uuid "4d6a71ad-1eeb-4414-85d6-b95938639d08")
 		)
 		(instances
 			(project "instrumento"

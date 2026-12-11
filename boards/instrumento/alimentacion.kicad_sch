@@ -3709,10 +3709,10 @@
 		(uuid "dcc1b98c-ef15-5476-a4c0-1cfe13007e44")
 	)
 	(junction
-		(at 213.36 129.54)
+		(at 213.36 124.46)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "5982be9f-ba40-5cd0-8497-f0fa2e81def7")
+		(uuid "47b1ccf3-81ac-5952-a8e8-e9f3b1d6a9ce")
 	)
 	(junction
 		(at 215.9 83.82)
@@ -4589,24 +4589,24 @@
 	(wire
 		(pts
 			(xy 213.36 134.62)
-			(xy 213.36 129.54)
+			(xy 213.36 124.46)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "78e369f1-1e5d-55bf-be9d-51065b4dbb80")
+		(uuid "45d0e503-acc7-55e3-94f6-b3de1995d691")
 	)
 	(wire
 		(pts
-			(xy 213.36 129.54)
-			(xy 220.98 129.54)
+			(xy 213.36 124.46)
+			(xy 205.74 124.46)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "fb3747b1-f670-599d-b308-d6a4d50ff0c6")
+		(uuid "1d3b7d69-cc9f-5b8c-8b91-141d9cac40aa")
 	)
 	(wire
 		(pts
@@ -11717,25 +11717,25 @@
 		(dnp no)
 		(uuid "413bbeaa-d31d-5a63-9856-854651bfa180")
 		(property "Reference" "U405"
-			(at 211.36 130.82 0)
+			(at 216.36 130.82 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Value" "INA226"
-			(at 211.36 133.02 0)
+			(at 216.36 133.02 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Package_SO:MSOP-10_3x3mm_P0.5mm"
@@ -11932,7 +11932,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 213.36 129.54 0)
+		(at 213.36 124.46 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11942,7 +11942,7 @@
 		(dnp no)
 		(uuid "3e02600c-36cb-5e04-b979-fd1419dc1b01")
 		(property "Reference" "#PWR4040"
-			(at 213.36 129.54 0)
+			(at 213.36 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -11953,7 +11953,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 213.36 125.94 0)
+			(at 213.36 120.86 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -11963,7 +11963,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 213.36 129.54 0)
+			(at 213.36 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -11974,7 +11974,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 213.36 129.54 0)
+			(at 213.36 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -11985,7 +11985,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 213.36 129.54 0)
+			(at 213.36 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -12009,7 +12009,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 220.98 132.08 0)
+		(at 205.74 127 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12019,29 +12019,29 @@
 		(dnp no)
 		(uuid "62b0742d-ff7a-578f-9eb6-80e7c73bf075")
 		(property "Reference" "C414"
-			(at 222.48 131.03 0)
+			(at 204.24 125.95 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Value" "100nF"
-			(at 222.48 133.13 0)
+			(at 204.24 128.05 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 220.98 132.08 0)
+			(at 205.74 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -12052,7 +12052,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 220.98 132.08 0)
+			(at 205.74 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -12063,7 +12063,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 220.98 132.08 0)
+			(at 205.74 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -12074,7 +12074,7 @@
 			)
 		)
 		(property "MPN" "CC0603KRX7R9BB104"
-			(at 220.98 132.08 0)
+			(at 205.74 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -12085,7 +12085,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 220.98 132.08 0)
+			(at 205.74 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -12096,7 +12096,7 @@
 			)
 		)
 		(property "LCSC" "C14663"
-			(at 220.98 132.08 0)
+			(at 205.74 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -12123,7 +12123,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 220.98 134.62 0)
+		(at 205.74 129.54 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12133,7 +12133,7 @@
 		(dnp no)
 		(uuid "227aa4ed-2fd8-579d-8056-3c3296f37d1d")
 		(property "Reference" "#PWR4041"
-			(at 220.98 134.62 0)
+			(at 205.74 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -12144,7 +12144,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 220.98 138.43 0)
+			(at 205.74 133.35 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -12154,7 +12154,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 220.98 134.62 0)
+			(at 205.74 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -12165,7 +12165,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 220.98 134.62 0)
+			(at 205.74 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -12176,7 +12176,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 220.98 134.62 0)
+			(at 205.74 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)

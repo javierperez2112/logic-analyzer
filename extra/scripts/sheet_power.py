@@ -135,16 +135,16 @@ def build(sh):
         decap(sh, 'R10k', xg, g[1], side='R')
         sh.label(gate, (xg - 7.62, g[1]), 'L', 'global', 'input')
     # INA226 (0x40): IN+ = V_LDO, IN- and VBUS = V+ (Kelvin at the shunt pads), ALERT -> EN node
-    m = part(sh, 'INA226', 'Sensor_Energy:INA226', xo + 12.7, Y + 53.34, refpos=(-2.0, -16.5, 'right'),
-             valpos=(-2.0, -14.3, 'right'))
+    m = part(sh, 'INA226', 'Sensor_Energy:INA226', xo + 12.7, Y + 53.34, refpos=(3.0, -16.5, 'left'),
+             valpos=(3.0, -14.3, 'left'))
     xb = m['8'][0] - 12.7
     sh.wire(m['8'], (xb, m['8'][1]), (xb, m['9'][1]), m['9'])
     pwr(sh, 'V+', (xb, m['8'][1]))
     labat(sh, m['10'], 'L', 'V_LDO', L=2.54)
-    vs = stub(sh, m['6'], (0, -1), 5.08)
+    vs = stub(sh, m['6'], (0, -1), 10.16)
     pwr(sh, '+3V3', vs)
-    sh.wire(vs, (vs[0] + 7.62, vs[1]))
-    decap(sh, 'C100n', vs[0] + 7.62, vs[1])
+    sh.wire(vs, (vs[0] - 7.62, vs[1]))
+    decap(sh, 'C100n', vs[0] - 7.62, vs[1], side='L')
     pin_gnd(sh, m, '7')
     xa = m['1'][0] + 5.08
     ya = m['1'][1] - 5.08
