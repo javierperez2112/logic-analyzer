@@ -5,126 +5,126 @@
 	(uuid "abe3516f-6c94-5578-a7de-745cfeb572d9")
 	(paper "A3")
 	(title_block
-		(title "Instrumento USB - hoja raiz")
+		(title "Instrumento USB - hoja raíz")
 		(date "2026-12-11")
 		(rev "A")
 		(company "instrumento USB")
-		(comment 1 "RP2350B: analizador logico 16 canales, osciloscopio 2 canales, generador")
+		(comment 1 "RP2350B: analizador lógico 16 canales, osciloscopio 2 canales, generador")
 	)
 	(lib_symbols)
 	(wire
 		(pts
-			(xy 215.9 53.34)
-			(xy 228.6 53.34)
+			(xy 165.1 53.34)
+			(xy 177.8 53.34)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "acc2e3a7-45d8-55ce-b9e4-434d48fd33ef")
+		(uuid "be18b134-f7e5-5f1c-be36-822b9d99f2cd")
 	)
 	(wire
 		(pts
-			(xy 215.9 55.88)
-			(xy 228.6 55.88)
+			(xy 165.1 55.88)
+			(xy 177.8 55.88)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a5431a0c-7ec0-5e66-a786-7db7080162ae")
+		(uuid "63549990-6d6e-5938-90af-f01060df1eae")
 	)
 	(wire
 		(pts
-			(xy 215.9 58.42)
-			(xy 228.6 58.42)
+			(xy 165.1 58.42)
+			(xy 177.8 58.42)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f6c35d61-b813-5e51-b031-58ba24ecc4f0")
+		(uuid "193901c5-db58-5537-8093-0243fbad6a51")
 	)
 	(wire
 		(pts
-			(xy 215.9 60.96)
-			(xy 228.6 60.96)
+			(xy 165.1 60.96)
+			(xy 177.8 60.96)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ab949834-42ca-5300-a3d4-7651ce13c0ad")
+		(uuid "27d1e97c-7ed5-5875-915e-fb97f53d84d3")
 	)
 	(wire
 		(pts
-			(xy 215.9 63.5)
-			(xy 228.6 63.5)
+			(xy 165.1 63.5)
+			(xy 177.8 63.5)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "dfe3e5cb-bb3e-5db7-88d1-aba5b2ea37b3")
+		(uuid "5f1ef50f-3e15-5404-b6a1-34f361b579dd")
 	)
 	(wire
 		(pts
-			(xy 215.9 91.44)
-			(xy 228.6 91.44)
+			(xy 165.1 91.44)
+			(xy 177.8 91.44)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8eb40560-71fb-5c9b-b84b-77861328eff0")
+		(uuid "6cf988f7-86ce-50d4-aca0-b3a2a3280e87")
 	)
 	(wire
 		(pts
-			(xy 215.9 93.98)
-			(xy 228.6 93.98)
+			(xy 165.1 93.98)
+			(xy 177.8 93.98)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "208aaac0-0b25-5adc-a690-4dd41f5dafbb")
+		(uuid "41977919-a5f2-51df-bd88-2ec91591361b")
 	)
 	(wire
 		(pts
-			(xy 215.9 96.52)
-			(xy 228.6 96.52)
+			(xy 165.1 96.52)
+			(xy 177.8 96.52)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9f58a814-67cc-5e63-b1c2-88d0214445a4")
+		(uuid "05687a87-dcb9-5f4e-bfe3-43dcac0c3f18")
 	)
 	(wire
 		(pts
-			(xy 215.9 99.06)
-			(xy 228.6 99.06)
+			(xy 165.1 99.06)
+			(xy 177.8 99.06)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "5b280e03-f812-5b5d-ba77-0d873d271174")
+		(uuid "b0de4f14-5b2e-5781-a6ab-26ad63cae56f")
 	)
 	(wire
 		(pts
-			(xy 215.9 101.6)
-			(xy 228.6 101.6)
+			(xy 165.1 101.6)
+			(xy 177.8 101.6)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4ad625a8-65de-5ff2-9d19-c7c81b95cb84")
+		(uuid "5d018b2f-3d4d-5f8f-8c1a-edfd82db7948")
 	)
 	(global_label "CH1_IN"
 		(shape bidirectional)
-		(at 228.6 53.34 0)
+		(at 177.8 53.34 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -132,9 +132,9 @@
 			)
 			(justify left)
 		)
-		(uuid "2858e337-38dc-5e5b-919d-6c3d019f3c67")
+		(uuid "2a1966d8-a71f-5d45-904e-97520c1b63c2")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 228.6 53.34 0)
+			(at 177.8 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -148,7 +148,7 @@
 	)
 	(global_label "CH1_G0"
 		(shape input)
-		(at 228.6 55.88 0)
+		(at 177.8 55.88 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -156,9 +156,9 @@
 			)
 			(justify left)
 		)
-		(uuid "e089e976-10e5-50c1-8132-1e3c9eead98c")
+		(uuid "4ecf67c5-ccb9-53d3-98af-e4271446314c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 228.6 55.88 0)
+			(at 177.8 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -172,7 +172,7 @@
 	)
 	(global_label "CH1_G1"
 		(shape input)
-		(at 228.6 58.42 0)
+		(at 177.8 58.42 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -180,9 +180,9 @@
 			)
 			(justify left)
 		)
-		(uuid "8d266ff6-ecad-5dac-85c1-8e7bf8257b2a")
+		(uuid "a053aed4-49d2-50a9-9594-ea9c8f5964ee")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 228.6 58.42 0)
+			(at 177.8 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -196,7 +196,7 @@
 	)
 	(global_label "OFFS1"
 		(shape input)
-		(at 228.6 60.96 0)
+		(at 177.8 60.96 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -204,9 +204,9 @@
 			)
 			(justify left)
 		)
-		(uuid "8a443845-982e-5496-9762-56b78b6da80d")
+		(uuid "1c810126-a4d2-5b07-99cb-e62081c491c7")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 228.6 60.96 0)
+			(at 177.8 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -220,7 +220,7 @@
 	)
 	(global_label "CH1_OUT"
 		(shape output)
-		(at 228.6 63.5 0)
+		(at 177.8 63.5 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -228,9 +228,9 @@
 			)
 			(justify left)
 		)
-		(uuid "1a4c3dfb-6434-5d1a-9c60-5d539c70f21a")
+		(uuid "1c3be2e9-3590-5701-b105-f825ba114154")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 228.6 63.5 0)
+			(at 177.8 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -244,7 +244,7 @@
 	)
 	(global_label "CH2_IN"
 		(shape bidirectional)
-		(at 228.6 91.44 0)
+		(at 177.8 91.44 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -252,9 +252,9 @@
 			)
 			(justify left)
 		)
-		(uuid "bbad19d6-c0e1-500e-9a64-2bae0306b4d5")
+		(uuid "3f6086d6-db43-5125-a0d8-3506c67bce1a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 228.6 91.44 0)
+			(at 177.8 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -268,7 +268,7 @@
 	)
 	(global_label "CH2_G0"
 		(shape input)
-		(at 228.6 93.98 0)
+		(at 177.8 93.98 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -276,9 +276,9 @@
 			)
 			(justify left)
 		)
-		(uuid "4bb63970-d322-53ae-ab8c-9bc5c29aa041")
+		(uuid "92255c4f-03ef-5215-b1f9-c054ee001aa3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 228.6 93.98 0)
+			(at 177.8 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -292,7 +292,7 @@
 	)
 	(global_label "CH2_G1"
 		(shape input)
-		(at 228.6 96.52 0)
+		(at 177.8 96.52 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -300,9 +300,9 @@
 			)
 			(justify left)
 		)
-		(uuid "7c73c630-cbdd-596b-a995-cf0f2fa793c8")
+		(uuid "a1eb7b67-9dbc-5079-a24a-ed47fec74365")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 228.6 96.52 0)
+			(at 177.8 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -316,7 +316,7 @@
 	)
 	(global_label "OFFS2"
 		(shape input)
-		(at 228.6 99.06 0)
+		(at 177.8 99.06 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -324,9 +324,9 @@
 			)
 			(justify left)
 		)
-		(uuid "5b3e614f-30d9-5fa2-ba52-1af06fbb356b")
+		(uuid "f59a0c16-de4d-5ec7-9300-252783948bae")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 228.6 99.06 0)
+			(at 177.8 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -340,7 +340,7 @@
 	)
 	(global_label "CH2_OUT"
 		(shape output)
-		(at 228.6 101.6 0)
+		(at 177.8 101.6 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -348,9 +348,9 @@
 			)
 			(justify left)
 		)
-		(uuid "88c56ee1-12cb-564b-92b8-c369ab76baee")
+		(uuid "2e0f20cd-bcfe-5658-b80d-21b573767fc8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 228.6 101.6 0)
+			(at 177.8 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -375,7 +375,7 @@
 		)
 		(uuid "97c10b13-d341-5adc-93f9-7fc9c6952fd5")
 	)
-	(text "Hojas: MCU y USB (GPIO segun DISENO.md), alimentacion, analizador logico,\ndos instancias de la misma hoja de canal analogico, ADC/disparo y generador.\nLas redes entre hojas son etiquetas globales; los canales usan pines jerarquicos.\nReferencias por hoja: CH1 1xx, CH2 2xx, MCU 3xx, alimentacion 4xx,\nanalizador 5xx, ADC 6xx, generador 7xx."
+	(text "Hojas: MCU y USB (GPIO según DISENO.md), alimentación, analizador lógico,\ndos instancias de la misma hoja de canal analógico, ADC/disparo y generador.\nLas redes entre hojas son etiquetas globales; los canales usan pines jerárquicos.\nReferencias por hoja: CH1 1xx, CH2 2xx, MCU 3xx, alimentación 4xx,\nanalizador 5xx, ADC 6xx, generador 7xx."
 		(exclude_from_sim no)
 		(at 50.8 205.74 0)
 		(effects
@@ -384,7 +384,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "cf8ef9df-a01c-581c-b58c-4b9dfa59245c")
+		(uuid "aed4b434-be7c-59e6-85b8-5e989dae1286")
 	)
 	(sheet
 		(at 50.8 50.8)
@@ -442,7 +442,7 @@
 			(color 255 255 225 1)
 		)
 		(uuid "85d848c5-f351-5204-bb02-1fd62b3a6713")
-		(property "Sheetname" "Alimentacion"
+		(property "Sheetname" "Alimentación"
 			(at 50.8 80.58 0)
 			(effects
 				(font
@@ -483,7 +483,7 @@
 			(color 255 255 225 1)
 		)
 		(uuid "0be53162-64f6-519f-a94b-d6062bbb9a09")
-		(property "Sheetname" "Analizador logico"
+		(property "Sheetname" "Analizador lógico"
 			(at 50.8 111.06 0)
 			(effects
 				(font
@@ -510,7 +510,7 @@
 		)
 	)
 	(sheet
-		(at 177.8 50.8)
+		(at 127 50.8)
 		(size 38.1 15.24)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -525,7 +525,7 @@
 		)
 		(uuid "ccdb357e-46ab-5002-b0f1-d3dc11ac5e2d")
 		(property "Sheetname" "Canal CH1"
-			(at 177.8 50.1 0)
+			(at 127 50.1 0)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -534,7 +534,7 @@
 			)
 		)
 		(property "Sheetfile" "canal.kicad_sch"
-			(at 177.8 66.64 0)
+			(at 127 66.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -543,7 +543,7 @@
 			)
 		)
 		(pin "IN" bidirectional
-			(at 215.9 53.34 0)
+			(at 165.1 53.34 0)
 			(uuid "16ba68ef-20c5-539a-9dbb-973884adb8d7")
 			(effects
 				(font
@@ -553,7 +553,7 @@
 			)
 		)
 		(pin "G0" input
-			(at 215.9 55.88 0)
+			(at 165.1 55.88 0)
 			(uuid "496e8e4d-91da-5dfe-8596-5a8246517919")
 			(effects
 				(font
@@ -563,7 +563,7 @@
 			)
 		)
 		(pin "G1" input
-			(at 215.9 58.42 0)
+			(at 165.1 58.42 0)
 			(uuid "63dd1dc6-d430-559d-a351-e8517e9e758b")
 			(effects
 				(font
@@ -573,7 +573,7 @@
 			)
 		)
 		(pin "OFFS" input
-			(at 215.9 60.96 0)
+			(at 165.1 60.96 0)
 			(uuid "c8ce58a4-55ab-5461-9bae-0efe0bfc9e98")
 			(effects
 				(font
@@ -583,7 +583,7 @@
 			)
 		)
 		(pin "OUT" output
-			(at 215.9 63.5 0)
+			(at 165.1 63.5 0)
 			(uuid "23635935-bc37-5985-8873-c6aafcedaead")
 			(effects
 				(font
@@ -601,7 +601,7 @@
 		)
 	)
 	(sheet
-		(at 177.8 88.9)
+		(at 127 88.9)
 		(size 38.1 15.24)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -616,7 +616,7 @@
 		)
 		(uuid "97181dc1-77e9-5482-9b6a-4a4d229a3f2d")
 		(property "Sheetname" "Canal CH2"
-			(at 177.8 88.2 0)
+			(at 127 88.2 0)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -625,7 +625,7 @@
 			)
 		)
 		(property "Sheetfile" "canal.kicad_sch"
-			(at 177.8 104.74 0)
+			(at 127 104.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -634,7 +634,7 @@
 			)
 		)
 		(pin "IN" bidirectional
-			(at 215.9 91.44 0)
+			(at 165.1 91.44 0)
 			(uuid "7408fc29-ac6a-5f25-ae87-1f4dade4a384")
 			(effects
 				(font
@@ -644,7 +644,7 @@
 			)
 		)
 		(pin "G0" input
-			(at 215.9 93.98 0)
+			(at 165.1 93.98 0)
 			(uuid "73060376-4bd2-5c50-8823-b196618bfaec")
 			(effects
 				(font
@@ -654,7 +654,7 @@
 			)
 		)
 		(pin "G1" input
-			(at 215.9 96.52 0)
+			(at 165.1 96.52 0)
 			(uuid "5c59fbb7-04d0-57f0-a8f5-75803f29218e")
 			(effects
 				(font
@@ -664,7 +664,7 @@
 			)
 		)
 		(pin "OFFS" input
-			(at 215.9 99.06 0)
+			(at 165.1 99.06 0)
 			(uuid "5e6f022a-8e6a-578a-a72b-9a033d640627")
 			(effects
 				(font
@@ -674,7 +674,7 @@
 			)
 		)
 		(pin "OUT" output
-			(at 215.9 101.6 0)
+			(at 165.1 101.6 0)
 			(uuid "865da2cf-3e9e-5c00-886c-21739d5bdc80")
 			(effects
 				(font

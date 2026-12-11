@@ -21,7 +21,10 @@ for n in findall(find(net, 'nets'), 'net'):
     for nd in findall(n, 'node'):
         ref, pin = find(nd, 'ref')[1], find(nd, 'pin')[1]
         pf = find(nd, 'pinfunction')
-        nodes.append((ref, pin, pf[1] if pf else ''))
+        f = pf[1] if pf else ''
+        if f.endswith('_' + pin):
+            f = f[:-len(pin) - 1]
+        nodes.append((ref, pin, f))
         pinnet[(ref, pin)] = name
     nets[name] = nodes
 

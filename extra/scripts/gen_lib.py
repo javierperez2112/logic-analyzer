@@ -79,7 +79,7 @@ def ms9280():
         (6, 'D3', 'output', R, 0), (5, 'D2', 'output', R, -2.54), (4, 'D1', 'output', R, -5.08),
         (3, 'D0', 'output', R, -7.62), (13, 'OTR', 'output', R, -12.7),
         (23, 'MODE', 'input', T, 0), (28, 'AVDD', 'power_in', T, -5.08), (2, 'DRVDD', 'power_in', T, 5.08),
-        (1, 'AVSS', 'power_in', B, -5.08), (14, 'DRVSS', 'power_in', B, 5.08)]
+        (1, 'AVSS', 'power_in', B, 2.54), (14, 'DRVSS', 'power_in', B, 7.62)]
     return make_ic('MS9280', 'U', 'MS9280', 'Package_SO:SSOP-28_5.3x10.2mm_P0.65mm',
                    'ADC 10 bit 35 MS/s (equivalente AD9280), SSOP-28 208 mil', (-12.7, -33.02, 12.7, 25.4), pins)
 
@@ -89,15 +89,15 @@ def ms9708():
     pins = [(i + 1, 'DB%d' % (7 - i), 'input', L, 20.32 - 2.54 * i) for i in range(8)]
     pins += [(28, 'CLOCK', 'input', L, -2.54), (15, 'SLEEP', 'input', L, -7.62),
              (22, 'IOUTA', 'output', R, 20.32), (21, 'IOUTB', 'output', R, 15.24),
-             (17, 'REFIO', 'passive', R, 7.62), (18, 'FSADJ', 'passive', R, 0),
-             (19, 'COMP1', 'passive', R, -7.62), (23, 'COMP2', 'passive', R, -15.24), (16, 'REFLO', 'passive', R, -20.32),
+             (17, 'REFIO', 'passive', R, 5.08), (18, 'FSADJ', 'passive', R, -2.54),
+             (19, 'COMP1', 'passive', R, -12.7), (23, 'COMP2', 'passive', R, -17.78),
              (24, 'AVDD', 'power_in', T, -2.54), (27, 'DVDD', 'power_in', T, 2.54),
-             (20, 'ACOM', 'power_in', B, -10.16), (26, 'DCOM', 'power_in', B, -7.62)]
+             (20, 'ACOM', 'power_in', B, -12.7), (26, 'DCOM', 'power_in', B, -10.16), (16, 'REFLO', 'passive', B, -7.62)]
     for i, n in enumerate([9, 10, 11, 12, 13, 14, 25]):
         pins.append((n, 'NC', 'passive', B, -5.08 + 2.54 * i))
     return make_ic('MS9708', 'U', 'MS9708', 'Package_SO:TSSOP-28_4.4x9.7mm_P0.65mm',
                    'DAC 8 bit 125 MS/s, salida en corriente (equivalente AD9708), TSSOP-28. NC (9-14, 25) a GND segun hoja de datos',
-                   (-12.7, -22.86, 12.7, 22.86), pins)
+                   (-15.24, -22.86, 15.24, 22.86), pins)
 
 
 def build(projdir):

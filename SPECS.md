@@ -24,12 +24,13 @@ Qué puede hacer el equipo, visto desde afuera. El detalle de diseño (piezas, p
 | Velocidad de muestreo | 75 MS/s; 100 MS/s con overclock. Hay un modo de 150/200 MS/s en el firmware, sin probar |
 | Señales útiles | hasta ~15–20 MHz a 75 MS/s |
 | Profundidad | ~225.000 muestras con 16 canales; ~450.000 con 8 (banco LA0–7). Memoria compartida con el osciloscopio |
+| Modo "solo cambios" | guarda solo las transiciones: ~104.000 cambios por captura, sin importar la duración (ventana configurable, 10 s por defecto); hasta ~10–20 MS/s (estimado); trigger por flanco o patrón; sin osciloscopio simultáneo. Ejemplo: UART a 115200 continuo ≈ 0,45 s de tráfico, mucho más si hay pausas |
 | Niveles lógicos | 1,8 a 5 V, elegidos con un jumper: 3,3 V o la tensión VREF que se conecta en el conector |
 | Entrada | 100 kΩ a masa, protección ESD y resistencia en serie |
 | Trigger | flanco en cualquier canal (por hardware, ve pulsos de ~10 ns); patrón sobre los 16 canales (por software: pulsos de menos de ~20–50 ns pueden escaparse); desde el osciloscopio |
 | Modos de trigger | automático, normal y único; pre-trigger de 0 a 100 % |
 | Protocolos | decodificación sobre la captura (sin trigger por protocolo en vivo) |
-| Como salida | puente UART (TX = LA0, RX = LA8 del conector) y salidas estáticas; previstos: generador de patrones y maestro SPI. I2C/SWD parciales |
+| Como salida | la dirección se elige por banco de 8 (LA0–7 y LA8–15), no por canal. Puente UART (TX = LA0, RX = LA8 del conector) y salidas estáticas; previstos: generador de patrones y maestro SPI. I2C/SWD parciales |
 | Conector | header 2 × 12 de 2,54 mm (16 canales, masas, VREF, V+, +5 V) |
 
 ## Osciloscopio
@@ -80,6 +81,7 @@ Qué puede hacer el equipo, visto desde afuera. El detalle de diseño (piezas, p
 ## No incluye (rev A)
 
 - Grabación continua a la PC a alta velocidad.
+- RAM externa y USB de alta velocidad (se evaluaron; se descartaron por costo). La PSRAM queda como footprint sin montar.
 - Medición de corriente en V+.
 - Aislación (la masa es la de la PC).
 - 4 canales de osciloscopio (se evaluó y se descartó por costo).

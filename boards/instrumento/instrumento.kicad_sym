@@ -537,7 +537,7 @@
 				)
 			)
 			(pin power_in line
-				(at -5.08 -35.56 90)
+				(at 2.54 -35.56 90)
 				(length 2.54)
 				(name "AVSS"
 					(effects
@@ -555,7 +555,7 @@
 				)
 			)
 			(pin power_in line
-				(at 5.08 -35.56 90)
+				(at 7.62 -35.56 90)
 				(length 2.54)
 				(name "DRVSS"
 					(effects
@@ -583,7 +583,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(property "Reference" "U"
-			(at -12.7 24.13 0)
+			(at -15.24 24.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -592,7 +592,7 @@
 			)
 		)
 		(property "Value" "MS9708"
-			(at -12.7 -24.13 0)
+			(at -15.24 -24.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -629,8 +629,8 @@
 		)
 		(symbol "MS9708_0_1"
 			(rectangle
-				(start -12.7 22.86)
-				(end 12.7 -22.86)
+				(start -15.24 22.86)
+				(end 15.24 -22.86)
 				(stroke
 					(width 0.254)
 					(type default)
@@ -642,7 +642,7 @@
 		)
 		(symbol "MS9708_1_1"
 			(pin input line
-				(at -15.24 20.32 0)
+				(at -17.78 20.32 0)
 				(length 2.54)
 				(name "DB7"
 					(effects
@@ -660,7 +660,7 @@
 				)
 			)
 			(pin input line
-				(at -15.24 17.78 0)
+				(at -17.78 17.78 0)
 				(length 2.54)
 				(name "DB6"
 					(effects
@@ -678,7 +678,7 @@
 				)
 			)
 			(pin input line
-				(at -15.24 15.24 0)
+				(at -17.78 15.24 0)
 				(length 2.54)
 				(name "DB5"
 					(effects
@@ -696,7 +696,7 @@
 				)
 			)
 			(pin input line
-				(at -15.24 12.7 0)
+				(at -17.78 12.7 0)
 				(length 2.54)
 				(name "DB4"
 					(effects
@@ -714,7 +714,7 @@
 				)
 			)
 			(pin input line
-				(at -15.24 10.16 0)
+				(at -17.78 10.16 0)
 				(length 2.54)
 				(name "DB3"
 					(effects
@@ -732,7 +732,7 @@
 				)
 			)
 			(pin input line
-				(at -15.24 7.62 0)
+				(at -17.78 7.62 0)
 				(length 2.54)
 				(name "DB2"
 					(effects
@@ -750,7 +750,7 @@
 				)
 			)
 			(pin input line
-				(at -15.24 5.08 0)
+				(at -17.78 5.08 0)
 				(length 2.54)
 				(name "DB1"
 					(effects
@@ -768,7 +768,7 @@
 				)
 			)
 			(pin input line
-				(at -15.24 2.54 0)
+				(at -17.78 2.54 0)
 				(length 2.54)
 				(name "DB0"
 					(effects
@@ -786,7 +786,7 @@
 				)
 			)
 			(pin input line
-				(at -15.24 -2.54 0)
+				(at -17.78 -2.54 0)
 				(length 2.54)
 				(name "CLOCK"
 					(effects
@@ -804,7 +804,7 @@
 				)
 			)
 			(pin input line
-				(at -15.24 -7.62 0)
+				(at -17.78 -7.62 0)
 				(length 2.54)
 				(name "SLEEP"
 					(effects
@@ -822,7 +822,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 20.32 180)
+				(at 17.78 20.32 180)
 				(length 2.54)
 				(name "IOUTA"
 					(effects
@@ -840,7 +840,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 15.24 180)
+				(at 17.78 15.24 180)
 				(length 2.54)
 				(name "IOUTB"
 					(effects
@@ -858,7 +858,7 @@
 				)
 			)
 			(pin passive line
-				(at 15.24 7.62 180)
+				(at 17.78 5.08 180)
 				(length 2.54)
 				(name "REFIO"
 					(effects
@@ -876,7 +876,7 @@
 				)
 			)
 			(pin passive line
-				(at 15.24 0 180)
+				(at 17.78 -2.54 180)
 				(length 2.54)
 				(name "FSADJ"
 					(effects
@@ -894,7 +894,7 @@
 				)
 			)
 			(pin passive line
-				(at 15.24 -7.62 180)
+				(at 17.78 -12.7 180)
 				(length 2.54)
 				(name "COMP1"
 					(effects
@@ -912,7 +912,7 @@
 				)
 			)
 			(pin passive line
-				(at 15.24 -15.24 180)
+				(at 17.78 -17.78 180)
 				(length 2.54)
 				(name "COMP2"
 					(effects
@@ -922,24 +922,6 @@
 					)
 				)
 				(number "23"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 15.24 -20.32 180)
-				(length 2.54)
-				(name "REFLO"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "16"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -984,7 +966,7 @@
 				)
 			)
 			(pin power_in line
-				(at -10.16 -25.4 90)
+				(at -12.7 -25.4 90)
 				(length 2.54)
 				(name "ACOM"
 					(effects
@@ -1002,7 +984,7 @@
 				)
 			)
 			(pin power_in line
-				(at -7.62 -25.4 90)
+				(at -10.16 -25.4 90)
 				(length 2.54)
 				(name "DCOM"
 					(effects
@@ -1012,6 +994,24 @@
 					)
 				)
 				(number "26"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -7.62 -25.4 90)
+				(length 2.54)
+				(name "REFLO"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "16"
 					(effects
 						(font
 							(size 1.27 1.27)

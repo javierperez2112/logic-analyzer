@@ -131,7 +131,10 @@ class Sheet:
             if pos is None:
                 pos = (0, 0, None)
             j = pos[2] if len(pos) > 2 else None
-            p = [Sym('property'), k, v, [Sym('at'), snap4(x + pos[0]), snap4(y + pos[1]), 0]]
+            base = (rot + (180 if mirror == 'x' else 0)) % 360
+            if j and ((base in (90, 180)) != bool(mirror)):
+                j = ' '.join({'left': 'right', 'right': 'left'}.get(t, t) for t in j.split())
+            p = [Sym('property'), k, v, [Sym('at'), snap4(x + pos[0]), snap4(y + pos[1]), 90 if rot in (90, 270) else 0]]
             if hide:
                 p.append([Sym('hide'), Sym('yes')])
             p += [[Sym('show_name'), Sym('no')], [Sym('do_not_autoplace'), Sym('yes')]]

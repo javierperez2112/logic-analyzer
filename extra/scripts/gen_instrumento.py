@@ -61,31 +61,31 @@ def main():
 
     sheets = [
         # key, title, file, base, paper, builder
-        ('mcu', 'MCU RP2350B, USB, memoria y expansor', 'mcu.kicad_sch', '3', 'A2', sheet_mcu.build),
-        ('power', 'Alimentacion', 'alimentacion.kicad_sch', '4', 'A3', sheet_power.build),
-        ('la', 'Analizador logico (16 canales)', 'analizador.kicad_sch', '5', 'A2', sheet_la.build),
-        ('ch', 'Canal analogico (CH1 y CH2)', 'canal.kicad_sch', '§', 'A3', sheet_ch.build),
+        ('mcu', 'MCU RP2350B, USB, memoria y expansor', 'mcu.kicad_sch', '3', 'A3', sheet_mcu.build),
+        ('power', 'Alimentación', 'alimentacion.kicad_sch', '4', 'A3', sheet_power.build),
+        ('la', 'Analizador lógico (16 canales)', 'analizador.kicad_sch', '5', 'A3', sheet_la.build),
+        ('ch', 'Canal analógico (CH1 y CH2)', 'canal.kicad_sch', '§', 'A3', sheet_ch.build),
         ('adc', 'ADC, disparo y referencias', 'adc.kicad_sch', '6', 'A3', sheet_adc.build),
-        ('gen', 'Generador de senales', 'generador.kicad_sch', '7', 'A3', sheet_gen.build),
+        ('gen', 'Generador de señales', 'generador.kicad_sch', '7', 'A3', sheet_gen.build),
     ]
     built = {}
     for key, title, fname, base, paper, fn in sheets:
-        sh = S(fname, title, base, paper=paper, comment='instrumento USB: analizador logico + osciloscopio + generador')
+        sh = S(fname, title, base, paper=paper, comment='instrumento USB: analizador lógico + osciloscopio + generador')
         fn(sh)
         built[key] = sh
 
     # ---- root sheet -----------------------------------------------------------
-    root = S(NAME + '.kicad_sch', 'Instrumento USB - hoja raiz', '0', paper='A3',
-             comment='RP2350B: analizador logico 16 canales, osciloscopio 2 canales, generador')
+    root = S(NAME + '.kicad_sch', 'Instrumento USB - hoja raíz', '0', paper='A3',
+             comment='RP2350B: analizador lógico 16 canales, osciloscopio 2 canales, generador')
     ch_pins = lambda n: [('IN', 'bidirectional', 'R', 'CH%d_IN' % n), ('G0', 'input', 'R', 'CH%d_G0' % n),
                          ('G1', 'input', 'R', 'CH%d_G1' % n), ('OFFS', 'input', 'R', 'OFFS%d' % n),
                          ('OUT', 'output', 'R', 'CH%d_OUT' % n)]
     blocks = [
         Block('mcu', 'MCU y USB', 'mcu.kicad_sch', 50.8, 50.8, 50.8, [], 2),
-        Block('power', 'Alimentacion', 'alimentacion.kicad_sch', 50.8, 81.28, 50.8, [], 3),
-        Block('la', 'Analizador logico', 'analizador.kicad_sch', 50.8, 111.76, 50.8, [], 4),
-        Block('ch1', 'Canal CH1', 'canal.kicad_sch', 177.8, 50.8, 38.1, ch_pins(1), 5),
-        Block('ch2', 'Canal CH2', 'canal.kicad_sch', 177.8, 88.9, 38.1, ch_pins(2), 6),
+        Block('power', 'Alimentación', 'alimentacion.kicad_sch', 50.8, 81.28, 50.8, [], 3),
+        Block('la', 'Analizador lógico', 'analizador.kicad_sch', 50.8, 111.76, 50.8, [], 4),
+        Block('ch1', 'Canal CH1', 'canal.kicad_sch', 127.0, 50.8, 38.1, ch_pins(1), 5),
+        Block('ch2', 'Canal CH2', 'canal.kicad_sch', 127.0, 88.9, 38.1, ch_pins(2), 6),
         Block('adc', 'ADC y disparo', 'adc.kicad_sch', 50.8, 142.24, 50.8, [], 7),
         Block('gen', 'Generador', 'generador.kicad_sch', 50.8, 172.72, 50.8, [], 8),
     ]
@@ -98,10 +98,10 @@ def main():
             root.label(net, e, 'R', 'global', gshape)
         root.sheets.append(b.sexp(root_uuid))
     root.text('Instrumento USB con RP2350B', 50.8, 25.4, sz=3.0, bold=True)
-    root.text('Hojas: MCU y USB (GPIO segun DISENO.md), alimentacion, analizador logico,\n'
-              'dos instancias de la misma hoja de canal analogico, ADC/disparo y generador.\n'
-              'Las redes entre hojas son etiquetas globales; los canales usan pines jerarquicos.\n'
-              'Referencias por hoja: CH1 1xx, CH2 2xx, MCU 3xx, alimentacion 4xx,\n'
+    root.text('Hojas: MCU y USB (GPIO según DISENO.md), alimentación, analizador lógico,\n'
+              'dos instancias de la misma hoja de canal analógico, ADC/disparo y generador.\n'
+              'Las redes entre hojas son etiquetas globales; los canales usan pines jerárquicos.\n'
+              'Referencias por hoja: CH1 1xx, CH2 2xx, MCU 3xx, alimentación 4xx,\n'
               'analizador 5xx, ADC 6xx, generador 7xx.', 50.8, 205.74, sz=1.5)
 
     out = lambda sh, insts, is_root=False: dump(sh.to_sexp(insts, root_uuid, is_root=is_root, date=DATE)) + '\n'

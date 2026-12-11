@@ -1,0 +1,58 @@
+{
+  "boards": [],
+  "libraries": {
+    "pinned_footprint_libs": [],
+    "pinned_symbol_libs": []
+  },
+  "meta": {
+    "filename": "instrumento.kicad_pro",
+    "version": 3
+  },
+  "schematic": {
+    "bus_aliases": {},
+    "legacy_lib_dir": "",
+    "legacy_lib_list": [],
+    "top_level_sheets": [
+      {
+        "filename": "instrumento.kicad_sch",
+        "name": "instrumento",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ]
+  },
+  "sheets": [
+    [
+      "abe3516f-6c94-5578-a7de-745cfeb572d9",
+      "Root"
+    ],
+    [
+      "d947cb65-da5c-51bb-87ec-008fa5a0d590",
+      "MCU y USB"
+    ],
+    [
+      "85d848c5-f351-5204-bb02-1fd62b3a6713",
+      "Alimentación"
+    ],
+    [
+      "0be53162-64f6-519f-a94b-d6062bbb9a09",
+      "Analizador lógico"
+    ],
+    [
+      "ccdb357e-46ab-5002-b0f1-d3dc11ac5e2d",
+      "Canal CH1"
+    ],
+    [
+      "97181dc1-77e9-5482-9b6a-4a4d229a3f2d",
+      "Canal CH2"
+    ],
+    [
+      "91bd4d71-ed0c-5b7c-9651-0b7ba9abcff8",
+      "ADC y disparo"
+    ],
+    [
+      "00d21bc0-1d0a-5b76-8915-eee11b812987",
+      "Generador"
+    ]
+  ],
+  "text_variables": {}
+}
