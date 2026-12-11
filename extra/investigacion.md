@@ -243,3 +243,26 @@ STM32 con PHY USB rápido integrado y stock: F723 (USD 20–25, casi todo BGA) y
 | Componentes por unidad | ~USD 30 (estimado) |
 
 Patas: 16 lógicas + 17 de los ADC + 9 del DAC = 42 de 48; quedan 6 para controlar el front-end.
+
+## 11. ADC entrelazado (interleaved)
+
+Sube la frecuencia de muestreo del **osciloscopio**. No cambia el analizador lógico (captura por GPIO/PIO, no usa el ADC) ni el ancho de banda analógico (lo fija el front-end). Requiere calibrar offset, ganancia y desfasaje entre conversores.
+
+| Micro | Máximo entrelazado, ADC internos | RAM | Precio en el fab, USD (stock) |
+|---|---|---|---|
+| STM32F303 | 10,2 MS/s a 12 bit (2 ADC); 18 MS/s a 6 bit | 32–80 KB | RBT6 3,24 (170); VET6 6,55 (163) |
+| STM32G474 | ~20 MS/s teórico (5 ADC escalonados por HRTIM), sin proyecto verificado | 128 KB | 4,05 |
+| STM32F405 / F446 / F7 | 7,2 MS/s a 12 bit (3 ADC) | 128–256 KB | F405 6,75 (78); F446 9,96; F722 11,70 |
+| STM32H723 / H743 | 7,2 MS/s a 16 bit; 10 MS/s a 14 bit (2 ADC) | 564 KB–1 MB | H723 11,37; H743 12,03 |
+| STM32L476 | ~9–10 MS/s (2 ADC) | 128 KB | no cotizado |
+| STM32H563 | ~10 MS/s (extrapolado de 5 MS/s por ADC) | 640 KB | 9,75 (1969) |
+| STM32U5 | 2,5 MS/s por ADC; entrelazado sin dato | hasta 2,5 MB | U5A5 22,70 |
+| AT32F435 (Artery) | ~14–16 MS/s a 12 bit (3 ADC), cálculo propio | 384–512 KB | CGU7 3,33 (912) |
+| RP2350 | no puede: un solo ADC de 500 kS/s | 520 KB | 1,28 |
+| RP2350 + 2× MS9280 | ~70 MS/s en 1 canal, 35 MS/s en 2 | 520 KB | 1,28 + 2× 1,54 |
+
+Recomendación: mantener RP2350B con los dos ADC externos que ya tiene la especificación de la sección 10 y sumar un conmutador para que CH1 entre a ambos, con relojes en contrafase (un pin más: 43 de 48). El caudal a RAM es el mismo que con dos canales.
+
+El AT32F435 es la alternativa si se prefiere un solo chip sin ADC externos; solo tiene USB 12 Mbit y no investigué a qué velocidad captura como analizador lógico.
+
+Fuentes: [AN4195](https://www.st.com/resource/en/application_note/an4195-stm32f30x-adc-modes-and-application-stmicroelectronics.pdf), [ejemplo 18 MS/s de ST](https://github.com/STMicroelectronics/STM32CubeF3/blob/master/Projects/STM32303E_EVAL/Examples/ADC/ADC_DualMode_18Msps/readme.txt), [hilo G474](https://community.st.com/t5/stm32-mcus-products/stm32g474-high-speed-adc-dac/td-p/811242), [osciloscopio F429](https://www.github.com/mmahdim/STM32F4-Scope), [AN5354](https://www.st.com/resource/en/application_note/an5354-getting-started-with-the-stm32h7-series-mcu-16bit-adc-stmicroelectronics.pdf), [datasheet L476](https://www.st.com/resource/en/datasheet/stm32l476je.pdf), [datasheet H563](https://www.mouser.com/pdfDocs/stm32h562ai.pdf), [datasheet U5A5](https://www.st.com/resource/en/datasheet/stm32u5a5aj.pdf), datasheet AT32F435 V2.12 y nota AN0093 de Artery. Precios consultados el 2026-12-11.
