@@ -91,14 +91,14 @@
 		(layer "F.Cu")
 		(uuid "000e2960-d3ef-44b4-8c12-36f715cc8674")
 		(transform
-			(translate 67.092 131.277)
-			(rotate 0)
+			(translate 53.6 21.4)
+			(rotate -90)
 			(scale 1 1)
 		)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R111"
-			(at 0 -1.505 0)
+			(at -1.505 0 270)
 			(layer "F.SilkS")
 			(uuid "b68432be-95a7-46db-a650-d75ee8521ec1")
 			(effects
@@ -109,7 +109,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "c9d134fd-eaf4-4791-b695-45940da2fd30")
@@ -121,7 +121,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "aae1f3a8-0e66-43df-a4d6-28e32cec5b3f")
@@ -132,7 +132,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b5747595-3233-4243-b904-2693cd9c480e")
@@ -142,11 +142,24 @@
 				)
 			)
 		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "291cf4e0-2935-433f-97e7-9f8de722d0d6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
+			(at 0 0 270)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "15b972b6-9826-4c33-a061-f9fedcd4b403")
+			(uuid "40cf44d7-e282-4f82-98c8-7b74ce7c2a14")
 			(effects
 				(font
 					(size 1 1)
@@ -155,11 +168,11 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "fc6406c1-1833-49af-8432-be272e972f31")
+			(uuid "e649da6d-5c9b-4bc5-80a1-5463d3eb90d7")
 			(effects
 				(font
 					(size 1 1)
@@ -168,11 +181,11 @@
 			)
 		)
 		(property "MPN" "0603WAF1002T5E"
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ed0d2cf5-29da-45f7-af8f-d1cb61ce6722")
+			(uuid "d385c011-e08e-4f6f-8bc5-8549d5c85acf")
 			(effects
 				(font
 					(size 1 1)
@@ -181,11 +194,11 @@
 			)
 		)
 		(property "LCSC" "C25804"
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "840ca5ea-e3d9-455d-82ee-af7f20a56c20")
+			(uuid "8fd09d15-a0eb-4418-bb1d-c209d722ca10")
 			(effects
 				(font
 					(size 1 1)
@@ -240,7 +253,7 @@
 			(uuid "f732d287-305d-4cea-93d0-9288a04b0a57")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(uuid "875bcc5c-edbe-411c-a7ed-78cefe15c5a6")
 			(effects
@@ -251,7 +264,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.825 0)
+			(at -0.825 0 270)
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -259,7 +272,7 @@
 			(uuid "628f5bfa-f230-463a-9490-94e719e4bbf4")
 		)
 		(pad "2" smd roundrect
-			(at 0.825 0)
+			(at 0.825 0 270)
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -1651,7 +1664,7 @@
 		(layer "F.Cu")
 		(uuid "0df07229-8489-4e46-abb9-a23855b32f69")
 		(transform
-			(translate 19.4 11)
+			(translate 17.5 15.55)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -1699,6 +1712,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "XFCN"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "57d2cbe2-0ad6-4404-be2a-2e12f75a1d77")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -1818,8 +1844,8 @@
 			(uuid "bbe3efbf-751d-4363-bc40-cd97764e06d6")
 		)
 		(fp_rect
-			(start -1.77 -1.77)
-			(end 1.77 4.32)
+			(start 1.77 -1.77)
+			(end -1.77 4.32)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -7485,7 +7511,7 @@
 		(layer "F.Cu")
 		(uuid "1ad2fd02-c924-418f-a36d-6030a40c097b")
 		(transform
-			(translate 26 15.6)
+			(translate 24.2 15.55)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -7533,6 +7559,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6c751cc0-3a29-46e2-a3db-b38e5317bfda")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -8637,7 +8676,7 @@
 		(layer "F.Cu")
 		(uuid "1deaad76-c9f1-478b-bf8d-a3012002a620")
 		(transform
-			(translate 58.317 140.997)
+			(translate 58.39 15)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -8685,6 +8724,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ae3a2f5b-c490-47b9-8905-bcbc7e30dedb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -8765,8 +8817,8 @@
 			(uuid "e1f67ede-bf3f-4fdc-bfcd-3ca4f392831b")
 		)
 		(fp_rect
-			(start -1.48 -0.73)
-			(end 1.48 0.73)
+			(start 1.48 -0.73)
+			(end -1.48 0.73)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -8776,8 +8828,8 @@
 			(uuid "eef77cde-c2bc-48da-930a-3b1e9c188eff")
 		)
 		(fp_rect
-			(start -0.8 -0.4)
-			(end 0.8 0.4)
+			(start 0.8 -0.4)
+			(end -0.8 0.4)
 			(stroke
 				(width 0.1)
 				(type solid)
@@ -10696,7 +10748,7 @@
 		(layer "F.Cu")
 		(uuid "2b238faf-2d46-449f-a300-e3ee7f082278")
 		(transform
-			(translate 28.2 11)
+			(translate 26.53 13.3)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -10744,6 +10796,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cddbb68a-40e0-4875-bbb0-d7b443ef1588")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -12936,7 +13001,7 @@
 		(layer "F.Cu")
 		(uuid "322a2297-0cbf-4478-9c92-6655864f4fc2")
 		(transform
-			(translate 58.857 138.365)
+			(translate 59.95 15)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -12984,6 +13049,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f5b00fcd-657c-49cc-a089-4a639cca6410")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -13063,8 +13141,8 @@
 			(uuid "c12fc006-5515-4c86-bef1-cb84df1f0a98")
 		)
 		(fp_rect
-			(start -1.48 -0.73)
-			(end 1.48 0.73)
+			(start 1.48 -0.73)
+			(end -1.48 0.73)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -13074,8 +13152,8 @@
 			(uuid "6f9eeca5-b669-4bb2-a26f-12d260322a80")
 		)
 		(fp_rect
-			(start -0.8 -0.4125)
-			(end 0.8 0.4125)
+			(start 0.8 -0.4125)
+			(end -0.8 0.4125)
 			(stroke
 				(width 0.1)
 				(type solid)
@@ -14510,7 +14588,7 @@
 		(layer "F.Cu")
 		(uuid "3616e371-0438-4ea5-9a53-84a79c6d4cb7")
 		(transform
-			(translate 47.2 -11.2)
+			(translate 55 16.02)
 			(rotate 180)
 			(scale 1 1)
 		)
@@ -14558,6 +14636,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1c7d1ff8-a1c7-49be-9873-dfec4b3ddf14")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -14637,8 +14728,8 @@
 			(uuid "76ff22c6-1f50-47b7-9df1-b6783d24e479")
 		)
 		(fp_rect
-			(start -1.48 -0.73)
-			(end 1.48 0.73)
+			(start 1.48 0.73)
+			(end -1.48 -0.73)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -14648,8 +14739,8 @@
 			(uuid "1ab136ff-a70f-4541-b7bc-688f632e25a6")
 		)
 		(fp_rect
-			(start -0.8 -0.4125)
-			(end 0.8 0.4125)
+			(start 0.8 0.4125)
+			(end -0.8 -0.4125)
 			(stroke
 				(width 0.1)
 				(type solid)
@@ -17902,7 +17993,7 @@
 		(layer "F.Cu")
 		(uuid "4556f83e-3cc1-48f8-a4ef-f85cd854705d")
 		(transform
-			(translate 35.2 16.4)
+			(translate 31.95 17.33)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -17953,8 +18044,21 @@
 				)
 			)
 		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "559b047a-d14b-422c-a1db-892e303e8b60")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
+			(at 0 0 270)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "b6601b48-51b1-4298-a13d-31780a24c1a5")
@@ -18029,8 +18133,8 @@
 			(uuid "2313338a-41d3-4c51-9bbb-91125bf3723f")
 		)
 		(fp_rect
-			(start -1.48 -0.73)
-			(end 1.48 0.73)
+			(start -1.48 0.73)
+			(end 1.48 -0.73)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -18040,8 +18144,8 @@
 			(uuid "2e1bccb1-7c48-4f52-974e-f22639ae2c7b")
 		)
 		(fp_rect
-			(start -0.8 -0.4125)
-			(end 0.8 0.4125)
+			(start -0.8 0.4125)
+			(end 0.8 -0.4125)
 			(stroke
 				(width 0.1)
 				(type solid)
@@ -18051,7 +18155,7 @@
 			(uuid "a6b0e183-7bdf-424e-ae2f-8ea0cffe5936")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(uuid "dc7da943-9369-4d0a-be65-f203b5dd81b8")
 			(effects
@@ -19246,7 +19350,7 @@
 		(layer "F.Cu")
 		(uuid "4c2d82c1-bb04-4a6c-9236-3a4a091d113c")
 		(transform
-			(translate 58.655 131.007)
+			(translate 45.9 20.86)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -19294,6 +19398,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d0f06a4b-208d-4e4e-86dd-5a68c1fe1f8a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -19373,8 +19490,8 @@
 			(uuid "e419b075-499a-45cd-8946-0ab777662393")
 		)
 		(fp_rect
-			(start -1.48 -0.73)
-			(end 1.48 0.73)
+			(start -1.48 0.73)
+			(end 1.48 -0.73)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -19384,8 +19501,8 @@
 			(uuid "2862f82b-07e0-42dd-99a8-b00681e3c589")
 		)
 		(fp_rect
-			(start -0.8 -0.4)
-			(end 0.8 0.4)
+			(start -0.8 0.4)
+			(end 0.8 -0.4)
 			(stroke
 				(width 0.1)
 				(type solid)
@@ -19630,7 +19747,7 @@
 		(layer "F.Cu")
 		(uuid "4f73d2d9-a747-405d-b036-279262f2c95b")
 		(transform
-			(translate 43.2 -17.6)
+			(translate 55 12.9)
 			(rotate 180)
 			(scale 1 1)
 		)
@@ -19681,8 +19798,21 @@
 				)
 			)
 		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "50f0cb84-c35d-41f4-804d-5d3c169d09b5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
+			(at 0 0 180)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "3628d241-0d49-4218-a774-19db4c99c6ce")
@@ -19757,8 +19887,8 @@
 			(uuid "c9651538-2be4-46b4-9929-9649649ad535")
 		)
 		(fp_rect
-			(start -1.48 -0.73)
-			(end 1.48 0.73)
+			(start 1.48 0.73)
+			(end -1.48 -0.73)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -19768,8 +19898,8 @@
 			(uuid "c621dbb8-bec0-4e8a-ba24-bf2059c51111")
 		)
 		(fp_rect
-			(start -0.8 -0.4125)
-			(end 0.8 0.4125)
+			(start 0.8 0.4125)
+			(end -0.8 -0.4125)
 			(stroke
 				(width 0.1)
 				(type solid)
@@ -19779,7 +19909,7 @@
 			(uuid "191b8953-757c-424b-9307-3cece94f4a20")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 180)
 			(layer "F.Fab")
 			(uuid "2956e236-adbb-4fb1-b3d4-4575157c41e9")
 			(effects
@@ -23538,7 +23668,7 @@
 		(layer "F.Cu")
 		(uuid "64b16f90-fc81-4cdf-afe7-0aeadf40361e")
 		(transform
-			(translate 47.4 -16.6)
+			(translate 55 14.46)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -23589,8 +23719,21 @@
 				)
 			)
 		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3b9d06aa-2934-44fc-b99c-60b580919069")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 180)
+			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "7cda5d85-e126-4660-9815-8b5c2a4f5558")
@@ -23687,7 +23830,7 @@
 			(uuid "b5941e91-e193-429a-b50d-46f63e830acc")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 180)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "a520408f-b22b-4a04-9213-ad9503b79b2e")
 			(effects
@@ -23832,7 +23975,7 @@
 		(layer "F.Cu")
 		(uuid "67dc1ca8-b466-48ad-9e75-1fab6fa1db94")
 		(transform
-			(translate 41.442 129.32)
+			(translate 37.07 19.19)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -23880,6 +24023,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a82afcdb-94ff-4f53-a73b-aae8fa2b0c2e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -23959,8 +24115,8 @@
 			(uuid "982ec471-d701-4176-921c-5ba12c430db0")
 		)
 		(fp_rect
-			(start -1.48 -0.73)
-			(end 1.48 0.73)
+			(start -1.48 0.73)
+			(end 1.48 -0.73)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -23970,8 +24126,8 @@
 			(uuid "31c4aeef-682f-4b34-8abc-f84ee634f6dd")
 		)
 		(fp_rect
-			(start -0.8 -0.4)
-			(end 0.8 0.4)
+			(start -0.8 0.4)
+			(end 0.8 -0.4)
 			(stroke
 				(width 0.1)
 				(type solid)
@@ -25531,7 +25687,7 @@
 		(layer "F.Cu")
 		(uuid "6e110727-9c90-4d84-9b4c-5a90ae298afb")
 		(transform
-			(translate 71.344 122.84)
+			(translate 51.6 12.95)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -25579,6 +25735,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "70152ee2-d561-48c5-b706-c9d6699582ea")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -26299,7 +26468,7 @@
 		(layer "F.Cu")
 		(uuid "719c55d7-46cc-4b59-95cb-42fa148e24e0")
 		(transform
-			(translate 37.2 16.375)
+			(translate 33.5 17.33)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -26350,8 +26519,21 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "99d5ec82-905b-420e-97c5-3ee99add5124")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
+			(at 0 0 270)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "d02d40d7-7986-4404-8d9a-484f90d1f6d7")
@@ -26426,8 +26608,8 @@
 			(uuid "7e10d222-8a9a-46bd-94a3-f1e362d62a27")
 		)
 		(fp_rect
-			(start -1.48 -0.73)
-			(end 1.48 0.73)
+			(start -1.48 0.73)
+			(end 1.48 -0.73)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -26437,8 +26619,8 @@
 			(uuid "518d06cc-0e67-4be5-bdea-ded09660e62d")
 		)
 		(fp_rect
-			(start -0.8 -0.4)
-			(end 0.8 0.4)
+			(start -0.8 0.4)
+			(end 0.8 -0.4)
 			(stroke
 				(width 0.1)
 				(type solid)
@@ -26448,7 +26630,7 @@
 			(uuid "ccf49135-6a7a-48ee-83d2-0f1930e06c46")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(uuid "8aa7b117-5133-4724-b684-fe26cff251ea")
 			(effects
@@ -27715,7 +27897,7 @@
 		(layer "F.Cu")
 		(uuid "7a364a20-a064-4c3c-a460-5daf20923fc6")
 		(transform
-			(translate 65 142.145)
+			(translate 64 15.55)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -27763,6 +27945,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "RUNIC"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8d1283de-0736-4dcd-a5ec-12dab0aac375")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -29077,7 +29272,7 @@
 		(layer "F.Cu")
 		(uuid "7ee11c97-b0f0-40a3-a385-adeaf737049d")
 		(transform
-			(translate 42.2 17.6)
+			(translate 33 13.61)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -29125,6 +29320,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Jiangsu Changjing Electronics Technology Co., Ltd."
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a939a3f3-c09f-4e55-aea0-de0559d0455d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -29489,7 +29697,7 @@
 		(layer "F.Cu")
 		(uuid "8083fcb7-29a9-46bc-abff-b166ae0628a1")
 		(transform
-			(translate 53.119 120.95)
+			(translate 42.6 11.38)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -29537,6 +29745,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9413b265-b95f-4698-a8e6-9a76e7fac640")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -30660,7 +30881,7 @@
 		(layer "F.Cu")
 		(uuid "84f5acc3-66b3-416e-bfbe-bb8ee8d4208e")
 		(transform
-			(translate 31.6 15.6)
+			(translate 28.86 15.55)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -30708,6 +30929,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6fbd21ea-c892-4219-89cf-7e26c4f61114")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -31984,7 +32218,7 @@
 		(layer "F.Cu")
 		(uuid "87c0a399-73ef-432c-b08c-2e303b32a83d")
 		(transform
-			(translate 37.723 -17.887)
+			(translate 39.55 14.91)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -32032,6 +32266,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Wuxi I-core"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3cbcff17-ab25-49da-81f2-b0ff9567c795")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -32386,7 +32633,7 @@
 		(layer "F.Cu")
 		(uuid "8847d85d-effb-4fd0-b8d4-838bb137ba2f")
 		(transform
-			(translate 39 16.375)
+			(translate 35.05 17.33)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -32437,8 +32684,21 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "25931cfa-aa76-4e03-89fe-86b94b1c8f41")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
+			(at 0 0 270)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "711674f9-7667-4cd2-91a9-0d40343e0a87")
@@ -32514,8 +32774,8 @@
 			(uuid "fed175c6-b80a-46e8-be2c-3db36d988906")
 		)
 		(fp_rect
-			(start -1.48 -0.73)
-			(end 1.48 0.73)
+			(start -1.48 0.73)
+			(end 1.48 -0.73)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -32525,8 +32785,8 @@
 			(uuid "267c5ff0-2be9-434b-9cd5-df836e6739b5")
 		)
 		(fp_rect
-			(start -0.8 -0.4)
-			(end 0.8 0.4)
+			(start -0.8 0.4)
+			(end 0.8 -0.4)
 			(stroke
 				(width 0.1)
 				(type solid)
@@ -32536,7 +32796,7 @@
 			(uuid "2526b963-d196-4afe-b5d6-42753a8d6413")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(uuid "4aaadb1b-473b-4453-9db0-4728c38be17a")
 			(effects
@@ -40831,7 +41091,7 @@
 		(layer "F.Cu")
 		(uuid "a7049934-6961-4f6f-b565-0750438a9e12")
 		(transform
-			(translate 20.6 15.6)
+			(translate 18.77 12.6)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -40879,6 +41139,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f5e19a58-486b-4f6e-a257-bad65a7b9b5a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -41023,7 +41296,7 @@
 		(layer "F.Cu")
 		(uuid "a847b369-d592-4b3f-a331-6fd49b266812")
 		(transform
-			(translate 54.065 131.142)
+			(translate 59.2 17.6)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -41071,6 +41344,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b4116db5-ff57-434e-a336-336a47fde170")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -41599,7 +41885,7 @@
 		(layer "F.Cu")
 		(uuid "aff59656-e406-4369-bf0d-eab118a66cc9")
 		(transform
-			(translate 37.8 -7.8)
+			(translate 49 16.53)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -41647,6 +41933,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8abc3619-699e-4ae1-be94-43cf82d1cf24")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -46300,7 +46599,7 @@
 		(layer "F.Cu")
 		(uuid "c75b17a9-d329-4e0e-923b-8ebde36b9858")
 		(transform
-			(translate 60.47 -13.837)
+			(translate 55 17.58)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -46348,6 +46647,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "df4c0c35-b3fd-4fa3-a3ed-8037eaa86b95")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -47262,14 +47574,14 @@
 		(layer "F.Cu")
 		(uuid "cf805499-bb6f-4ff5-a212-a9294912ff86")
 		(transform
-			(translate 72.154 132.425)
-			(rotate 0)
+			(translate 55.16 21.4)
+			(rotate -90)
 			(scale 1 1)
 		)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R112"
-			(at 0 1.505 0)
+			(at 1.505 0 270)
 			(layer "F.SilkS")
 			(uuid "f33c7715-b066-494c-8639-7750666ad663")
 			(effects
@@ -47280,7 +47592,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "0402ba36-e6c7-411f-a9ed-d2a704ee4788")
@@ -47292,7 +47604,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "180fcc65-9014-499b-a79e-4b9fc7276426")
@@ -47303,7 +47615,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7df7cb3d-68c1-4beb-8aaa-dabd727b9022")
@@ -47313,11 +47625,24 @@
 				)
 			)
 		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "822e354c-ed0e-4339-95e7-b5326b07c61b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
+			(at 0 0 270)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "6aedc342-e7fb-4a03-9a55-0d56ad1aa8cc")
+			(uuid "35e649f2-683a-44c8-b6c0-ee948384b82e")
 			(effects
 				(font
 					(size 1 1)
@@ -47326,11 +47651,11 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "abfe090f-3271-451e-bbb3-10bb413d8cfa")
+			(uuid "e7f28212-9eb0-47bf-8450-aad6ee99f479")
 			(effects
 				(font
 					(size 1 1)
@@ -47339,11 +47664,11 @@
 			)
 		)
 		(property "MPN" "0603WAF1002T5E"
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "447c8e5a-2c71-408e-8508-4b71647d1440")
+			(uuid "e3d62b72-5509-4c67-a92d-eef52dd832e1")
 			(effects
 				(font
 					(size 1 1)
@@ -47352,11 +47677,11 @@
 			)
 		)
 		(property "LCSC" "C25804"
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f2f51f26-565f-45aa-bcd3-ebf49d22b29f")
+			(uuid "2ee366c1-5b9f-418f-9331-e021d8da5261")
 			(effects
 				(font
 					(size 1 1)
@@ -47411,7 +47736,7 @@
 			(uuid "97030650-ea25-441f-9d28-e37299f7e461")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(uuid "762761ee-b7db-4d03-88d2-135427a3d603")
 			(effects
@@ -47422,7 +47747,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.825 0)
+			(at -0.825 0 270)
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -47430,7 +47755,7 @@
 			(uuid "e0a7f63d-3523-4bfa-ad7d-afad0617a6fe")
 		)
 		(pad "2" smd roundrect
-			(at 0.825 0)
+			(at 0.825 0 270)
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -55385,7 +55710,7 @@
 		(layer "F.Cu")
 		(uuid "f19401ef-5e46-41c5-b9ef-edf8bff8e1de")
 		(transform
-			(translate 71.682 140.795)
+			(translate 66.9 12.6)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -55433,6 +55758,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f7f3fdd8-8fdc-425f-80d5-32a5c9d4b9f9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -57937,7 +58275,7 @@
 		(layer "F.Cu")
 		(uuid "fb631322-f810-4cfb-be49-926cde6c6993")
 		(transform
-			(translate 69.185 120.477)
+			(translate 55 19.14)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -57985,6 +58323,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bdf57898-1054-46d0-9ec5-22c44ae9856e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
