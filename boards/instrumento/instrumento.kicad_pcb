@@ -98,7 +98,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R111"
-			(at -1.505 0 270)
+			(at 3.195 0 270)
 			(layer "F.SilkS")
 			(uuid "b68432be-95a7-46db-a650-d75ee8521ec1")
 			(effects
@@ -146,6 +146,31 @@
 			(at 0 0 270)
 			(layer "F.SilkS")
 			(hide yes)
+			(uuid "7dd3d81f-f2f2-4f6e-9289-77ecf5e12c5f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1002T5E"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3294f561-fc16-48d6-a5cd-60e64ace1ac7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 270)
+			(layer "F.SilkS")
+			(hide yes)
 			(uuid "94274a68-9d16-4045-97fd-e469aea8dfd6")
 			(effects
 				(font
@@ -167,100 +192,12 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 270)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "8e6e8d4a-cf91-4d86-af99-f222c6c61ac3")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "0603WAF1002T5E"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "84a04ad9-42c2-4e47-9232-69a2afc7f2ff")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 270)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "7cba4d56-ada8-478d-a056-35835eab227a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "0603WAF1002T5E"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "a427a6b2-0381-464b-970d-655c054a4c25")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "291cf4e0-2935-433f-97e7-9f8de722d0d6")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 270)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "40cf44d7-e282-4f82-98c8-7b74ce7c2a14")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "e649da6d-5c9b-4bc5-80a1-5463d3eb90d7")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "0603WAF1002T5E"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "d385c011-e08e-4f6f-8bc5-8549d5c85acf")
 			(effects
 				(font
 					(size 1 1)
@@ -7082,6 +7019,31 @@
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
+			(uuid "604e74ce-1c10-4268-aba1-1288327ccfc0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "1206W4F4753T5E"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "10af9574-3b21-46c3-9543-32a7e8918410")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
 			(uuid "11288347-4f63-4e46-81fb-aa6982b02a83")
 			(effects
 				(font
@@ -7103,75 +7065,12 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "a2628aec-ac77-40b7-b73e-550a36ecb197")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "1206W4F4753T5E"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "282eff07-110e-4f47-87b3-385e2a72bc7d")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "6c751cc0-3a29-46e2-a3db-b38e5317bfda")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "12d5fff8-d20e-4f32-90b4-c690b6abe1a3")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "f2e97d1f-8a43-4b37-8d99-e3b68b4135d2")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "1206W4F4753T5E"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "cd12787f-0f91-49f9-8728-c5dcbfc421a6")
 			(effects
 				(font
 					(size 1 1)
@@ -8249,8 +8148,7 @@
 		(descr "SMD 2x-dip-switch SPST KingTek_DSHP02TS, Slide, row spacing 7.62 mm (300 mils), body size  (see http://www.kingtek.net.cn/pic/201601201417455112.pdf)")
 		(tags "SMD DIP Switch SPST Slide 7.62mm 300mil")
 		(property "Reference" "SW101"
-			(at 0 -3.13 0)
-			(unlocked yes)
+			(at 0 3.155 0)
 			(layer "F.SilkS")
 			(uuid "6bdca075-590c-474d-87ca-83e92d367031")
 			(effects
@@ -8261,7 +8159,7 @@
 			)
 		)
 		(property "Value" "DSHP-02-R"
-			(at 0 3.13 0)
+			(at 0 -0.005 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "0e671697-a852-46e2-9c70-85a20e23126b")
@@ -8294,6 +8192,31 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "button_switch/DIP"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "bc1614d7-126a-43fa-ac13-f24153e4acbd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "USAKRO"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0be21333-345e-4815-ac7a-7be871f564d9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "MPN" "DSHP-02-R"
 			(at 0 0 0)
 			(unlocked yes)
@@ -8312,19 +8235,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "d23a6c7d-b217-49ad-8997-a79a98b5fa46")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "DSHP-02-R"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "9e9c5f69-2985-41ca-a202-33a0878e8bdc")
 			(effects
 				(font
 					(size 1 1)
@@ -8639,7 +8549,7 @@
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C105"
-			(at -1.505 0 90)
+			(at 3.195 0 90)
 			(layer "F.SilkS")
 			(uuid "269e9d92-fe6a-4b3d-a9f7-103c072445db")
 			(effects
@@ -8687,6 +8597,31 @@
 			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
+			(uuid "87095b32-6d3c-4cfc-a6a4-97de6e532337")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "CL10C100JB8NNNC"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "46e03c23-3bc8-4ef5-aadd-3b013366b6bd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 90)
+			(layer "F.SilkS")
+			(hide yes)
 			(uuid "66ffefc7-dafb-4df1-a89b-7f8dd2cdf7f6")
 			(effects
 				(font
@@ -8714,44 +8649,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ae3a2f5b-c490-47b9-8905-bcbc7e30dedb")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "5c3ee48f-53ea-467c-a049-5c534c198aa7")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "a293fb67-7720-4a65-9601-281da4f42aac")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "CL10C100JB8NNNC"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "51e392e2-2c5b-465c-b717-25b54d84ea9f")
 			(effects
 				(font
 					(size 1 1)
@@ -10736,7 +10633,7 @@
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C102"
-			(at 0 -1.6 0)
+			(at 0 -1.505 0)
 			(layer "F.SilkS")
 			(uuid "4fc24ca6-5676-425f-af7c-cc9650804fed")
 			(effects
@@ -10784,6 +10681,31 @@
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
+			(uuid "98c3fd17-7b98-425f-b985-ffbee05b037a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "CC0603JRNPO0BN100"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c41f9db3-d7f0-44bb-9835-5e9a4a76ddc3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
 			(uuid "3d32bd0b-fa08-4673-8020-a888c559a667")
 			(effects
 				(font
@@ -10805,75 +10727,12 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "0a93f168-938e-4ae6-8a2c-df90f05e1090")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "CC0603JRNPO0BN100"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "f5970470-671e-45e7-a9a9-47b8d8faf661")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "Manufacturer" "YAGEO"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "cddbb68a-40e0-4875-bbb0-d7b443ef1588")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "54156847-9844-42ad-b943-d05ee4080ab2")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "2378a925-c8de-4148-a3eb-4e72f560a906")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "CC0603JRNPO0BN100"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "21b30748-e52b-4a20-9e46-08ee79f49b03")
 			(effects
 				(font
 					(size 1 1)
@@ -12655,8 +12514,7 @@
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R113"
-			(at 0 1.83 180)
-			(unlocked yes)
+			(at 0 -1.905 180)
 			(layer "F.SilkS")
 			(uuid "e84d4a29-786a-4687-bccb-3e51fc793cd2")
 			(effects
@@ -12667,7 +12525,7 @@
 			)
 		)
 		(property "Value" "475k"
-			(at 0 -1.83 180)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "8e3bd5b9-08e7-4190-bd67-b64d17e29fa8")
@@ -12704,6 +12562,31 @@
 			(at 0 0 180)
 			(layer "F.SilkS")
 			(hide yes)
+			(uuid "7f181dce-8678-4a63-b0d9-ed34e7dbb509")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a8021fcd-bf69-4b15-b9a6-a98bf2a9b186")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 180)
+			(layer "F.SilkS")
+			(hide yes)
 			(uuid "226fab5b-bb4d-413c-a7d3-47a1a8c47747")
 			(effects
 				(font
@@ -12731,44 +12614,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "73fc690d-d860-4e47-82e6-341fbe823550")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 180)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "746e3bf8-4d67-4f72-99da-74f4b41b00c0")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "1206W4F4753T5E"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "0926429e-f8f7-4320-87e9-f0ebf1cc1f89")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "19bac9b3-6188-4ec4-9911-c5b82c2c3e94")
 			(effects
 				(font
 					(size 1 1)
@@ -13268,7 +13113,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R109"
-			(at 1.505 0 90)
+			(at 3.195 0 90)
 			(layer "F.SilkS")
 			(uuid "3e592a65-0dfe-4079-a81d-f4f38f19cb60")
 			(effects
@@ -13316,6 +13161,31 @@
 			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
+			(uuid "33402aa9-4d02-4f98-b255-48e1c35e935c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1001T5E"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4881affd-c18a-4764-9373-cb2a6c60e617")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 90)
+			(layer "F.SilkS")
+			(hide yes)
 			(uuid "be307327-bbfa-4009-917f-d0af16e49e67")
 			(effects
 				(font
@@ -13343,44 +13213,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f5b00fcd-657c-49cc-a089-4a639cca6410")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "9705cb60-7d7a-41b3-96da-ae1a259b6444")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "d822763a-597f-4cec-9397-d98dde2dded5")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "0603WAF1001T5E"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "ae033352-e85b-4666-b05a-a5b9f57cea7e")
 			(effects
 				(font
 					(size 1 1)
@@ -15257,7 +15089,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R106"
-			(at -3.195 0 180)
+			(at 0 1.505 180)
 			(layer "F.SilkS")
 			(uuid "848bfce9-c506-4cf7-8c2b-0d21c6943a86")
 			(effects
@@ -15305,6 +15137,31 @@
 			(at 0 0 180)
 			(layer "F.SilkS")
 			(hide yes)
+			(uuid "6f1bb401-e721-4461-9019-bc54db57932f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1500T5E"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a1d7ed6c-e55f-46cb-8fc4-0e7ff9ea094a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 180)
+			(layer "F.SilkS")
+			(hide yes)
 			(uuid "071bb97e-2ed9-42b4-9152-e15771e2adea")
 			(effects
 				(font
@@ -15332,44 +15189,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "1c7d1ff8-a1c7-49be-9873-dfec4b3ddf14")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 180)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "fde257d2-1a68-43f2-89f5-0c601702ba8b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "25570d73-aeb3-4b6d-bbce-e0417729f122")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "0603WAF1500T5E"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "a24050fc-0d9c-429c-934f-673bceb56006")
 			(effects
 				(font
 					(size 1 1)
@@ -16688,7 +16507,7 @@
 		(descr "BNC hembra 50 ohm a 90 grados, Kinghelm KH-BNC50-3511; pads segun el patron del fabricante")
 		(tags "BNC coaxial")
 		(property "Reference" "J101"
-			(at -8.675 13.55 90)
+			(at -9.615 13.55 90)
 			(layer "F.SilkS")
 			(uuid "b6f4d934-9135-48cf-908e-812364d21839")
 			(effects
@@ -16729,6 +16548,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "KH-BNC50-3511"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5d5f5f92-dfbf-47e4-b6d3-9fb58c55bea1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -18687,7 +18519,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R103"
-			(at 3.2 0 90)
+			(at -2.255 0 90)
 			(layer "F.SilkS")
 			(uuid "5a8b45a6-850f-4c2a-8398-ad3ede821068")
 			(effects
@@ -18735,6 +18567,31 @@
 			(at 0 0 270)
 			(layer "F.SilkS")
 			(hide yes)
+			(uuid "5a049f3b-300d-4d47-a35f-eaec81f40400")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "0603WAF4992T5E"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "809fb8ca-acff-4b30-923e-b44c06c2ec31")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 270)
+			(layer "F.SilkS")
+			(hide yes)
 			(uuid "934db2da-49de-4d17-9d66-46284846d852")
 			(effects
 				(font
@@ -18756,75 +18613,12 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 270)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "ab1e9945-6a23-4567-ac0d-4e0c41e83c55")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "0603WAF4992T5E"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "1675e473-54fd-4ff8-9072-8707258fa0a1")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "559b047a-d14b-422c-a1db-892e303e8b60")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 270)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "b6601b48-51b1-4298-a13d-31780a24c1a5")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "879d235e-f863-45bc-b251-8ebe47c3e76b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "0603WAF4992T5E"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "785f6794-e416-498c-8f04-4c5330e1514c")
 			(effects
 				(font
 					(size 1 1)
@@ -19196,19 +18990,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "4fce78fd-8489-46ee-9603-40aa75d4699d")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "7915b103-c8d2-40e5-abd8-fd257bb523e4")
 			(effects
 				(font
 					(size 1 1)
@@ -20107,7 +19888,7 @@
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C107"
-			(at 1.505 0 270)
+			(at 3.195 0 270)
 			(layer "F.SilkS")
 			(uuid "47b94c4c-8dc4-484a-9dce-76bd74aba8d7")
 			(effects
@@ -20155,6 +19936,31 @@
 			(at 0 0 270)
 			(layer "F.SilkS")
 			(hide yes)
+			(uuid "a16bb69b-aaf2-4495-b645-a8bd8201e18b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b7f92a8b-6e50-4510-9d00-e86f2367396e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 270)
+			(layer "F.SilkS")
+			(hide yes)
 			(uuid "7bc8a756-c4d5-407a-b457-38a23db3b6d5")
 			(effects
 				(font
@@ -20182,44 +19988,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d0f06a4b-208d-4e4e-86dd-5a68c1fe1f8a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 270)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "4b3d7b6b-8e08-42a0-896c-898549f7b2ae")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "9dcfc32b-0a7b-4bca-b3d3-0ef7d5432442")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "CC0603KRX7R9BB104"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "61086312-3d49-48e5-9e3c-5cbfa6440717")
 			(effects
 				(font
 					(size 1 1)
@@ -20406,18 +20174,6 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "9050a6c9-9083-4177-bacd-72c2e056417d")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
 			(at 0 0 0)
 			(unlocked yes)
@@ -20541,7 +20297,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R104"
-			(at -1.505 0 0)
+			(at 0 1.505 0)
 			(layer "F.SilkS")
 			(uuid "6d555dc9-f431-4ecd-8317-d4c56c32753d")
 			(effects
@@ -20589,6 +20345,31 @@
 			(at 0 0 180)
 			(layer "F.SilkS")
 			(hide yes)
+			(uuid "e52224dc-9a83-4ccd-a2dd-aff6f1c8b7e9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "0603WAF4990T5E"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cd6b0fe9-ec12-4b8a-aa37-6936cdaddefa")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 180)
+			(layer "F.SilkS")
+			(hide yes)
 			(uuid "061f94a3-d411-40a4-963e-dfedfc8905ed")
 			(effects
 				(font
@@ -20616,44 +20397,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "50f0cb84-c35d-41f4-804d-5d3c169d09b5")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 180)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "3628d241-0d49-4218-a774-19db4c99c6ce")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "58603ec4-4e70-4cad-a113-3dbc0595948f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "0603WAF4990T5E"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "a86d4bc2-c0eb-41e0-8082-3cd80cfa46eb")
 			(effects
 				(font
 					(size 1 1)
@@ -24678,7 +24421,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R105"
-			(at 0 3.195 180)
+			(at 0 -1.505 180)
 			(layer "F.SilkS")
 			(uuid "9737f335-0e0e-4740-a9c1-42cdbb4d6b3e")
 			(effects
@@ -24726,6 +24469,31 @@
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
+			(uuid "6e0bd08b-ecfc-445a-9f38-b501aba6118a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "0603WAF2490T5E"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dc35f48a-0ecd-4c76-8ebe-5702104b3233")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
 			(uuid "d7212c12-6fcd-4e6e-80ca-298036f92542")
 			(effects
 				(font
@@ -24753,44 +24521,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3b9d06aa-2934-44fc-b99c-60b580919069")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "7cda5d85-e126-4660-9815-8b5c2a4f5558")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "f69fd41a-7f81-4c9e-9216-d1f6b1152f23")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "0603WAF2490T5E"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "1301ec88-d085-42c1-90fa-31f952cba886")
 			(effects
 				(font
 					(size 1 1)
@@ -25010,7 +24740,7 @@
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C110"
-			(at -1.505 0 270)
+			(at 3.195 0 270)
 			(layer "F.SilkS")
 			(uuid "bc4205bb-10f9-4193-9b53-64ca99f9c817")
 			(effects
@@ -25058,6 +24788,31 @@
 			(at 0 0 270)
 			(layer "F.SilkS")
 			(hide yes)
+			(uuid "a0fa3d46-61d2-4719-8aa7-d3c52f6bb6fc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a6e3c618-6744-4125-9727-5531b88fd060")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 270)
+			(layer "F.SilkS")
+			(hide yes)
 			(uuid "5fb9a780-e600-49f6-9fb7-48a50600b861")
 			(effects
 				(font
@@ -25085,44 +24840,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a82afcdb-94ff-4f53-a73b-aae8fa2b0c2e")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 270)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "c10b44d3-068c-4f31-84f4-97e202581655")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "9a5cbc73-3d7c-494d-b8a3-f30be2087c18")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "CC0603KRX7R9BB104"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "db080595-bf35-4921-96d4-38d68c157b57")
 			(effects
 				(font
 					(size 1 1)
@@ -26624,19 +26341,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "9efd337c-07bb-4e0b-8af9-9532225a7c2b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CL10C181JB8NNNC"
 			(at 0 0 0)
 			(unlocked yes)
@@ -26760,7 +26464,7 @@
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C106"
-			(at 3.195 0 0)
+			(at 0 -1.505 0)
 			(layer "F.SilkS")
 			(uuid "e35eeb73-7ce2-48b8-9eec-e3060e9aed9d")
 			(effects
@@ -26808,6 +26512,31 @@
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
+			(uuid "1cca523d-fb94-4c54-b0ce-7cfff7b2de38")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "62a643b0-1577-4bdf-8be2-d560a38b981f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
 			(uuid "1d4fa9db-5de0-4d4f-8a64-d21d13ca0671")
 			(effects
 				(font
@@ -26835,44 +26564,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "70152ee2-d561-48c5-b706-c9d6699582ea")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "5a51daf0-cd4f-425d-9ac9-08cde7e85ada")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "a950034b-2e98-41b6-8784-6c35768a66a8")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "CC0603KRX7R9BB104"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "615b9ed9-259f-464b-b415-588836f64250")
 			(effects
 				(font
 					(size 1 1)
@@ -27566,7 +27257,7 @@
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C103"
-			(at 3.195 0 90)
+			(at -2.255 0 90)
 			(layer "F.SilkS")
 			(uuid "12066359-3954-47d6-aa1a-fbd70f97b056")
 			(effects
@@ -27614,6 +27305,31 @@
 			(at 0 0 270)
 			(layer "F.SilkS")
 			(hide yes)
+			(uuid "d65a4e76-68f8-477d-9454-ac8876b452bd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "CL10C181JB8NNNC"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c350b86a-6d40-4394-a1e8-c0e50b334268")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 270)
+			(layer "F.SilkS")
+			(hide yes)
 			(uuid "3b364fe8-9d5b-48b9-a781-e30b383356c7")
 			(effects
 				(font
@@ -27635,75 +27351,12 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 270)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "493a30f3-fcae-4058-abde-4859365cd0c5")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "CL10C181JB8NNNC"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "2986d0fb-6648-436f-9748-38bde1489fbc")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "99d5ec82-905b-420e-97c5-3ee99add5124")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 270)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "d02d40d7-7986-4404-8d9a-484f90d1f6d7")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "6ec6c528-7108-446c-814a-d4d072e21eae")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "CL10C181JB8NNNC"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "f7e01464-3d83-4bae-a924-b8d6d4ffe430")
 			(effects
 				(font
 					(size 1 1)
@@ -29045,7 +28698,7 @@
 		(descr "MSOP, 8 Pin (https://www.jedec.org/system/files/docs/mo-187F.pdf variant AA)")
 		(tags "MSOP SO")
 		(property "Reference" "U102"
-			(at 0 -2.525 0)
+			(at 0 2.525 0)
 			(layer "F.SilkS")
 			(uuid "7f4c0178-c491-483c-8e87-7dd48613e10d")
 			(effects
@@ -29093,6 +28746,31 @@
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
+			(uuid "54728033-189f-491d-9cd9-b86e64b06e2d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RS8752XM"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3ac66f96-32dd-4c7f-82d6-81b57d991836")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiLib_Generator" "package/gullwing"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
 			(uuid "11997798-0260-481c-bd61-9af0105dce02")
 			(effects
 				(font
@@ -29120,44 +28798,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8d1283de-0736-4dcd-a5ec-12dab0aac375")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "KiLib_Generator" "package/gullwing"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "bb61e01d-656b-481b-9caf-c66af809f193")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "RUNIC"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "bf84478c-25e1-48a4-b5ca-5790555e43cc")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "RS8752XM"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "73c711fd-d51f-49ed-90e2-0a36bbf7d74c")
 			(effects
 				(font
 					(size 1 1)
@@ -30445,7 +30085,7 @@
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "D101"
-			(at 0 2.475 270)
+			(at -3.645 0 270)
 			(layer "F.SilkS")
 			(uuid "3e11cb37-0796-43bd-90bd-84cb290efad4")
 			(effects
@@ -30493,6 +30133,31 @@
 			(at 0 0 270)
 			(layer "F.SilkS")
 			(hide yes)
+			(uuid "b50a9f32-6f2b-480c-b57a-d71e92b67d0f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "BAV199"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a0daa441-e37e-4bc3-a491-187b0c3f7bea")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiLib_Generator" "package/gullwing"
+			(at 0 0 270)
+			(layer "F.SilkS")
+			(hide yes)
 			(uuid "56521ec7-a45d-45a3-bbf5-b7e2c751234f")
 			(effects
 				(font
@@ -30520,44 +30185,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a939a3f3-c09f-4e55-aea0-de0559d0455d")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "KiLib_Generator" "package/gullwing"
-			(at 0 0 270)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "52daa794-f91c-4250-9229-886731ddab19")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "Jiangsu Changjing Electronics Technology Co., Ltd."
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "b3baa556-c71e-403c-94af-a3285411f1fc")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "BAV199"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "950754ba-1fb4-4a7f-aa05-92002a1bf5ed")
 			(effects
 				(font
 					(size 1 1)
@@ -30943,6 +30570,31 @@
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
+			(uuid "b6299d4f-1b81-48e1-ac41-d287913081f9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ef6317c2-9585-4d28-a167-b898361367a5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
 			(uuid "cd623ee2-fade-4a1a-bd6f-48f43829967f")
 			(effects
 				(font
@@ -30970,44 +30622,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "9413b265-b95f-4698-a8e6-9a76e7fac640")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "7e5da3b5-8041-452b-813b-604a8f7d39c9")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "10202909-0ac3-4bde-bc14-2ff3d83ab777")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "CC0603KRX7R9BB104"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "23344d80-fad7-4b89-8803-72bb0661356a")
 			(effects
 				(font
 					(size 1 1)
@@ -32152,6 +31766,31 @@
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
+			(uuid "023221ba-51d2-4f7a-938c-950f247500b6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "1206W4F4753T5E"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c6f519f4-65cf-46a2-bde9-122d4ed4b532")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
 			(uuid "efd1416a-4d4f-4173-aa76-eb93b81590d7")
 			(effects
 				(font
@@ -32179,44 +31818,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "6fbd21ea-c892-4219-89cf-7e26c4f61114")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "b0a7b856-142e-4727-9280-9cdf4d50322c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "86ecf21d-7a3f-40d1-9bcf-6d736ded703c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "1206W4F4753T5E"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "e8f3304e-fcef-4691-8602-e28e065a9298")
 			(effects
 				(font
 					(size 1 1)
@@ -32804,8 +32405,7 @@
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C111"
-			(at -1.43 0 270)
-			(unlocked yes)
+			(at 3.195 0 270)
 			(layer "F.SilkS")
 			(uuid "03d3ac86-2f80-411f-b419-0359bee49007")
 			(effects
@@ -32816,7 +32416,7 @@
 			)
 		)
 		(property "Value" "10pF/100V"
-			(at 1.43 0 270)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "b3b290d2-b636-4e57-9e1d-4087780c52d3")
@@ -32853,6 +32453,31 @@
 			(at 0 0 270)
 			(layer "F.SilkS")
 			(hide yes)
+			(uuid "26d321c9-62ab-46d6-9b03-e71def13312a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "653740b0-e5d9-4eeb-b10a-68922d5d2554")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 270)
+			(layer "F.SilkS")
+			(hide yes)
 			(uuid "23512cd0-8221-4d84-9734-482fdb9e7c37")
 			(effects
 				(font
@@ -32880,44 +32505,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c97e2ca9-4bad-4c63-9823-7abce1bc7518")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 270)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "14f3d445-c4c3-4cd6-ac9d-5f87603e39fd")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "CC0603JRNPO0BN100"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "9d79d5d0-c8e8-4aa6-a224-c991cae980c2")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "ef579285-ee3e-4fbc-b410-e88cb27820b2")
 			(effects
 				(font
 					(size 1 1)
@@ -33695,7 +33282,7 @@
 		(descr "SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf)")
 		(tags "SOIC SO")
 		(property "Reference" "U101"
-			(at 5.415 0 0)
+			(at 0 3.875 0)
 			(layer "F.SilkS")
 			(uuid "fb6ef84a-1e64-48a9-84a2-b8f8f8a2e7cc")
 			(effects
@@ -33743,6 +33330,31 @@
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
+			(uuid "bf55a33d-1c3e-4fa4-b3fb-081a7acb208c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "AiP8072SA8.TR"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b3026a25-743e-4804-b3e6-1cd35cce5f6b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiLib_Generator" "package/gullwing"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
 			(uuid "5252e286-27a1-42e4-b71d-dfc9222d34f7")
 			(effects
 				(font
@@ -33770,44 +33382,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3cbcff17-ab25-49da-81f2-b0ff9567c795")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "KiLib_Generator" "package/gullwing"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "0a66c36c-f19c-47fd-907b-68f9961cda19")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "Wuxi I-core"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "2c1f6a3e-36bd-4e24-91d4-5ecf7029728e")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "AiP8072SA8.TR"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "8e340430-5b10-4828-8189-61386c211e6e")
 			(effects
 				(font
 					(size 1 1)
@@ -34135,7 +33709,7 @@
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C104"
-			(at 3.2 0 90)
+			(at -2.255 0 90)
 			(layer "F.SilkS")
 			(uuid "eca26ddd-173b-4708-b985-15857670e1ea")
 			(effects
@@ -34183,6 +33757,31 @@
 			(at 0 0 270)
 			(layer "F.SilkS")
 			(hide yes)
+			(uuid "5a5b3c06-7337-4592-ad10-f0178976792c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "CL10C100JB8NNNC"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "881466ac-f1ae-42c8-8597-9b013be4c299")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 270)
+			(layer "F.SilkS")
+			(hide yes)
 			(uuid "a3cc782d-e353-49a0-8653-b43243ed1830")
 			(effects
 				(font
@@ -34204,75 +33803,12 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 270)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "58107f13-eaa7-437a-9a4a-3e64046d6823")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "CL10C100JB8NNNC"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "7bd435b9-c4e7-4281-8a42-14a3ed40b9b2")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "25931cfa-aa76-4e03-89fe-86b94b1c8f41")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 270)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "711674f9-7667-4cd2-91a9-0d40343e0a87")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "304a24f0-957b-45fe-8512-a326d402546c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "CL10C100JB8NNNC"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "b4950f4f-42ab-4d9e-9541-bff0dd06843a")
 			(effects
 				(font
 					(size 1 1)
@@ -36782,19 +36318,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "816599ff-6e9e-4556-90b3-c7b47be8e555")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "3c7f308c-5a2f-4482-93e2-7e60b13f8b88")
 			(effects
 				(font
 					(size 1 1)
@@ -42704,6 +42227,31 @@
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
+			(uuid "48c1b37e-0538-4da9-90c5-30393e8d5904")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "CL21B104KCFNNNE"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8c7b2085-9a5a-4b6d-a4ea-96fe4d9c2695")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
 			(uuid "9a9fb418-49af-434e-9086-07ecd8bbf7a7")
 			(effects
 				(font
@@ -42725,75 +42273,12 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "9fd0fb42-8ea2-4f77-a4c8-ccd6c3640d98")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "CL21B104KCFNNNE"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "c4f73813-cf7c-4071-9b94-0cb691f6fb1c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f5e19a58-486b-4f6e-a257-bad65a7b9b5a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "a4415df7-b00c-401d-be0a-1651b5076f0c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "f131d47c-cc9b-487d-ad77-a9864b94e275")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "CL21B104KCFNNNE"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "7d9d714f-90db-4a80-bb2c-92976bf7fa4e")
 			(effects
 				(font
 					(size 1 1)
@@ -42911,7 +42396,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R108"
-			(at 0 -1.505 0)
+			(at 0 1.505 0)
 			(layer "F.SilkS")
 			(uuid "23f4fc76-12f1-4a8a-9216-70be57685021")
 			(effects
@@ -42959,6 +42444,31 @@
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
+			(uuid "7c481690-20c0-437b-b4cc-1862a0c7f37a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1001T5E"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c50d12e8-9cad-4d78-920e-462c165a2583")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
 			(uuid "0d069785-0a77-45c3-aa25-4e615e783fe6")
 			(effects
 				(font
@@ -42986,44 +42496,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b4116db5-ff57-434e-a336-336a47fde170")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "4a74cbc5-eee5-459b-94e4-a5b927258555")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "f1896818-ec40-4d67-8f7e-d5850980fe94")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "0603WAF1001T5E"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "6d90aac8-bc23-4ac9-b880-bae2f2cd410c")
 			(effects
 				(font
 					(size 1 1)
@@ -43525,7 +42997,7 @@
 		(descr "TSSOP, 16 Pin (https://www.jedec.org/document_search?search_api_views_fulltext=MO-153)")
 		(tags "TSSOP SO JEDEC-MO-153-AB Texas_PW0016A Microchip-ST Toshiba-TSSOP16-P-0044-0.65A NXP-SOT403-1 Infineon-P-TSSOP-16-800")
 		(property "Reference" "U103"
-			(at 0 -3.525 0)
+			(at -2.335 -3.925 0)
 			(layer "F.SilkS")
 			(uuid "e53af6a9-c5e0-4d79-9c24-254105f58efd")
 			(effects
@@ -43573,6 +43045,31 @@
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
+			(uuid "71333894-bbae-413d-95d4-a4f35b5c8e57")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "CD74HC4051PWR"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "626e3dd3-ac3c-4163-ae00-9f10b774a066")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiLib_Generator" "package/gullwing"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
 			(uuid "813a00d9-93eb-46f4-b922-f89889343463")
 			(effects
 				(font
@@ -43600,44 +43097,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8abc3619-699e-4ae1-be94-43cf82d1cf24")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "KiLib_Generator" "package/gullwing"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "7946a985-8b76-43f3-a102-6ee6c9b49a8f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "Texas Instruments"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "17ad2fae-c6bb-4fa7-94c4-a04b06fb9683")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "CD74HC4051PWR"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "e116acff-2026-4328-8915-fce7afc6ba23")
 			(effects
 				(font
 					(size 1 1)
@@ -48646,8 +48105,7 @@
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R114"
-			(at 0 1.83 180)
-			(unlocked yes)
+			(at 0 1.905 180)
 			(layer "F.SilkS")
 			(uuid "6a14eb0b-457a-4daf-a5e7-d8f19ebea861")
 			(effects
@@ -48658,7 +48116,7 @@
 			)
 		)
 		(property "Value" "475k"
-			(at 0 -1.83 180)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "c85e58fd-54ab-4ca0-8466-8ff5ae8783af")
@@ -48695,6 +48153,31 @@
 			(at 0 0 180)
 			(layer "F.SilkS")
 			(hide yes)
+			(uuid "3bb5ed80-15cf-4282-aeb9-cee10c2806b0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6b885d74-3f8e-469b-a390-b4d6b6305d1f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 180)
+			(layer "F.SilkS")
+			(hide yes)
 			(uuid "8046367b-faaa-4601-bc6a-cf2b1d620bb6")
 			(effects
 				(font
@@ -48722,44 +48205,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "6f51dadd-32eb-432e-9627-79f50f853fd6")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 180)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "5d0952dc-cecc-4e8d-b858-523f50636357")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "1206W4F4753T5E"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "2c900a57-66e4-44e1-8c4c-5a51d4fb4c82")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "898c39cf-b3ce-4caf-a1ad-346dff3a1d0a")
 			(effects
 				(font
 					(size 1 1)
@@ -48875,7 +48320,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R107"
-			(at 3.195 0 0)
+			(at 0 -1.505 0)
 			(layer "F.SilkS")
 			(uuid "14e32fa1-289a-4e77-96e4-630e95d35c10")
 			(effects
@@ -48923,6 +48368,31 @@
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
+			(uuid "cbdf6eb4-20c5-4355-aeea-3e96a75dd68d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1000T5E"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "00566bd8-3c14-4aa9-8eff-d5d8aa2f14c8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
 			(uuid "80481ac5-f828-4466-bf05-7c086b1c43fd")
 			(effects
 				(font
@@ -48950,44 +48420,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "df4c0c35-b3fd-4fa3-a3ed-8037eaa86b95")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "e8fc9dcc-fa11-4052-8629-6a03d49d6473")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "eb04cdaa-8849-4f25-8d01-1c0966f912c4")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "0603WAF1000T5E"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "b12d225d-667c-4a0f-bd92-e47ccb52ef79")
 			(effects
 				(font
 					(size 1 1)
@@ -49875,7 +49307,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R112"
-			(at 1.505 0 270)
+			(at 3.195 0 270)
 			(layer "F.SilkS")
 			(uuid "f33c7715-b066-494c-8639-7750666ad663")
 			(effects
@@ -49923,6 +49355,31 @@
 			(at 0 0 270)
 			(layer "F.SilkS")
 			(hide yes)
+			(uuid "8a4d64e4-dd21-432b-b5c2-26aba9b6b068")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1002T5E"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "664af003-ddd8-44bc-975b-03ccc87cb095")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 270)
+			(layer "F.SilkS")
+			(hide yes)
 			(uuid "a82ef480-64c0-40b8-b527-7fb5cf7f9a40")
 			(effects
 				(font
@@ -49944,100 +49401,12 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 270)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "f4d3d1e4-6214-47ad-bbe5-d1fbab226432")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "0603WAF1002T5E"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "74e21033-42fc-431b-9a58-72188b8425fb")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 270)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "d79607e1-8f31-4a21-bd8e-1ab8e6508712")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "0603WAF1002T5E"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "5b775320-67d5-4bab-9b7a-f738f16ed471")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "822e354c-ed0e-4339-95e7-b5326b07c61b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 270)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "35e649f2-683a-44c8-b6c0-ee948384b82e")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "e7f28212-9eb0-47bf-8450-aad6ee99f479")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "0603WAF1002T5E"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "e3d62b72-5509-4c67-a92d-eef52dd832e1")
 			(effects
 				(font
 					(size 1 1)
@@ -55438,19 +54807,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "6f60e32b-48da-4832-9018-f2e4b2219d8d")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CL10C100JB8NNNC"
 			(at 0 0 0)
 			(unlocked yes)
@@ -57592,19 +56948,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "2dade611-6b90-4703-9fcc-02cbeef516d8")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CL21B104KCFNNNE"
 			(at 0 0 0)
 			(unlocked yes)
@@ -58160,6 +57503,31 @@
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
+			(uuid "a72be6ea-4c63-41a1-8a37-74c9f5047ca8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "758b3510-dcc1-4a86-81eb-fca7fd546f32")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
 			(uuid "2fa181ac-294f-446a-909d-28bcb251f70d")
 			(effects
 				(font
@@ -58187,44 +57555,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f7f3fdd8-8fdc-425f-80d5-32a5c9d4b9f9")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "a0a5fa57-b678-4d52-8a65-96b170bf4ac2")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "7d9f2d58-d455-4d8c-8c72-ba518ba79d1e")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "CC0603KRX7R9BB104"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "a39fedb3-8bde-4b45-968c-c9391bd77efb")
 			(effects
 				(font
 					(size 1 1)
@@ -60702,7 +60032,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R110"
-			(at 0 -1.505 0)
+			(at 0 1.505 0)
 			(layer "F.SilkS")
 			(uuid "0779f726-9d20-479c-94fe-1ec0f563a500")
 			(effects
@@ -60750,6 +60080,31 @@
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
+			(uuid "4eafdcb8-7f46-481d-a4e5-ca107eff0dfa")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1001T5E"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b1e48883-55a6-41e2-9344-bbfae2d0edb1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
 			(uuid "cf73e46a-a162-4ad9-a4eb-d9809421c344")
 			(effects
 				(font
@@ -60777,44 +60132,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "bdf57898-1054-46d0-9ec5-22c44ae9856e")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "63f8cc59-f1b5-41b7-9ad2-840fbef0d9b2")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "b4f884c7-b626-4394-965d-90cf726c41d0")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "0603WAF1001T5E"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "0cffe453-4f8a-4156-aee5-786fc335190f")
 			(effects
 				(font
 					(size 1 1)
