@@ -2440,6 +2440,126 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0 1.27)
+						(xy -1.016 1.905)
+						(xy 0 2.54)
+						(xy 1.016 1.905)
+						(xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:L_Small"
 			(pin_numbers
 				(hide yes)
@@ -2757,126 +2877,6 @@
 								(size 1.27 1.27)
 							)
 						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "power:PWR_FLAG"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#FLG"
-				(at 0 1.905 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "PWR_FLAG"
-				(at 0 3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Special symbol for telling ERC where power comes from"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "flag power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "PWR_FLAG_0_0"
-				(pin power_out line
-					(at 0 0 90)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "PWR_FLAG_0_1"
-				(polyline
-					(pts
-						(xy 0 0)
-						(xy 0 1.27)
-						(xy -1.016 1.905)
-						(xy 0 2.54)
-						(xy 1.016 1.905)
-						(xy 0 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
 					)
 				)
 			)
@@ -6124,6 +6124,12 @@
 		(uuid "dfdce4eb-bd1f-5d3f-8651-cb01b096cfca")
 	)
 	(junction
+		(at 274.32 154.94)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "38f4b9af-96ef-527d-b36f-a1583bf7897c")
+	)
+	(junction
 		(at 274.32 330.2)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7194,6 +7200,17 @@
 			(type default)
 		)
 		(uuid "d7e9662c-a998-56d2-b70c-19dccecb3234")
+	)
+	(wire
+		(pts
+			(xy 274.32 154.94)
+			(xy 269.24 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e689d6ea-4b1c-5e56-b2d2-559147b6ce47")
 	)
 	(wire
 		(pts
@@ -11521,6 +11538,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 269.24 154.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "da849772-8d12-5b17-873d-9887d64a30e6")
+		(property "Reference" "#FLG3007"
+			(at 269.24 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 269.24 151.34 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 269.24 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 269.24 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 269.24 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ec93e527-b9d6-565e-a238-3e93c24e5757")
+		)
+		(instances
+			(project "instrumento"
+				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/d947cb65-da5c-51bb-87ec-008fa5a0d590"
+					(reference "#FLG3007")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:L_Small")
 		(at 307.34 139.7 90)
 		(unit 1)
@@ -11756,8 +11850,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "9933e132-59f3-5d5a-8cf1-14db04f2c821")
-		(property "Reference" "#PWR3007"
+		(uuid "973f603f-d9ca-50f8-889d-e08e2dafc9af")
+		(property "Reference" "#PWR3008"
 			(at 325.12 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -11812,12 +11906,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "ceac107e-089e-5de1-9f9c-dc3982169e1e")
+			(uuid "1eaf7c55-96cb-5aed-8108-563386142c50")
 		)
 		(instances
 			(project "instrumento"
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/d947cb65-da5c-51bb-87ec-008fa5a0d590"
-					(reference "#PWR3007")
+					(reference "#PWR3008")
 					(unit 1)
 				)
 			)
@@ -11833,8 +11927,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "973f603f-d9ca-50f8-889d-e08e2dafc9af")
-		(property "Reference" "#PWR3008"
+		(uuid "86b25338-c317-546f-a81a-0bc2418c5a2d")
+		(property "Reference" "#PWR3009"
 			(at 317.5 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -11889,12 +11983,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "1eaf7c55-96cb-5aed-8108-563386142c50")
+			(uuid "74263e30-c7e6-55a9-ad17-fb06f4b5fd38")
 		)
 		(instances
 			(project "instrumento"
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/d947cb65-da5c-51bb-87ec-008fa5a0d590"
-					(reference "#PWR3008")
+					(reference "#PWR3009")
 					(unit 1)
 				)
 			)
@@ -11910,8 +12004,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "e2124a93-23a0-5c58-9a8c-3cf6c0b344e6")
-		(property "Reference" "#FLG3009"
+		(uuid "27bec05a-6246-5d81-acb6-75661ed7c13c")
+		(property "Reference" "#FLG3010"
 			(at 320.04 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -11966,19 +12060,18 @@
 			)
 		)
 		(pin "1"
-			(uuid "23e3e9f4-0ba6-5d95-9cfe-acb23a07b5ac")
+			(uuid "45171dc3-a904-5c65-8cb1-012660265555")
 		)
 		(instances
 			(project "instrumento"
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/d947cb65-da5c-51bb-87ec-008fa5a0d590"
-					(reference "#FLG3009")
+					(reference "#FLG3010")
 					(unit 1)
 				)
 			)
 		)
 	)
-	(text "L301: inductor polarizado (punto = pad 1). Orientarlo como en el
-layout de referencia de la guia \"Hardware design with RP2350\"."
+	(text "L301: inductor polarizado (punto = pad 1). Orientarlo como en el\nlayout de referencia de la guia \"Hardware design with RP2350\"."
 		(exclude_from_sim no)
 		(at 302.26 130.2 0)
 		(effects
@@ -12000,8 +12093,8 @@ layout de referencia de la guia \"Hardware design with RP2350\"."
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "0d6e813f-5682-50c1-b665-2afb23e4d9a5")
-		(property "Reference" "#PWR3010"
+		(uuid "6ccf0261-67d3-5d03-a983-514055482faf")
+		(property "Reference" "#PWR3011"
 			(at 299.72 278.13 0)
 			(hide yes)
 			(show_name no)
@@ -12056,12 +12149,12 @@ layout de referencia de la guia \"Hardware design with RP2350\"."
 			)
 		)
 		(pin "1"
-			(uuid "f6202428-1bba-5727-8451-7cee171fc0b6")
+			(uuid "b5e26b8d-2657-54a6-8ab5-51ba61ae4606")
 		)
 		(instances
 			(project "instrumento"
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/d947cb65-da5c-51bb-87ec-008fa5a0d590"
-					(reference "#PWR3010")
+					(reference "#PWR3011")
 					(unit 1)
 				)
 			)
@@ -12105,8 +12198,8 @@ layout de referencia de la guia \"Hardware design with RP2350\"."
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "6ccf0261-67d3-5d03-a983-514055482faf")
-		(property "Reference" "#PWR3011"
+		(uuid "d3933cfb-80c5-5317-85ea-fac2305b6fc7")
+		(property "Reference" "#PWR3012"
 			(at 154.94 327.66 0)
 			(hide yes)
 			(show_name no)
@@ -12161,12 +12254,12 @@ layout de referencia de la guia \"Hardware design with RP2350\"."
 			)
 		)
 		(pin "1"
-			(uuid "b5e26b8d-2657-54a6-8ab5-51ba61ae4606")
+			(uuid "a5d982f7-0081-55ce-89f4-7cea1522ca4a")
 		)
 		(instances
 			(project "instrumento"
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/d947cb65-da5c-51bb-87ec-008fa5a0d590"
-					(reference "#PWR3011")
+					(reference "#PWR3012")
 					(unit 1)
 				)
 			)
@@ -13694,8 +13787,8 @@ layout de referencia de la guia \"Hardware design with RP2350\"."
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "d3933cfb-80c5-5317-85ea-fac2305b6fc7")
-		(property "Reference" "#PWR3012"
+		(uuid "bd81642c-06df-54ad-95c8-e53dec44e439")
+		(property "Reference" "#PWR3013"
 			(at 299.72 335.28 0)
 			(hide yes)
 			(show_name no)
@@ -13750,12 +13843,12 @@ layout de referencia de la guia \"Hardware design with RP2350\"."
 			)
 		)
 		(pin "1"
-			(uuid "a5d982f7-0081-55ce-89f4-7cea1522ca4a")
+			(uuid "bbb0c2c3-ea8f-57ed-ad19-b30bf571385c")
 		)
 		(instances
 			(project "instrumento"
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/d947cb65-da5c-51bb-87ec-008fa5a0d590"
-					(reference "#PWR3012")
+					(reference "#PWR3013")
 					(unit 1)
 				)
 			)
@@ -13771,8 +13864,8 @@ layout de referencia de la guia \"Hardware design with RP2350\"."
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "bd81642c-06df-54ad-95c8-e53dec44e439")
-		(property "Reference" "#PWR3013"
+		(uuid "1e7e2459-dfa0-515b-ac61-8594549b0e80")
+		(property "Reference" "#PWR3014"
 			(at 317.5 327.66 0)
 			(hide yes)
 			(show_name no)
@@ -13827,12 +13920,12 @@ layout de referencia de la guia \"Hardware design with RP2350\"."
 			)
 		)
 		(pin "1"
-			(uuid "bbb0c2c3-ea8f-57ed-ad19-b30bf571385c")
+			(uuid "7de7ea77-9c79-54f8-92f6-2890121f8f2f")
 		)
 		(instances
 			(project "instrumento"
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/d947cb65-da5c-51bb-87ec-008fa5a0d590"
-					(reference "#PWR3013")
+					(reference "#PWR3014")
 					(unit 1)
 				)
 			)
@@ -14226,8 +14319,8 @@ layout de referencia de la guia \"Hardware design with RP2350\"."
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "1e7e2459-dfa0-515b-ac61-8594549b0e80")
-		(property "Reference" "#PWR3014"
+		(uuid "eba20f9a-ec2e-5e89-9f12-1e7b4e813750")
+		(property "Reference" "#PWR3015"
 			(at 347.98 335.28 0)
 			(hide yes)
 			(show_name no)
@@ -14282,12 +14375,12 @@ layout de referencia de la guia \"Hardware design with RP2350\"."
 			)
 		)
 		(pin "1"
-			(uuid "7de7ea77-9c79-54f8-92f6-2890121f8f2f")
+			(uuid "49660608-be50-56d9-937e-18729809e208")
 		)
 		(instances
 			(project "instrumento"
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/d947cb65-da5c-51bb-87ec-008fa5a0d590"
-					(reference "#PWR3014")
+					(reference "#PWR3015")
 					(unit 1)
 				)
 			)
@@ -14490,8 +14583,8 @@ layout de referencia de la guia \"Hardware design with RP2350\"."
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "eba20f9a-ec2e-5e89-9f12-1e7b4e813750")
-		(property "Reference" "#PWR3015"
+		(uuid "8e54df12-87f0-532f-8908-553b21cdb933")
+		(property "Reference" "#PWR3016"
 			(at 66.04 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -14546,12 +14639,12 @@ layout de referencia de la guia \"Hardware design with RP2350\"."
 			)
 		)
 		(pin "1"
-			(uuid "49660608-be50-56d9-937e-18729809e208")
+			(uuid "73ac7916-1659-506a-9dcf-22b70a0cbdec")
 		)
 		(instances
 			(project "instrumento"
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/d947cb65-da5c-51bb-87ec-008fa5a0d590"
-					(reference "#PWR3015")
+					(reference "#PWR3016")
 					(unit 1)
 				)
 			)
@@ -14567,8 +14660,8 @@ layout de referencia de la guia \"Hardware design with RP2350\"."
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "295b88c0-c09b-5c11-9716-4fc96d2718c0")
-		(property "Reference" "#FLG3016"
+		(uuid "0a10a1d3-9a50-5f9f-84ea-eb753b84d01b")
+		(property "Reference" "#FLG3017"
 			(at 71.12 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -14623,12 +14716,12 @@ layout de referencia de la guia \"Hardware design with RP2350\"."
 			)
 		)
 		(pin "1"
-			(uuid "345551ef-addf-5b37-819e-54d9fff1d03b")
+			(uuid "1a112acd-43a3-5272-8063-9a8fe0a92dce")
 		)
 		(instances
 			(project "instrumento"
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/d947cb65-da5c-51bb-87ec-008fa5a0d590"
-					(reference "#FLG3016")
+					(reference "#FLG3017")
 					(unit 1)
 				)
 			)
@@ -14756,8 +14849,8 @@ layout de referencia de la guia \"Hardware design with RP2350\"."
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "da1a5906-8153-57bf-9098-ad87f34f936c")
-		(property "Reference" "#PWR3017"
+		(uuid "77421223-0bb4-502b-98f5-aa76f185e230")
+		(property "Reference" "#PWR3018"
 			(at 73.66 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -14812,12 +14905,12 @@ layout de referencia de la guia \"Hardware design with RP2350\"."
 			)
 		)
 		(pin "1"
-			(uuid "c73f1594-a8ca-53f1-ae78-5bc0837cebd5")
+			(uuid "f0ed107d-abc9-545f-b895-8da86c7e832a")
 		)
 		(instances
 			(project "instrumento"
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/d947cb65-da5c-51bb-87ec-008fa5a0d590"
-					(reference "#PWR3017")
+					(reference "#PWR3018")
 					(unit 1)
 				)
 			)
@@ -14945,8 +15038,8 @@ layout de referencia de la guia \"Hardware design with RP2350\"."
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "77421223-0bb4-502b-98f5-aa76f185e230")
-		(property "Reference" "#PWR3018"
+		(uuid "c3317ff7-16cc-588c-bd18-abff18560726")
+		(property "Reference" "#PWR3019"
 			(at 86.36 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -15001,12 +15094,12 @@ layout de referencia de la guia \"Hardware design with RP2350\"."
 			)
 		)
 		(pin "1"
-			(uuid "f0ed107d-abc9-545f-b895-8da86c7e832a")
+			(uuid "eee46923-f609-5270-b610-648635723af8")
 		)
 		(instances
 			(project "instrumento"
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/d947cb65-da5c-51bb-87ec-008fa5a0d590"
-					(reference "#PWR3018")
+					(reference "#PWR3019")
 					(unit 1)
 				)
 			)
@@ -15022,8 +15115,8 @@ layout de referencia de la guia \"Hardware design with RP2350\"."
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "61f3eb59-3af8-58be-8fa7-7ee1d469bf64")
-		(property "Reference" "U301"
+		(uuid "584aa58d-f93e-522b-948f-2889aa59f9b0")
+		(property "Reference" "U302"
 			(at 96.98 74.78 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -15112,27 +15205,27 @@ layout de referencia de la guia \"Hardware design with RP2350\"."
 			)
 		)
 		(pin "1"
-			(uuid "4fba6e6b-c7e9-5173-883c-2a3bb3cf84f9")
+			(uuid "450b53d5-db2b-5b3c-b16d-280df13a9f90")
 		)
 		(pin "2"
-			(uuid "dcde33a4-928e-5b94-95bd-55c065b4506b")
+			(uuid "ca35cb3a-9e77-5c21-b266-92278ea79c65")
 		)
 		(pin "3"
-			(uuid "3a30bc2b-b276-5da1-a6cc-fd36f3d8548c")
+			(uuid "264a4524-8d48-5934-9de4-cac59895de05")
 		)
 		(pin "4"
-			(uuid "ea611f92-a68f-5f04-a7d2-b4e5403a52b2")
+			(uuid "fdd9e6f3-b3bc-52f2-a811-91e43197c06f")
 		)
 		(pin "5"
-			(uuid "0ccbc145-3800-5d82-8795-aa6c7953c416")
+			(uuid "0e9fa4a5-c43a-5311-9e53-b73a1f418bd9")
 		)
 		(pin "6"
-			(uuid "35cd3a95-cc62-5d3d-87e4-ae5495cd957e")
+			(uuid "18d30a39-b182-562a-99db-a32fd72cd1a9")
 		)
 		(instances
 			(project "instrumento"
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/d947cb65-da5c-51bb-87ec-008fa5a0d590"
-					(reference "U301")
+					(reference "U302")
 					(unit 1)
 				)
 			)
@@ -15148,8 +15241,8 @@ layout de referencia de la guia \"Hardware design with RP2350\"."
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "c3317ff7-16cc-588c-bd18-abff18560726")
-		(property "Reference" "#PWR3019"
+		(uuid "6b04af3c-60ac-5a6a-9d59-407d740d7731")
+		(property "Reference" "#PWR3020"
 			(at 93.98 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -15204,12 +15297,12 @@ layout de referencia de la guia \"Hardware design with RP2350\"."
 			)
 		)
 		(pin "1"
-			(uuid "eee46923-f609-5270-b610-648635723af8")
+			(uuid "21d4c778-b750-5642-bd69-7246a86de404")
 		)
 		(instances
 			(project "instrumento"
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/d947cb65-da5c-51bb-87ec-008fa5a0d590"
-					(reference "#PWR3019")
+					(reference "#PWR3020")
 					(unit 1)
 				)
 			)
@@ -15225,8 +15318,8 @@ layout de referencia de la guia \"Hardware design with RP2350\"."
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "6b04af3c-60ac-5a6a-9d59-407d740d7731")
-		(property "Reference" "#PWR3020"
+		(uuid "c075185a-54d7-5ded-a03b-a5298400c4d5")
+		(property "Reference" "#PWR3021"
 			(at 93.98 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -15281,12 +15374,12 @@ layout de referencia de la guia \"Hardware design with RP2350\"."
 			)
 		)
 		(pin "1"
-			(uuid "21d4c778-b750-5642-bd69-7246a86de404")
+			(uuid "ba7f309f-2036-577a-ab9d-83ba972d4a77")
 		)
 		(instances
 			(project "instrumento"
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/d947cb65-da5c-51bb-87ec-008fa5a0d590"
-					(reference "#PWR3020")
+					(reference "#PWR3021")
 					(unit 1)
 				)
 			)
@@ -15554,8 +15647,8 @@ layout de referencia de la guia \"Hardware design with RP2350\"."
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "c075185a-54d7-5ded-a03b-a5298400c4d5")
-		(property "Reference" "#PWR3021"
+		(uuid "306c5fc4-afcb-5480-acf1-1dcceea5416c")
+		(property "Reference" "#PWR3022"
 			(at 45.72 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -15610,12 +15703,12 @@ layout de referencia de la guia \"Hardware design with RP2350\"."
 			)
 		)
 		(pin "1"
-			(uuid "ba7f309f-2036-577a-ab9d-83ba972d4a77")
+			(uuid "5ca9574f-4a10-5c72-a783-81ef4b269fa0")
 		)
 		(instances
 			(project "instrumento"
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/d947cb65-da5c-51bb-87ec-008fa5a0d590"
-					(reference "#PWR3021")
+					(reference "#PWR3022")
 					(unit 1)
 				)
 			)
@@ -15649,8 +15742,7 @@ layout de referencia de la guia \"Hardware design with RP2350\"."
 		)
 		(uuid "0eb6456f-9841-5ebd-8151-035325a10c00")
 	)
-	(text "CC1/CC2: 5,1k a GND (dispositivo).
-D+/D-: 27R en serie, junto al RP2350."
+	(text "CC1/CC2: 5,1k a GND (dispositivo).\nD+/D-: 27R en serie, junto al RP2350."
 		(exclude_from_sim no)
 		(at 27.4 110.64 0)
 		(effects
@@ -15672,8 +15764,8 @@ D+/D-: 27R en serie, junto al RP2350."
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "584aa58d-f93e-522b-948f-2889aa59f9b0")
-		(property "Reference" "U302"
+		(uuid "c541b9e8-21fd-5750-a6bd-2343f43fbd4d")
+		(property "Reference" "U303"
 			(at 60.96 161.8 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -15762,33 +15854,33 @@ D+/D-: 27R en serie, junto al RP2350."
 			)
 		)
 		(pin "1"
-			(uuid "450b53d5-db2b-5b3c-b16d-280df13a9f90")
+			(uuid "7ef9c681-800b-51d5-bc58-6677dc14456f")
 		)
 		(pin "2"
-			(uuid "ca35cb3a-9e77-5c21-b266-92278ea79c65")
+			(uuid "bad46042-26aa-54be-9dbd-c62f5e37b47b")
 		)
 		(pin "3"
-			(uuid "264a4524-8d48-5934-9de4-cac59895de05")
+			(uuid "46c38b38-8001-5d72-aed1-85a8c724d44c")
 		)
 		(pin "4"
-			(uuid "fdd9e6f3-b3bc-52f2-a811-91e43197c06f")
+			(uuid "0cc36b0c-2a5f-5933-ab3d-ca19930fbcc0")
 		)
 		(pin "5"
-			(uuid "0e9fa4a5-c43a-5311-9e53-b73a1f418bd9")
+			(uuid "e91be170-2ae0-5304-8c7f-69e75dd56606")
 		)
 		(pin "6"
-			(uuid "18d30a39-b182-562a-99db-a32fd72cd1a9")
+			(uuid "c8e84aed-dd88-5533-8cc6-1aa8dca9fd2e")
 		)
 		(pin "7"
-			(uuid "727ebbf1-c5d0-5f05-bc18-204e795b7d6f")
+			(uuid "fe8c4a88-b0a7-5380-af67-1c33f7064da5")
 		)
 		(pin "8"
-			(uuid "f5e82b52-2377-5cb5-b791-a5577b6545aa")
+			(uuid "c59fb316-f76a-548f-9e36-37cf6386d220")
 		)
 		(instances
 			(project "instrumento"
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/d947cb65-da5c-51bb-87ec-008fa5a0d590"
-					(reference "U302")
+					(reference "U303")
 					(unit 1)
 				)
 			)
@@ -15864,8 +15956,8 @@ D+/D-: 27R en serie, junto al RP2350."
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "306c5fc4-afcb-5480-acf1-1dcceea5416c")
-		(property "Reference" "#PWR3022"
+		(uuid "0267ec57-ac14-5233-9b81-a39ba5ce447b")
+		(property "Reference" "#PWR3023"
 			(at 58.42 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -15920,12 +16012,12 @@ D+/D-: 27R en serie, junto al RP2350."
 			)
 		)
 		(pin "1"
-			(uuid "5ca9574f-4a10-5c72-a783-81ef4b269fa0")
+			(uuid "22246e1e-f8e6-5c21-b3c1-6c9e85e7ee3e")
 		)
 		(instances
 			(project "instrumento"
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/d947cb65-da5c-51bb-87ec-008fa5a0d590"
-					(reference "#PWR3022")
+					(reference "#PWR3023")
 					(unit 1)
 				)
 			)
@@ -16055,8 +16147,8 @@ D+/D-: 27R en serie, junto al RP2350."
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "0267ec57-ac14-5233-9b81-a39ba5ce447b")
-		(property "Reference" "#PWR3023"
+		(uuid "968013bc-241b-5957-ac9a-c1b76c07e5a9")
+		(property "Reference" "#PWR3024"
 			(at 66.04 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -16111,12 +16203,12 @@ D+/D-: 27R en serie, junto al RP2350."
 			)
 		)
 		(pin "1"
-			(uuid "22246e1e-f8e6-5c21-b3c1-6c9e85e7ee3e")
+			(uuid "3ce6d952-b402-5229-8d1a-b726d28520c0")
 		)
 		(instances
 			(project "instrumento"
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/d947cb65-da5c-51bb-87ec-008fa5a0d590"
-					(reference "#PWR3023")
+					(reference "#PWR3024")
 					(unit 1)
 				)
 			)
@@ -16132,8 +16224,8 @@ D+/D-: 27R en serie, junto al RP2350."
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "968013bc-241b-5957-ac9a-c1b76c07e5a9")
-		(property "Reference" "#PWR3024"
+		(uuid "66ead604-4035-5682-8370-cef3aee24186")
+		(property "Reference" "#PWR3025"
 			(at 58.42 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -16188,12 +16280,12 @@ D+/D-: 27R en serie, junto al RP2350."
 			)
 		)
 		(pin "1"
-			(uuid "3ce6d952-b402-5229-8d1a-b726d28520c0")
+			(uuid "12bbb173-cab2-5379-ab7e-6a9f573489b8")
 		)
 		(instances
 			(project "instrumento"
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/d947cb65-da5c-51bb-87ec-008fa5a0d590"
-					(reference "#PWR3024")
+					(reference "#PWR3025")
 					(unit 1)
 				)
 			)
@@ -16209,8 +16301,8 @@ D+/D-: 27R en serie, junto al RP2350."
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp yes)
-		(uuid "c541b9e8-21fd-5750-a6bd-2343f43fbd4d")
-		(property "Reference" "U303"
+		(uuid "7b77156d-81cc-5397-b039-a022bbd379ab")
+		(property "Reference" "U304"
 			(at 121.92 161.8 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -16299,33 +16391,33 @@ D+/D-: 27R en serie, junto al RP2350."
 			)
 		)
 		(pin "1"
-			(uuid "7ef9c681-800b-51d5-bc58-6677dc14456f")
+			(uuid "ee88c1f6-74c2-5c1c-b4da-128dec731b49")
 		)
 		(pin "2"
-			(uuid "bad46042-26aa-54be-9dbd-c62f5e37b47b")
+			(uuid "b3a5d8f1-4564-56d5-9d3e-34be054bcd78")
 		)
 		(pin "3"
-			(uuid "46c38b38-8001-5d72-aed1-85a8c724d44c")
+			(uuid "7e65a977-94e7-5678-adb0-2961e89639ee")
 		)
 		(pin "4"
-			(uuid "0cc36b0c-2a5f-5933-ab3d-ca19930fbcc0")
+			(uuid "6a49b581-cbea-5c03-9e21-940653cf5a6c")
 		)
 		(pin "5"
-			(uuid "e91be170-2ae0-5304-8c7f-69e75dd56606")
+			(uuid "e039015c-6c01-5223-a3e6-58ea8bca4c01")
 		)
 		(pin "6"
-			(uuid "c8e84aed-dd88-5533-8cc6-1aa8dca9fd2e")
+			(uuid "341fe004-72c2-53f3-a440-695d00da44cd")
 		)
 		(pin "7"
-			(uuid "fe8c4a88-b0a7-5380-af67-1c33f7064da5")
+			(uuid "ce2c395b-ebc5-5bee-bea8-7379ee337c6a")
 		)
 		(pin "8"
-			(uuid "c59fb316-f76a-548f-9e36-37cf6386d220")
+			(uuid "53aa2db6-a3fe-51bc-87de-32af2d6febf6")
 		)
 		(instances
 			(project "instrumento"
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/d947cb65-da5c-51bb-87ec-008fa5a0d590"
-					(reference "U303")
+					(reference "U304")
 					(unit 1)
 				)
 			)
@@ -16401,8 +16493,8 @@ D+/D-: 27R en serie, junto al RP2350."
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "66ead604-4035-5682-8370-cef3aee24186")
-		(property "Reference" "#PWR3025"
+		(uuid "c9445a64-b4d3-577e-9517-97392fa7f473")
+		(property "Reference" "#PWR3026"
 			(at 119.38 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -16457,12 +16549,12 @@ D+/D-: 27R en serie, junto al RP2350."
 			)
 		)
 		(pin "1"
-			(uuid "12bbb173-cab2-5379-ab7e-6a9f573489b8")
+			(uuid "9d90046f-b5a9-55ed-8dc9-9f1df9182442")
 		)
 		(instances
 			(project "instrumento"
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/d947cb65-da5c-51bb-87ec-008fa5a0d590"
-					(reference "#PWR3025")
+					(reference "#PWR3026")
 					(unit 1)
 				)
 			)
@@ -16592,8 +16684,8 @@ D+/D-: 27R en serie, junto al RP2350."
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "c9445a64-b4d3-577e-9517-97392fa7f473")
-		(property "Reference" "#PWR3026"
+		(uuid "b1f069f3-488a-511c-86ce-c522040850c7")
+		(property "Reference" "#PWR3027"
 			(at 127 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -16648,12 +16740,12 @@ D+/D-: 27R en serie, junto al RP2350."
 			)
 		)
 		(pin "1"
-			(uuid "9d90046f-b5a9-55ed-8dc9-9f1df9182442")
+			(uuid "e60ad2f2-f53a-5d10-ae46-c7f2020e9e21")
 		)
 		(instances
 			(project "instrumento"
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/d947cb65-da5c-51bb-87ec-008fa5a0d590"
-					(reference "#PWR3026")
+					(reference "#PWR3027")
 					(unit 1)
 				)
 			)
@@ -16669,8 +16761,8 @@ D+/D-: 27R en serie, junto al RP2350."
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "b1f069f3-488a-511c-86ce-c522040850c7")
-		(property "Reference" "#PWR3027"
+		(uuid "aeaf80b1-4fae-591f-9a84-1d02a6daa265")
+		(property "Reference" "#PWR3028"
 			(at 119.38 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -16725,12 +16817,12 @@ D+/D-: 27R en serie, junto al RP2350."
 			)
 		)
 		(pin "1"
-			(uuid "e60ad2f2-f53a-5d10-ae46-c7f2020e9e21")
+			(uuid "9036cac5-9c39-59f6-a5a6-8db11ed90df4")
 		)
 		(instances
 			(project "instrumento"
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/d947cb65-da5c-51bb-87ec-008fa5a0d590"
-					(reference "#PWR3027")
+					(reference "#PWR3028")
 					(unit 1)
 				)
 			)
@@ -16860,8 +16952,8 @@ D+/D-: 27R en serie, junto al RP2350."
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "aeaf80b1-4fae-591f-9a84-1d02a6daa265")
-		(property "Reference" "#PWR3028"
+		(uuid "b4aa744e-9dc8-5c97-af3a-a24345f3733d")
+		(property "Reference" "#PWR3029"
 			(at 101.6 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -16916,12 +17008,12 @@ D+/D-: 27R en serie, junto al RP2350."
 			)
 		)
 		(pin "1"
-			(uuid "9036cac5-9c39-59f6-a5a6-8db11ed90df4")
+			(uuid "5eb87927-a263-533e-97f0-e744dab57996")
 		)
 		(instances
 			(project "instrumento"
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/d947cb65-da5c-51bb-87ec-008fa5a0d590"
-					(reference "#PWR3028")
+					(reference "#PWR3029")
 					(unit 1)
 				)
 			)
@@ -17211,8 +17303,8 @@ D+/D-: 27R en serie, junto al RP2350."
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "b4aa744e-9dc8-5c97-af3a-a24345f3733d")
-		(property "Reference" "#PWR3029"
+		(uuid "d2adcaf6-bc6d-53d4-abba-eb55dd4dbe68")
+		(property "Reference" "#PWR3030"
 			(at 53.34 278.13 0)
 			(hide yes)
 			(show_name no)
@@ -17267,12 +17359,12 @@ D+/D-: 27R en serie, junto al RP2350."
 			)
 		)
 		(pin "1"
-			(uuid "5eb87927-a263-533e-97f0-e744dab57996")
+			(uuid "eb327723-523e-5307-baf7-6f7a39d393eb")
 		)
 		(instances
 			(project "instrumento"
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/d947cb65-da5c-51bb-87ec-008fa5a0d590"
-					(reference "#PWR3029")
+					(reference "#PWR3030")
 					(unit 1)
 				)
 			)
@@ -17522,8 +17614,8 @@ D+/D-: 27R en serie, junto al RP2350."
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "d2adcaf6-bc6d-53d4-abba-eb55dd4dbe68")
-		(property "Reference" "#PWR3030"
+		(uuid "803a6e43-e2d2-5275-9630-07f5be41bb1a")
+		(property "Reference" "#PWR3031"
 			(at 50.8 295.91 0)
 			(hide yes)
 			(show_name no)
@@ -17578,12 +17670,12 @@ D+/D-: 27R en serie, junto al RP2350."
 			)
 		)
 		(pin "1"
-			(uuid "eb327723-523e-5307-baf7-6f7a39d393eb")
+			(uuid "555a3f6a-42b4-59e5-9f4e-f6de8ce921f0")
 		)
 		(instances
 			(project "instrumento"
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/d947cb65-da5c-51bb-87ec-008fa5a0d590"
-					(reference "#PWR3030")
+					(reference "#PWR3031")
 					(unit 1)
 				)
 			)
@@ -17737,8 +17829,8 @@ D+/D-: 27R en serie, junto al RP2350."
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "803a6e43-e2d2-5275-9630-07f5be41bb1a")
-		(property "Reference" "#PWR3031"
+		(uuid "1a7229ee-2f2a-5cd2-8cf3-efc421704174")
+		(property "Reference" "#PWR3032"
 			(at 113.03 288.29 0)
 			(hide yes)
 			(show_name no)
@@ -17793,12 +17885,12 @@ D+/D-: 27R en serie, junto al RP2350."
 			)
 		)
 		(pin "1"
-			(uuid "555a3f6a-42b4-59e5-9f4e-f6de8ce921f0")
+			(uuid "d4753dd7-d4de-5e6b-b5eb-366d748d19d2")
 		)
 		(instances
 			(project "instrumento"
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/d947cb65-da5c-51bb-87ec-008fa5a0d590"
-					(reference "#PWR3031")
+					(reference "#PWR3032")
 					(unit 1)
 				)
 			)
@@ -18308,8 +18400,8 @@ D+/D-: 27R en serie, junto al RP2350."
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "7b77156d-81cc-5397-b039-a022bbd379ab")
-		(property "Reference" "U304"
+		(uuid "640657ed-80b7-5464-ba22-c9e7d62c5eae")
+		(property "Reference" "U305"
 			(at 463.55 106.66 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -18398,81 +18490,81 @@ D+/D-: 27R en serie, junto al RP2350."
 			)
 		)
 		(pin "1"
-			(uuid "ee88c1f6-74c2-5c1c-b4da-128dec731b49")
+			(uuid "8a04fdc4-a118-58c4-a405-4ea028786058")
 		)
 		(pin "10"
-			(uuid "560c3537-b670-5c30-b080-1a564e5bb489")
+			(uuid "592adecf-a8b7-5c4c-93a5-70141ff56337")
 		)
 		(pin "11"
-			(uuid "97038439-2b5a-5767-a02c-b80be105403a")
+			(uuid "5daaf910-2da6-5d0c-8a61-67749abd05cb")
 		)
 		(pin "12"
-			(uuid "9cb36bd7-bfee-5586-96f0-2c36d544a395")
+			(uuid "4838e1ba-1ff4-5b24-8b9b-47813fc2c286")
 		)
 		(pin "13"
-			(uuid "db4c2b9c-d94f-5304-8a86-764362bafb4f")
+			(uuid "18b47020-b917-58f7-8223-141e667c0241")
 		)
 		(pin "14"
-			(uuid "9882059e-c206-5696-9071-80b577cc56d4")
+			(uuid "6220ce4f-2e16-596a-8f4a-cc03c19b7d2f")
 		)
 		(pin "15"
-			(uuid "2639935c-6cd6-57ad-8bd2-60c91dde7a77")
+			(uuid "3975fbe5-36fa-51f0-b30d-0b07be60d8e8")
 		)
 		(pin "16"
-			(uuid "1033972a-37b9-538d-9275-b5db3b0f7679")
+			(uuid "e0e5f0c3-7b4c-5788-90ac-ca24064bea92")
 		)
 		(pin "17"
-			(uuid "9f30f7a4-cc77-5e01-8e3f-88349752bf3e")
+			(uuid "09a7275d-6c12-59dc-aaf6-f9920ada2656")
 		)
 		(pin "18"
-			(uuid "5f7b9edc-da38-5964-bf62-faed15135dcb")
+			(uuid "e404e0b6-0943-53d7-883e-acdfd9960e56")
 		)
 		(pin "19"
-			(uuid "66336734-9260-5242-9130-62aaa0d5c216")
+			(uuid "96244902-b613-55cd-ad5c-074398fa10bd")
 		)
 		(pin "2"
-			(uuid "b3a5d8f1-4564-56d5-9d3e-34be054bcd78")
+			(uuid "adb8b6ef-4cdb-505a-9c1c-fd9454b77cfe")
 		)
 		(pin "20"
-			(uuid "cca241da-7d28-55a3-a235-d3800307b4ef")
+			(uuid "0e38556c-6cfd-52d4-91cd-33bbc2b418d5")
 		)
 		(pin "21"
-			(uuid "896e3eec-a0f4-5b93-8056-b8f8990d8e40")
+			(uuid "90964042-59c8-53ae-b927-1495387de0b2")
 		)
 		(pin "22"
-			(uuid "a149315f-2376-589d-adfd-f91a14b88a54")
+			(uuid "d4de856b-0ff2-56d4-84d0-640f5d105f72")
 		)
 		(pin "23"
-			(uuid "4f5fa705-4d9c-5e8d-b4e1-22985a76dd47")
+			(uuid "b3d9a7b4-3190-50cc-ac2a-49592355c7b5")
 		)
 		(pin "24"
-			(uuid "8171e9c4-b33a-5265-bb12-1f321b6ed3b0")
+			(uuid "408b0494-e782-5023-9d22-d646659bc569")
 		)
 		(pin "3"
-			(uuid "7e65a977-94e7-5678-adb0-2961e89639ee")
+			(uuid "2a0d157e-9be6-5632-b888-70e7d7d92054")
 		)
 		(pin "4"
-			(uuid "6a49b581-cbea-5c03-9e21-940653cf5a6c")
+			(uuid "60f12ea5-5626-5295-ade2-71db23c09bce")
 		)
 		(pin "5"
-			(uuid "e039015c-6c01-5223-a3e6-58ea8bca4c01")
+			(uuid "8f1879e6-d378-5c9d-af4b-ef82280593d8")
 		)
 		(pin "6"
-			(uuid "341fe004-72c2-53f3-a440-695d00da44cd")
+			(uuid "a204d891-e440-5a64-b69a-6a89bf09c58a")
 		)
 		(pin "7"
-			(uuid "ce2c395b-ebc5-5bee-bea8-7379ee337c6a")
+			(uuid "31043727-2da7-5f56-8b53-b82b5dca89cd")
 		)
 		(pin "8"
-			(uuid "53aa2db6-a3fe-51bc-87de-32af2d6febf6")
+			(uuid "503d22a4-eba8-588f-ae7d-cdc8fac6a325")
 		)
 		(pin "9"
-			(uuid "32fdbd34-a079-5e46-baa3-d07a69e14763")
+			(uuid "a51ac366-e31d-569d-b7b2-bf0a1405f189")
 		)
 		(instances
 			(project "instrumento"
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/d947cb65-da5c-51bb-87ec-008fa5a0d590"
-					(reference "U304")
+					(reference "U305")
 					(unit 1)
 				)
 			)
@@ -18950,8 +19042,8 @@ D+/D-: 27R en serie, junto al RP2350."
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "1a7229ee-2f2a-5cd2-8cf3-efc421704174")
-		(property "Reference" "#PWR3032"
+		(uuid "bd98755a-caf2-5e5c-91c6-8c190ba9e88c")
+		(property "Reference" "#PWR3033"
 			(at 438.15 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -19006,12 +19098,12 @@ D+/D-: 27R en serie, junto al RP2350."
 			)
 		)
 		(pin "1"
-			(uuid "d4753dd7-d4de-5e6b-b5eb-366d748d19d2")
+			(uuid "a8182310-7c86-5f1d-a227-31f3bda2d083")
 		)
 		(instances
 			(project "instrumento"
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/d947cb65-da5c-51bb-87ec-008fa5a0d590"
-					(reference "#PWR3032")
+					(reference "#PWR3033")
 					(unit 1)
 				)
 			)
@@ -19027,8 +19119,8 @@ D+/D-: 27R en serie, junto al RP2350."
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "bd98755a-caf2-5e5c-91c6-8c190ba9e88c")
-		(property "Reference" "#PWR3033"
+		(uuid "5b74d429-3bb4-5db8-adac-d81cf6fabc9f")
+		(property "Reference" "#PWR3034"
 			(at 461.01 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -19083,12 +19175,12 @@ D+/D-: 27R en serie, junto al RP2350."
 			)
 		)
 		(pin "1"
-			(uuid "a8182310-7c86-5f1d-a227-31f3bda2d083")
+			(uuid "bdd9e6c4-0342-5fc8-9048-5d066da3f902")
 		)
 		(instances
 			(project "instrumento"
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/d947cb65-da5c-51bb-87ec-008fa5a0d590"
-					(reference "#PWR3033")
+					(reference "#PWR3034")
 					(unit 1)
 				)
 			)
@@ -19218,8 +19310,8 @@ D+/D-: 27R en serie, junto al RP2350."
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "5b74d429-3bb4-5db8-adac-d81cf6fabc9f")
-		(property "Reference" "#PWR3034"
+		(uuid "825fda45-12b7-5630-810f-64339a61492d")
+		(property "Reference" "#PWR3035"
 			(at 468.63 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -19274,12 +19366,12 @@ D+/D-: 27R en serie, junto al RP2350."
 			)
 		)
 		(pin "1"
-			(uuid "bdd9e6c4-0342-5fc8-9048-5d066da3f902")
+			(uuid "c7697346-7235-5bdc-8029-b84f6a2d69b1")
 		)
 		(instances
 			(project "instrumento"
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/d947cb65-da5c-51bb-87ec-008fa5a0d590"
-					(reference "#PWR3034")
+					(reference "#PWR3035")
 					(unit 1)
 				)
 			)
@@ -19295,8 +19387,8 @@ D+/D-: 27R en serie, junto al RP2350."
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "825fda45-12b7-5630-810f-64339a61492d")
-		(property "Reference" "#PWR3035"
+		(uuid "9e943aca-ce15-505c-8685-f09abc1275d4")
+		(property "Reference" "#PWR3036"
 			(at 461.01 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -19351,12 +19443,12 @@ D+/D-: 27R en serie, junto al RP2350."
 			)
 		)
 		(pin "1"
-			(uuid "c7697346-7235-5bdc-8029-b84f6a2d69b1")
+			(uuid "70f4f085-228d-5bec-a2f1-3ea35ee8c136")
 		)
 		(instances
 			(project "instrumento"
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/d947cb65-da5c-51bb-87ec-008fa5a0d590"
-					(reference "#PWR3035")
+					(reference "#PWR3036")
 					(unit 1)
 				)
 			)
@@ -19486,8 +19578,8 @@ D+/D-: 27R en serie, junto al RP2350."
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "9e943aca-ce15-505c-8685-f09abc1275d4")
-		(property "Reference" "#PWR3036"
+		(uuid "e2bf8afa-bb93-52d5-b433-ae7d8995a515")
+		(property "Reference" "#PWR3037"
 			(at 415.29 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -19542,12 +19634,12 @@ D+/D-: 27R en serie, junto al RP2350."
 			)
 		)
 		(pin "1"
-			(uuid "70f4f085-228d-5bec-a2f1-3ea35ee8c136")
+			(uuid "f30fd669-7867-5ee4-a508-5d8752162990")
 		)
 		(instances
 			(project "instrumento"
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/d947cb65-da5c-51bb-87ec-008fa5a0d590"
-					(reference "#PWR3036")
+					(reference "#PWR3037")
 					(unit 1)
 				)
 			)
@@ -19701,8 +19793,8 @@ D+/D-: 27R en serie, junto al RP2350."
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "e2bf8afa-bb93-52d5-b433-ae7d8995a515")
-		(property "Reference" "#PWR3037"
+		(uuid "1f80edda-fb55-52d9-b919-48e9b1364d4b")
+		(property "Reference" "#PWR3038"
 			(at 425.45 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -19757,12 +19849,12 @@ D+/D-: 27R en serie, junto al RP2350."
 			)
 		)
 		(pin "1"
-			(uuid "f30fd669-7867-5ee4-a508-5d8752162990")
+			(uuid "9c9b424a-c42e-59e2-b83f-e200de4e25b6")
 		)
 		(instances
 			(project "instrumento"
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/d947cb65-da5c-51bb-87ec-008fa5a0d590"
-					(reference "#PWR3037")
+					(reference "#PWR3038")
 					(unit 1)
 				)
 			)
@@ -20036,8 +20128,8 @@ D+/D-: 27R en serie, junto al RP2350."
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "1f80edda-fb55-52d9-b919-48e9b1364d4b")
-		(property "Reference" "#PWR3038"
+		(uuid "bd0e889c-722d-5adb-8342-84469774161c")
+		(property "Reference" "#PWR3039"
 			(at 430.53 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -20092,12 +20184,12 @@ D+/D-: 27R en serie, junto al RP2350."
 			)
 		)
 		(pin "1"
-			(uuid "9c9b424a-c42e-59e2-b83f-e200de4e25b6")
+			(uuid "34de6a9f-bd3e-5a84-9c50-52da2d5df3f4")
 		)
 		(instances
 			(project "instrumento"
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/d947cb65-da5c-51bb-87ec-008fa5a0d590"
-					(reference "#PWR3038")
+					(reference "#PWR3039")
 					(unit 1)
 				)
 			)
@@ -20347,8 +20439,8 @@ D+/D-: 27R en serie, junto al RP2350."
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "bd0e889c-722d-5adb-8342-84469774161c")
-		(property "Reference" "#PWR3039"
+		(uuid "9a108aee-371d-56f5-998d-edf4d9273bc0")
+		(property "Reference" "#PWR3040"
 			(at 430.53 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -20403,12 +20495,12 @@ D+/D-: 27R en serie, junto al RP2350."
 			)
 		)
 		(pin "1"
-			(uuid "34de6a9f-bd3e-5a84-9c50-52da2d5df3f4")
+			(uuid "82e41253-7190-5de4-a445-478deb6deaa3")
 		)
 		(instances
 			(project "instrumento"
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/d947cb65-da5c-51bb-87ec-008fa5a0d590"
-					(reference "#PWR3039")
+					(reference "#PWR3040")
 					(unit 1)
 				)
 			)
@@ -20442,9 +20534,7 @@ D+/D-: 27R en serie, junto al RP2350."
 		)
 		(uuid "a347be5f-7e29-5bd1-8ad1-d5480f80430b")
 	)
-	(text "P00-P07 y P16 tienen el estado seguro fijado del lado del destino
-(pull-down 10k / pull-up). P10-P13: pull-up 10k a VIO junto a los
-74LVC8T245; el firmware solo los baja o los suelta (entrada)."
+	(text "P00-P07 y P16 tienen el estado seguro fijado del lado del destino\n(pull-down 10k / pull-up). P10-P13: pull-up 10k a VIO junto a los\n74LVC8T245; el firmware solo los baja o los suelta (entrada)."
 		(exclude_from_sim no)
 		(at 407.13 179.6 0)
 		(effects
@@ -20840,8 +20930,8 @@ D+/D-: 27R en serie, junto al RP2350."
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "9a108aee-371d-56f5-998d-edf4d9273bc0")
-		(property "Reference" "#PWR3040"
+		(uuid "bc1733bb-a40b-56bd-8166-422abc4f3a74")
+		(property "Reference" "#PWR3041"
 			(at 433.07 307.34 0)
 			(hide yes)
 			(show_name no)
@@ -20896,12 +20986,12 @@ D+/D-: 27R en serie, junto al RP2350."
 			)
 		)
 		(pin "1"
-			(uuid "82e41253-7190-5de4-a445-478deb6deaa3")
+			(uuid "0c40000b-1a50-51b5-a7a6-5f6270780077")
 		)
 		(instances
 			(project "instrumento"
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/d947cb65-da5c-51bb-87ec-008fa5a0d590"
-					(reference "#PWR3040")
+					(reference "#PWR3041")
 					(unit 1)
 				)
 			)
@@ -21031,8 +21121,8 @@ D+/D-: 27R en serie, junto al RP2350."
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "bc1733bb-a40b-56bd-8166-422abc4f3a74")
-		(property "Reference" "#PWR3041"
+		(uuid "b74b0241-f46f-5642-b291-bb0fccca7080")
+		(property "Reference" "#PWR3042"
 			(at 443.23 307.34 0)
 			(hide yes)
 			(show_name no)
@@ -21087,12 +21177,12 @@ D+/D-: 27R en serie, junto al RP2350."
 			)
 		)
 		(pin "1"
-			(uuid "0c40000b-1a50-51b5-a7a6-5f6270780077")
+			(uuid "255b38d9-3ff3-546f-8530-6b120b7fbed7")
 		)
 		(instances
 			(project "instrumento"
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/d947cb65-da5c-51bb-87ec-008fa5a0d590"
-					(reference "#PWR3041")
+					(reference "#PWR3042")
 					(unit 1)
 				)
 			)

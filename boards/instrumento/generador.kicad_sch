@@ -3260,42 +3260,6 @@
 	)
 	(wire
 		(pts
-			(xy 218.44 101.6)
-			(xy 223.52 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 190 0 0 1)
-		)
-		(uuid "789a9496-5894-5b17-9ac4-0d5d8d72823c")
-	)
-	(wire
-		(pts
-			(xy 223.52 101.6)
-			(xy 231.14 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 190 0 0 1)
-		)
-		(uuid "44229a64-0834-54b1-9fd1-b220cabe3328")
-	)
-	(wire
-		(pts
-			(xy 231.14 101.6)
-			(xy 243.84 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 190 0 0 1)
-		)
-		(uuid "d6f4fb18-fab8-5a74-8a64-ad4d46730e38")
-	)
-	(wire
-		(pts
 			(xy 236.22 96.52)
 			(xy 236.22 93.98)
 		)
@@ -3326,6 +3290,42 @@
 			(type default)
 		)
 		(uuid "7d43c5af-a49b-5bec-9291-d2910e7b29fd")
+	)
+	(wire
+		(pts
+			(xy 218.44 101.6)
+			(xy 223.52 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 190 0 0 1)
+		)
+		(uuid "789a9496-5894-5b17-9ac4-0d5d8d72823c")
+	)
+	(wire
+		(pts
+			(xy 223.52 101.6)
+			(xy 231.14 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 190 0 0 1)
+		)
+		(uuid "44229a64-0834-54b1-9fd1-b220cabe3328")
+	)
+	(wire
+		(pts
+			(xy 231.14 101.6)
+			(xy 251.46 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 190 0 0 1)
+		)
+		(uuid "f6ea2402-5d56-533c-959f-412e9b27a95b")
 	)
 	(wire
 		(pts
@@ -6216,9 +6216,7 @@
 		)
 		(uuid "68735935-b64b-56a9-8d90-ebed2db7bd4e")
 	)
-	(text "FSADJ 1,91k: fondo de escala 20 mA.
-SLEEP con 10k a 3V3A: arranca apagado.
-NC (9-14, 25) a GND segun hoja de datos."
+	(text "FSADJ 1,91k: fondo de escala 20 mA.\nSLEEP con 10k a 3V3A: arranca apagado.\nNC (9-14, 25) a GND segun hoja de datos."
 		(exclude_from_sim no)
 		(at 43.18 134.62 0)
 		(effects
@@ -7965,8 +7963,7 @@ NC (9-14, 25) a GND segun hoja de datos."
 		)
 		(uuid "cd36ebcb-b5d5-5165-bc26-ab9c6be1bf64")
 	)
-	(text "Vout = 4,53k / 1k x (V_IOUTA - V_IOUTB): +-4,53 V en vacio.
-Autocal: jumper entre 1-2 lleva W1 a CH1; entre 2-3, a CH2."
+	(text "Vout = 4,53k / 1k x (V_IOUTA - V_IOUTB): +-4,53 V en vacio.\nAutocal: jumper entre 1-2 lleva W1 a CH1; entre 2-3, a CH2."
 		(exclude_from_sim no)
 		(at 165.1 127 0)
 		(effects

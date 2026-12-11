@@ -92,7 +92,6 @@ def build(sh):
     r = two(sh, 'R49R9', (xo + 5.08, out[1]), 'R', side='U')
     sh.wire(out, r[1], color=A)
     xw = r[2][0] + 12.7
-    sh.wire(r[2], (xw + 12.7, out[1]), color=A)
     d = part(sh, 'BAV199', 'instrumento:BAV199', xw + 5.08, out[1], prefix='D', refpos=(2.0, -1.0, 'left'), valpos=(2.0, 1.2, 'left'))
     e = stub(sh, d['2'], (0, -1), 2.54)
     pwr(sh, '+5VA', e)
@@ -101,6 +100,7 @@ def build(sh):
     j = part(sh, 'BNC', 'Connector:Conn_Coaxial', xw + 20.32 + 5.08, out[1], prefix='J', value='W1 (BNC)',
              refpos=(2.0, -4.5, 'left'), valpos=(2.0, -2.3, 'left'))
     pin_gnd(sh, j, '2')
+    sh.wire(r[2], j['1'], color=A)
     # autocal header: 1 CH1, 2 W1, 3 CH2
     h = part(sh, 'H3', 'Connector_Generic:Conn_01x03', xw + 2.54, out[1] + 22.86, prefix='J', value='Autocal',
              refpos=(2.0, -5.5, 'left'), valpos=(2.0, 5.5, 'left'))

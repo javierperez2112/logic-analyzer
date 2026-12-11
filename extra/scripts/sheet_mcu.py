@@ -13,7 +13,7 @@ for i in range(8):
 
 def build(sh):
     X, Y = 300.0, 215.9
-    u = part(sh, 'RP2350B', 'MCU_RaspberryPi:RP2350B', X, Y, ref='U301',
+    u = part(sh, 'RP2350B', 'MCU_RaspberryPi:RP2350B', X, Y,
              refpos=(14.0, -54.0, 'left'), valpos=(14.0, -51.5, 'left'))
     # ---------------- right side: GPIO0..39 -> global labels
     for g in range(40):
@@ -69,8 +69,9 @@ def build(sh):
     sh.wire(a, na)
     ra = two(sh, 'R33s', na, 'U', side='L')
     pwr(sh, '+3V3', ra[2])
-    sh.wire(na, (na[0] - 7.62, na[1]))
+    sh.wire(na, (na[0] - 12.7, na[1]))
     decap(sh, 'C4u7s', na[0] - 7.62, na[1], side='L')
+    flag(sh, (na[0] - 12.7, na[1]))
     # switching regulator: LX -> L -> DVDD ; FB and DVDD pins on DVDD rail
     lx = top['VREG_LX']
     yl = ytop - 20.32

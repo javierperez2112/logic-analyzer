@@ -5318,8 +5318,7 @@
 		)
 		(uuid "d11fe36e-5669-50dd-bccb-c59298064d1c")
 	)
-	(text "Compensar: R1 x C1 = R2 x (C2 + Cin + Cajuste).
-Nodo atenuado: +-1 V a fondo de escala x1."
+	(text "Compensar: R1 x C1 = R2 x (C2 + Cin + Cajuste).\nNodo atenuado: +-1 V a fondo de escala x1."
 		(exclude_from_sim no)
 		(at 20.32 95 0)
 		(effects
@@ -6741,6 +6740,87 @@ Nodo atenuado: +-1 V a fondo de escala x1."
 			)
 		)
 	)
+	(symbol
+		(lib_id "power:GND")
+		(at 137.16 149.86 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "005c60c2-4002-5ee7-847f-32a729816a05")
+		(property "Reference" "#PWR1009"
+			(at 137.16 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 137.16 153.67 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 137.16 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 137.16 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 137.16 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3a6a8a7c-a55a-5de3-9935-dbf4c5512b2e")
+		)
+		(instances
+			(project "instrumento"
+				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/ccdb357e-46ab-5002-b0f1-d3dc11ac5e2d"
+					(reference "#PWR1009")
+					(unit 1)
+				)
+				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/97181dc1-77e9-5482-9b6a-4a4d229a3f2d"
+					(reference "#PWR2009")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(hierarchical_label "G0"
 		(shape input)
 		(at 129.54 144.78 180)
@@ -6870,6 +6950,87 @@ Nodo atenuado: +-1 V a fondo de escala x1."
 			)
 		)
 	)
+	(symbol
+		(lib_id "power:GND")
+		(at 132.08 152.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b5d3d534-f399-5c3e-af7e-575149dc782a")
+		(property "Reference" "#PWR1010"
+			(at 132.08 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 132.08 156.21 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 132.08 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.08 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 132.08 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "512add73-13d9-54d8-a47c-276ae0407768")
+		)
+		(instances
+			(project "instrumento"
+				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/ccdb357e-46ab-5002-b0f1-d3dc11ac5e2d"
+					(reference "#PWR1010")
+					(unit 1)
+				)
+				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/97181dc1-77e9-5482-9b6a-4a4d229a3f2d"
+					(reference "#PWR2010")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(hierarchical_label "G1"
 		(shape input)
 		(at 124.46 147.32 180)
@@ -6891,8 +7052,8 @@ Nodo atenuado: +-1 V a fondo de escala x1."
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "005c60c2-4002-5ee7-847f-32a729816a05")
-		(property "Reference" "#PWR1009"
+		(uuid "16bfffb1-852f-5646-a94a-9e9786a9456c")
+		(property "Reference" "#PWR1011"
 			(at 147.32 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -6947,16 +7108,16 @@ Nodo atenuado: +-1 V a fondo de escala x1."
 			)
 		)
 		(pin "1"
-			(uuid "3a6a8a7c-a55a-5de3-9935-dbf4c5512b2e")
+			(uuid "d07dbf6e-a746-537c-a13e-b04b005f8783")
 		)
 		(instances
 			(project "instrumento"
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/ccdb357e-46ab-5002-b0f1-d3dc11ac5e2d"
-					(reference "#PWR1009")
+					(reference "#PWR1011")
 					(unit 1)
 				)
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/97181dc1-77e9-5482-9b6a-4a4d229a3f2d"
-					(reference "#PWR2009")
+					(reference "#PWR2011")
 					(unit 1)
 				)
 			)
@@ -6972,8 +7133,8 @@ Nodo atenuado: +-1 V a fondo de escala x1."
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "b5d3d534-f399-5c3e-af7e-575149dc782a")
-		(property "Reference" "#PWR1010"
+		(uuid "ba4b38ce-339e-5837-a631-b7cdb2b66edb")
+		(property "Reference" "#PWR1012"
 			(at 157.48 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -7028,16 +7189,16 @@ Nodo atenuado: +-1 V a fondo de escala x1."
 			)
 		)
 		(pin "1"
-			(uuid "512add73-13d9-54d8-a47c-276ae0407768")
+			(uuid "aec91fe0-520f-51f3-bb67-b91b6bcb6586")
 		)
 		(instances
 			(project "instrumento"
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/ccdb357e-46ab-5002-b0f1-d3dc11ac5e2d"
-					(reference "#PWR1010")
+					(reference "#PWR1012")
 					(unit 1)
 				)
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/97181dc1-77e9-5482-9b6a-4a4d229a3f2d"
-					(reference "#PWR2010")
+					(reference "#PWR2012")
 					(unit 1)
 				)
 			)
@@ -7171,8 +7332,8 @@ Nodo atenuado: +-1 V a fondo de escala x1."
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "16bfffb1-852f-5646-a94a-9e9786a9456c")
-		(property "Reference" "#PWR1011"
+		(uuid "3f1614f1-eae6-5493-9d1e-12ac02f08f13")
+		(property "Reference" "#PWR1013"
 			(at 149.86 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -7227,16 +7388,16 @@ Nodo atenuado: +-1 V a fondo de escala x1."
 			)
 		)
 		(pin "1"
-			(uuid "d07dbf6e-a746-537c-a13e-b04b005f8783")
+			(uuid "c679d858-0c3f-5fea-a04e-7edd98743b4e")
 		)
 		(instances
 			(project "instrumento"
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/ccdb357e-46ab-5002-b0f1-d3dc11ac5e2d"
-					(reference "#PWR1011")
+					(reference "#PWR1013")
 					(unit 1)
 				)
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/97181dc1-77e9-5482-9b6a-4a4d229a3f2d"
-					(reference "#PWR2011")
+					(reference "#PWR2013")
 					(unit 1)
 				)
 			)
@@ -7252,8 +7413,8 @@ Nodo atenuado: +-1 V a fondo de escala x1."
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "ba4b38ce-339e-5837-a631-b7cdb2b66edb")
-		(property "Reference" "#PWR1012"
+		(uuid "4ac3da7b-eae5-587f-87c7-83ed5c63aab6")
+		(property "Reference" "#PWR1014"
 			(at 157.48 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -7308,16 +7469,16 @@ Nodo atenuado: +-1 V a fondo de escala x1."
 			)
 		)
 		(pin "1"
-			(uuid "aec91fe0-520f-51f3-bb67-b91b6bcb6586")
+			(uuid "b19ab5e3-0354-5f35-89ab-84f52128f677")
 		)
 		(instances
 			(project "instrumento"
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/ccdb357e-46ab-5002-b0f1-d3dc11ac5e2d"
-					(reference "#PWR1012")
+					(reference "#PWR1014")
 					(unit 1)
 				)
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/97181dc1-77e9-5482-9b6a-4a4d229a3f2d"
-					(reference "#PWR2012")
+					(reference "#PWR2014")
 					(unit 1)
 				)
 			)
@@ -7333,8 +7494,8 @@ Nodo atenuado: +-1 V a fondo de escala x1."
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "3f1614f1-eae6-5493-9d1e-12ac02f08f13")
-		(property "Reference" "#PWR1013"
+		(uuid "36482afb-a3ec-51e1-895a-6879fb9a6b1b")
+		(property "Reference" "#PWR1015"
 			(at 160.02 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -7389,16 +7550,16 @@ Nodo atenuado: +-1 V a fondo de escala x1."
 			)
 		)
 		(pin "1"
-			(uuid "c679d858-0c3f-5fea-a04e-7edd98743b4e")
+			(uuid "4abc2afb-a119-5089-b7d0-26411cd5d585")
 		)
 		(instances
 			(project "instrumento"
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/ccdb357e-46ab-5002-b0f1-d3dc11ac5e2d"
-					(reference "#PWR1013")
+					(reference "#PWR1015")
 					(unit 1)
 				)
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/97181dc1-77e9-5482-9b6a-4a4d229a3f2d"
-					(reference "#PWR2013")
+					(reference "#PWR2015")
 					(unit 1)
 				)
 			)
@@ -7532,8 +7693,8 @@ Nodo atenuado: +-1 V a fondo de escala x1."
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "4ac3da7b-eae5-587f-87c7-83ed5c63aab6")
-		(property "Reference" "#PWR1014"
+		(uuid "71b788ab-79b1-50e3-9550-d1ca23bc3775")
+		(property "Reference" "#PWR1016"
 			(at 167.64 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -7588,16 +7749,16 @@ Nodo atenuado: +-1 V a fondo de escala x1."
 			)
 		)
 		(pin "1"
-			(uuid "b19ab5e3-0354-5f35-89ab-84f52128f677")
+			(uuid "ec008d18-cd7b-532d-9aaa-c6ecb58de6f2")
 		)
 		(instances
 			(project "instrumento"
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/ccdb357e-46ab-5002-b0f1-d3dc11ac5e2d"
-					(reference "#PWR1014")
+					(reference "#PWR1016")
 					(unit 1)
 				)
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/97181dc1-77e9-5482-9b6a-4a4d229a3f2d"
-					(reference "#PWR2014")
+					(reference "#PWR2016")
 					(unit 1)
 				)
 			)
@@ -7631,9 +7792,7 @@ Nodo atenuado: +-1 V a fondo de escala x1."
 		)
 		(uuid "e92422f1-0d57-5235-b613-a60eca9c22be")
 	)
-	(text "G1 G0: 00 = x1 (+-20 V)  01 = x2 (+-10 V)
-10 = x4 (+-5 V)  11 = x10 (+-2 V)
-10k a GND: arranca en +-20 V."
+	(text "G1 G0: 00 = x1 (+-20 V)  01 = x2 (+-10 V)\n10 = x4 (+-5 V)  11 = x10 (+-2 V)\n10k a GND: arranca en +-20 V."
 		(exclude_from_sim no)
 		(at 114.48 167.32 0)
 		(effects
@@ -8318,8 +8477,8 @@ Nodo atenuado: +-1 V a fondo de escala x1."
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "36482afb-a3ec-51e1-895a-6879fb9a6b1b")
-		(property "Reference" "#PWR1015"
+		(uuid "18f79ca8-556f-5238-8c52-90a8801e537c")
+		(property "Reference" "#PWR1017"
 			(at 236.22 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -8374,16 +8533,16 @@ Nodo atenuado: +-1 V a fondo de escala x1."
 			)
 		)
 		(pin "1"
-			(uuid "4abc2afb-a119-5089-b7d0-26411cd5d585")
+			(uuid "d32cc920-1e3a-5f64-b4e4-6b45fde48baf")
 		)
 		(instances
 			(project "instrumento"
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/ccdb357e-46ab-5002-b0f1-d3dc11ac5e2d"
-					(reference "#PWR1015")
+					(reference "#PWR1017")
 					(unit 1)
 				)
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/97181dc1-77e9-5482-9b6a-4a4d229a3f2d"
-					(reference "#PWR2015")
+					(reference "#PWR2017")
 					(unit 1)
 				)
 			)
@@ -8518,8 +8677,8 @@ Nodo atenuado: +-1 V a fondo de escala x1."
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "71b788ab-79b1-50e3-9550-d1ca23bc3775")
-		(property "Reference" "#PWR1016"
+		(uuid "0898283c-e362-52d7-9ffe-e9b064c80c74")
+		(property "Reference" "#PWR1018"
 			(at 279.4 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -8574,16 +8733,16 @@ Nodo atenuado: +-1 V a fondo de escala x1."
 			)
 		)
 		(pin "1"
-			(uuid "ec008d18-cd7b-532d-9aaa-c6ecb58de6f2")
+			(uuid "a626aadb-eb32-5e45-80fd-8d4e6da3823f")
 		)
 		(instances
 			(project "instrumento"
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/ccdb357e-46ab-5002-b0f1-d3dc11ac5e2d"
-					(reference "#PWR1016")
+					(reference "#PWR1018")
 					(unit 1)
 				)
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/97181dc1-77e9-5482-9b6a-4a4d229a3f2d"
-					(reference "#PWR2016")
+					(reference "#PWR2018")
 					(unit 1)
 				)
 			)
@@ -8717,8 +8876,8 @@ Nodo atenuado: +-1 V a fondo de escala x1."
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "18f79ca8-556f-5238-8c52-90a8801e537c")
-		(property "Reference" "#PWR1017"
+		(uuid "1da32ff4-0d43-55ad-ae1a-bb791293691f")
+		(property "Reference" "#PWR1019"
 			(at 287.02 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -8773,16 +8932,16 @@ Nodo atenuado: +-1 V a fondo de escala x1."
 			)
 		)
 		(pin "1"
-			(uuid "d32cc920-1e3a-5f64-b4e4-6b45fde48baf")
+			(uuid "6edfa090-5f55-5d3b-9c36-b076ede71530")
 		)
 		(instances
 			(project "instrumento"
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/ccdb357e-46ab-5002-b0f1-d3dc11ac5e2d"
-					(reference "#PWR1017")
+					(reference "#PWR1019")
 					(unit 1)
 				)
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/97181dc1-77e9-5482-9b6a-4a4d229a3f2d"
-					(reference "#PWR2017")
+					(reference "#PWR2019")
 					(unit 1)
 				)
 			)
@@ -8798,8 +8957,8 @@ Nodo atenuado: +-1 V a fondo de escala x1."
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "0898283c-e362-52d7-9ffe-e9b064c80c74")
-		(property "Reference" "#PWR1018"
+		(uuid "74c64260-d0dc-5700-9cff-e1f3cf34ed51")
+		(property "Reference" "#PWR1020"
 			(at 279.4 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -8854,16 +9013,16 @@ Nodo atenuado: +-1 V a fondo de escala x1."
 			)
 		)
 		(pin "1"
-			(uuid "a626aadb-eb32-5e45-80fd-8d4e6da3823f")
+			(uuid "5e1e9429-509f-5cdf-9fff-4cf10b065da5")
 		)
 		(instances
 			(project "instrumento"
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/ccdb357e-46ab-5002-b0f1-d3dc11ac5e2d"
-					(reference "#PWR1018")
+					(reference "#PWR1020")
 					(unit 1)
 				)
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/97181dc1-77e9-5482-9b6a-4a4d229a3f2d"
-					(reference "#PWR2018")
+					(reference "#PWR2020")
 					(unit 1)
 				)
 			)
@@ -8998,8 +9157,8 @@ Nodo atenuado: +-1 V a fondo de escala x1."
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "1da32ff4-0d43-55ad-ae1a-bb791293691f")
-		(property "Reference" "#PWR1019"
+		(uuid "6fc8ae84-d89a-5fc8-97fa-5a67bd7dcbd6")
+		(property "Reference" "#PWR1021"
 			(at 304.8 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -9054,16 +9213,16 @@ Nodo atenuado: +-1 V a fondo de escala x1."
 			)
 		)
 		(pin "1"
-			(uuid "6edfa090-5f55-5d3b-9c36-b076ede71530")
+			(uuid "19d795d7-59eb-521d-b90c-ce372b38e257")
 		)
 		(instances
 			(project "instrumento"
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/ccdb357e-46ab-5002-b0f1-d3dc11ac5e2d"
-					(reference "#PWR1019")
+					(reference "#PWR1021")
 					(unit 1)
 				)
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/97181dc1-77e9-5482-9b6a-4a4d229a3f2d"
-					(reference "#PWR2019")
+					(reference "#PWR2021")
 					(unit 1)
 				)
 			)
@@ -9197,8 +9356,8 @@ Nodo atenuado: +-1 V a fondo de escala x1."
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "74c64260-d0dc-5700-9cff-e1f3cf34ed51")
-		(property "Reference" "#PWR1020"
+		(uuid "9eab117c-16fe-5578-aa6a-4fc64013b8ec")
+		(property "Reference" "#PWR1022"
 			(at 312.42 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -9253,16 +9412,16 @@ Nodo atenuado: +-1 V a fondo de escala x1."
 			)
 		)
 		(pin "1"
-			(uuid "5e1e9429-509f-5cdf-9fff-4cf10b065da5")
+			(uuid "fd867d32-1e55-5bb0-aa1c-76616cc0d3d8")
 		)
 		(instances
 			(project "instrumento"
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/ccdb357e-46ab-5002-b0f1-d3dc11ac5e2d"
-					(reference "#PWR1020")
+					(reference "#PWR1022")
 					(unit 1)
 				)
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/97181dc1-77e9-5482-9b6a-4a4d229a3f2d"
-					(reference "#PWR2020")
+					(reference "#PWR2022")
 					(unit 1)
 				)
 			)
@@ -9278,8 +9437,8 @@ Nodo atenuado: +-1 V a fondo de escala x1."
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "6fc8ae84-d89a-5fc8-97fa-5a67bd7dcbd6")
-		(property "Reference" "#PWR1021"
+		(uuid "94f1ac87-02ad-5221-a24f-f314812685b5")
+		(property "Reference" "#PWR1023"
 			(at 304.8 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -9334,16 +9493,16 @@ Nodo atenuado: +-1 V a fondo de escala x1."
 			)
 		)
 		(pin "1"
-			(uuid "19d795d7-59eb-521d-b90c-ce372b38e257")
+			(uuid "b6bc9cf6-15eb-5362-97d8-d7c5bed1876a")
 		)
 		(instances
 			(project "instrumento"
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/ccdb357e-46ab-5002-b0f1-d3dc11ac5e2d"
-					(reference "#PWR1021")
+					(reference "#PWR1023")
 					(unit 1)
 				)
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/97181dc1-77e9-5482-9b6a-4a4d229a3f2d"
-					(reference "#PWR2021")
+					(reference "#PWR2023")
 					(unit 1)
 				)
 			)
@@ -9477,8 +9636,8 @@ Nodo atenuado: +-1 V a fondo de escala x1."
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "9eab117c-16fe-5578-aa6a-4fc64013b8ec")
-		(property "Reference" "#PWR1022"
+		(uuid "cdeb44f2-a285-59c9-ba3b-917ff4c51511")
+		(property "Reference" "#PWR1024"
 			(at 312.42 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -9533,16 +9692,16 @@ Nodo atenuado: +-1 V a fondo de escala x1."
 			)
 		)
 		(pin "1"
-			(uuid "fd867d32-1e55-5bb0-aa1c-76616cc0d3d8")
+			(uuid "0eabc5c9-1ca9-582b-bc2a-b45f867a02a6")
 		)
 		(instances
 			(project "instrumento"
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/ccdb357e-46ab-5002-b0f1-d3dc11ac5e2d"
-					(reference "#PWR1022")
+					(reference "#PWR1024")
 					(unit 1)
 				)
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/97181dc1-77e9-5482-9b6a-4a4d229a3f2d"
-					(reference "#PWR2022")
+					(reference "#PWR2024")
 					(unit 1)
 				)
 			)

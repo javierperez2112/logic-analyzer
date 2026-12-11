@@ -15,7 +15,7 @@ def adc(sh, x, y, n):
     labat(sh, u['15'], 'L', 'ADC%d_CLK' % n, L=25.4, kind='global', shape='input', color=COL['clk'])
     # supplies
     av, md, dv = u['28'], u['23'], u['2']
-    ytop = av[1] - 5.08
+    ytop = av[1] - 12.7
     sh.wire(av, (av[0], ytop))
     sh.wire(md, (md[0], ytop))
     sh.wire((av[0] - 10.16, ytop), (md[0], ytop))

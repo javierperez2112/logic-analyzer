@@ -4920,8 +4920,7 @@
 		)
 		(uuid "d83f188e-de8c-5671-910f-94178bbccaf3")
 	)
-	(text "VBUS viene del conector USB-C
-(hoja MCU + USB)."
+	(text "VBUS viene del conector USB-C\n(hoja MCU + USB)."
 		(exclude_from_sim no)
 		(at 22.32 53.32 0)
 		(effects
@@ -10634,10 +10633,7 @@
 		)
 		(uuid "1fadef7f-44ee-5742-88e0-784dc25cedcf")
 	)
-	(text "Vout = 0,55 V x (1 + 22k / Rabajo)
-S1 S0 = 00: 9k76 -> 1,80 V   01: 9k76||16k9 -> 2,51 V
-         10: 9k76||8k06 -> 3,29 V   11: las tres -> 4,01 V
-EN y gates con 10k a GND: apagada al arrancar."
+	(text "Vout = 0,55 V x (1 + 22k / Rabajo)\nS1 S0 = 00: 9k76 -> 1,80 V   01: 9k76||16k9 -> 2,51 V\n         10: 9k76||8k06 -> 3,29 V   11: las tres -> 4,01 V\nEN y gates con 10k a GND: apagada al arrancar."
 		(exclude_from_sim no)
 		(at 141.7 133.82 0)
 		(effects

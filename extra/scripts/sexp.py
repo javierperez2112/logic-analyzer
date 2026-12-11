@@ -25,13 +25,13 @@ def parse(text):
             e = stack.pop()
             stack[-1].append(e)
         elif m.group(3) is not None:
-            stack[-1].append(m.group(3).replace(BS+'"', '"').replace(BS+BS, BS))
+            stack[-1].append(m.group(3).replace(BS+'"', '"').replace(BS+'n', chr(10)).replace(BS+BS, BS))
         else:
             stack[-1].append(Sym(m.group(4)))
     return stack[0][0]
 
 def q(s):
-    return '"' + str(s).replace(BS, BS+BS).replace('"', BS+'"') + '"'
+    return '"' + str(s).replace(BS, BS+BS).replace('"', BS+'"').replace(chr(10), BS+'n') + '"'
 
 def fmtnum(v):
     if isinstance(v, float):

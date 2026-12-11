@@ -375,11 +375,7 @@
 		)
 		(uuid "97c10b13-d341-5adc-93f9-7fc9c6952fd5")
 	)
-	(text "Hojas: MCU y USB (GPIO segun DISENO.md), alimentacion, analizador logico,
-dos instancias de la misma hoja de canal analogico, ADC/disparo y generador.
-Las redes entre hojas son etiquetas globales; los canales usan pines jerarquicos.
-Referencias por hoja: CH1 1xx, CH2 2xx, MCU 3xx, alimentacion 4xx,
-analizador 5xx, ADC 6xx, generador 7xx."
+	(text "Hojas: MCU y USB (GPIO segun DISENO.md), alimentacion, analizador logico,\ndos instancias de la misma hoja de canal analogico, ADC/disparo y generador.\nLas redes entre hojas son etiquetas globales; los canales usan pines jerarquicos.\nReferencias por hoja: CH1 1xx, CH2 2xx, MCU 3xx, alimentacion 4xx,\nanalizador 5xx, ADC 6xx, generador 7xx."
 		(exclude_from_sim no)
 		(at 50.8 205.74 0)
 		(effects

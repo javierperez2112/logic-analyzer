@@ -99,6 +99,7 @@ def build(sh):
         xs = p[0] - 12.7 - (5.08 if pin == '10' else 0)
         sh.wire(p, (xs - 7.62, p[1]), color=COL['ctl'])
         r = two(sh, 'R10k', (xs, p[1]), 'D', side='L')
+        gnd(sh, r[2])
         sh.label(net, (xs - 7.62, p[1]), 'L', 'hier', 'input')
     gl = m['9']
     sh.wire(gl, (gl[0] - 2.54, gl[1]), (gl[0] - 2.54, m['6'][1]))

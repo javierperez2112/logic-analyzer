@@ -8282,9 +8282,7 @@
 		)
 		(uuid "70a8b8fc-04a5-5d48-a742-38abcb5a9f27")
 	)
-	(text "1-8: LA0-LA7   11-18: LA8-LA15
-9, 10, 19, 20, 24: GND
-21: VREF   22: V+   23: +5V"
+	(text "1-8: LA0-LA7   11-18: LA8-LA15\n9, 10, 19, 20, 24: GND\n21: VREF   22: V+   23: +5V"
 		(exclude_from_sim no)
 		(at 22.8 118.52 0)
 		(effects
@@ -16051,9 +16049,7 @@
 		)
 		(uuid "d0d13eaa-a184-5196-992f-c31b1d81b75f")
 	)
-	(text "1-2: 3V3 (por defecto)
-2-3: VREF del conector
-100k: VIO en 0 si queda abierto"
+	(text "1-2: 3V3 (por defecto)\n2-3: VREF del conector\n100k: VIO en 0 si queda abierto"
 		(exclude_from_sim no)
 		(at 362.68 138.14 0)
 		(effects
