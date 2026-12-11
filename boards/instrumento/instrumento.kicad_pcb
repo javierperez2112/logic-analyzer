@@ -22258,7 +22258,7 @@
 		(layer "F.Cu")
 		(uuid "586d4ac3-03b6-4808-928b-081e12557a05")
 		(transform
-			(translate 54.5 88.5)
+			(translate 50.25 88.9)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -22306,6 +22306,31 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "22e4d5d9-b844-41f6-87cc-73721dbc9c79")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b474d792-a8cd-456e-8f5d-4e956bfc3550")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -34195,7 +34220,7 @@
 		(layer "F.Cu")
 		(uuid "8ad45344-6fc4-4a27-a9cf-98fd63c97053")
 		(transform
-			(translate 62 68.5)
+			(translate 62 70)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -34243,6 +34268,31 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "package/gullwing"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "a18586e6-ad45-4eeb-9880-783ca494c5a5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "XINLUDA"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "41dbb633-7c3f-44cf-b05e-fffbf6d41bfc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -55207,7 +55257,7 @@
 		(layer "F.Cu")
 		(uuid "ea9f313b-8888-45ba-b250-55ca1a2b8d58")
 		(transform
-			(translate 56.25 72.5)
+			(translate 54 72.5)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -55255,6 +55305,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "2N7002"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "23678e2d-8898-4bd1-a4dc-622ce7f1cb20")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
