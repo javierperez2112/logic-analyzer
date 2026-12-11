@@ -24173,7 +24173,7 @@
 		(layer "F.Cu")
 		(uuid "5ec0acc1-0170-4823-938a-d8cfb8d78021")
 		(transform
-			(translate 95.25 80)
+			(translate 97.35 80)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -24221,6 +24221,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TYPE-C-31-M-12"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c75de70a-5b2f-413e-8d71-2880af601948")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Korean Hroparts Elec"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7e1a30f6-899a-43b8-b91c-df924634b732")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -24593,7 +24619,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/instrumento.3dshapes/USB_C_Receptacle_HRO_TYPE-C-31-M-12.step"
 			(offset
-				(xyz 0 1.575 0)
+				(xyz 0 -1.05 0)
 			)
 			(scale
 				(xyz 1 1 1)

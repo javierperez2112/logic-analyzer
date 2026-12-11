@@ -361,7 +361,7 @@
 	(embedded_fonts no)
 	(model "${KIPRJMOD}/instrumento.3dshapes/USB_C_Receptacle_HRO_TYPE-C-31-M-12.step"
 		(offset
-			(xyz 0 1.575 0)
+			(xyz 0 -1.05 0)
 		)
 		(scale
 			(xyz 1 1 1)
