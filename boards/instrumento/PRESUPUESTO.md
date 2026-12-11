@@ -7,11 +7,11 @@ Detalle por línea: `mfg/instrumento/BOM_instrumento.csv` (generado; no editar a
 
 | Concepto | USD |
 |---|---|
-| Componentes (231 piezas montadas, 72 tipos) | 19,38 |
+| Componentes (231 piezas montadas, 70 tipos) | 19,44 |
 | PCB de 4 capas, hasta 100 × 100 mm (**estimado, sin cotizar**) | 1,50 |
 | Soldado SMD (907 puntos a 0,0016) | 1,45 |
 | Soldado de BNC y headers (53 puntos a 0,0164) | 0,87 |
-| **Total** | **23,20** |
+| **Total** | **23,26** |
 
 ## Componentes por bloque
 
@@ -19,7 +19,7 @@ Detalle por línea: `mfg/instrumento/BOM_instrumento.csv` (generado; no editar a
 |---|---|
 | Canal 1 (BNC incluido) | 1,96 |
 | Canal 2 (BNC incluido) | 1,96 |
-| Microcontrolador, flash y USB | 3,08 |
+| Microcontrolador, flash y USB | 3,15 |
 | Alimentación | 1,97 |
 | Analizador lógico | 1,30 |
 | ADC, trigger y referencias | 5,54 |
@@ -46,8 +46,8 @@ Detalle por línea: `mfg/instrumento/BOM_instrumento.csv` (generado; no editar a
 | TPD4E05U06DQAR | 5 | 0,36 |
 | AOTA-B201610S3R3-101-T | 1 | 0,30 |
 | AiP3202SA8.TR | 1 | 0,29 |
+| CC0603KRX7R9BB104 | 56 | 0,29 |
 | AP2112K-3.3TRG1 | 2 | 0,22 |
-| CC0603KRX7R9BB104 | 42 | 0,21 |
 | TYPE-C-31-M-12 | 1 | 0,19 |
 | P25Q16H-SSH-IR | 1 | 0,16 |
 | Todo lo demás (pasivos, protecciones, conectores chicos) | | 1,37 |
