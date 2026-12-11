@@ -58978,8 +58978,8 @@
 		)
 	)
 	(gr_rect
-		(start -16.3 1.63)
-		(end 47.38 27.35)
+		(start -0.6 111.4)
+		(end 63.13 137.17)
 		(stroke
 			(width 0.15)
 			(type default)
@@ -58989,8 +58989,8 @@
 		(uuid "1a892455-c703-44f3-a13e-2d66bb617bb0")
 	)
 	(gr_rect
-		(start -16.3 1.63)
-		(end 47.38 27.35)
+		(start -0.6 111.4)
+		(end 63.13 137.17)
 		(stroke
 			(width 0.15)
 			(type default)
@@ -59000,8 +59000,8 @@
 		(uuid "5bda5b04-a4e6-4068-b203-a207bbe04f3e")
 	)
 	(gr_rect
-		(start -16.3 33.629999)
-		(end 47.38 59.35)
+		(start -0.6 141.97)
+		(end 63.13 167.739999)
 		(stroke
 			(width 0.15)
 			(type default)
@@ -59011,8 +59011,8 @@
 		(uuid "2c34ddb0-c402-4281-b8f6-24edf3caf8fa")
 	)
 	(gr_rect
-		(start -16.3 33.629999)
-		(end 47.38 59.35)
+		(start -0.6 141.97)
+		(end 63.13 167.739999)
 		(stroke
 			(width 0.15)
 			(type default)
@@ -59022,8 +59022,8 @@
 		(uuid "66f57c89-1d87-4acd-ba32-4a2a075c683b")
 	)
 	(gr_rect
-		(start -16.3 67.7)
-		(end 49.28 97.369999)
+		(start 67.93 111.4)
+		(end 133.559999 141.12)
 		(stroke
 			(width 0.15)
 			(type default)
@@ -59033,8 +59033,8 @@
 		(uuid "712815db-7141-49fd-ab63-551ec8d04151")
 	)
 	(gr_rect
-		(start -16.3 67.7)
-		(end 49.28 97.369999)
+		(start 67.93 111.4)
+		(end 133.559999 141.12)
 		(stroke
 			(width 0.15)
 			(type default)
@@ -59044,118 +59044,8 @@
 		(uuid "c0b74e10-1c88-40db-9a22-c90d9fb1c365")
 	)
 	(gr_rect
-		(start 49.42 42.82)
-		(end 75.03 51.3)
-		(stroke
-			(width 0.15)
-			(type default)
-		)
-		(fill no)
-		(layer "Dwgs.User")
-		(uuid "17f1cb26-8738-4dc0-9dc5-ebb85b2e68d3")
-	)
-	(gr_rect
-		(start 49.42 42.82)
-		(end 75.03 51.3)
-		(stroke
-			(width 0.15)
-			(type default)
-		)
-		(fill no)
-		(layer "Dwgs.User")
-		(uuid "5a16c6eb-5892-4168-a470-cf498a8eca87")
-	)
-	(gr_rect
-		(start 49.57 58.699999)
-		(end 77.43 85.03)
-		(stroke
-			(width 0.15)
-			(type default)
-		)
-		(fill no)
-		(layer "Dwgs.User")
-		(uuid "ae62f632-c230-4576-a1e5-6a427760e231")
-	)
-	(gr_rect
-		(start 49.57 58.699999)
-		(end 77.43 85.03)
-		(stroke
-			(width 0.15)
-			(type default)
-		)
-		(fill no)
-		(layer "Dwgs.User")
-		(uuid "bb3a5e53-4aa3-4b0c-a7e7-6fd261133d9e")
-	)
-	(gr_rect
-		(start 50.15 -0.179999)
-		(end 76.58 33.58)
-		(stroke
-			(width 0.15)
-			(type default)
-		)
-		(fill no)
-		(layer "Dwgs.User")
-		(uuid "9173a290-d9eb-4bd9-be56-fd6a0163dd98")
-	)
-	(gr_rect
-		(start 50.15 -0.179999)
-		(end 76.58 33.58)
-		(stroke
-			(width 0.15)
-			(type default)
-		)
-		(fill no)
-		(layer "Dwgs.User")
-		(uuid "94219371-1e2d-49aa-a681-81d65a63a992")
-	)
-	(gr_rect
-		(start 50.629999 87.1)
-		(end 71.58 102.18)
-		(stroke
-			(width 0.15)
-			(type default)
-		)
-		(fill no)
-		(layer "Dwgs.User")
-		(uuid "00b44aaf-e0dd-49a4-88f2-2f1ab1d1f8c4")
-	)
-	(gr_rect
-		(start 50.629999 87.1)
-		(end 71.58 102.18)
-		(stroke
-			(width 0.15)
-			(type default)
-		)
-		(fill no)
-		(layer "Dwgs.User")
-		(uuid "15b1ac79-5e17-4a01-91b7-e0253a6a38ce")
-	)
-	(gr_rect
-		(start 63.35 86.42)
-		(end 79.919999 100.25)
-		(stroke
-			(width 0.15)
-			(type default)
-		)
-		(fill no)
-		(layer "Dwgs.User")
-		(uuid "03505f7c-ec9e-4e11-b8fb-447bda994f8c")
-	)
-	(gr_rect
-		(start 63.35 86.42)
-		(end 85.98 100.25)
-		(stroke
-			(width 0.15)
-			(type default)
-		)
-		(fill no)
-		(layer "Dwgs.User")
-		(uuid "62b2a5ce-aa59-4266-824a-a556571c765b")
-	)
-	(gr_rect
-		(start 76.45 2.6)
-		(end 104.449999 45.23)
+		(start 109.4 1.4)
+		(end 137.45 44.08)
 		(stroke
 			(width 0.15)
 			(type default)
@@ -59165,8 +59055,8 @@
 		(uuid "b3dc2592-3337-4183-82b2-5bac535b664c")
 	)
 	(gr_rect
-		(start 76.45 2.6)
-		(end 104.449999 45.23)
+		(start 109.4 1.4)
+		(end 137.45 44.08)
 		(stroke
 			(width 0.15)
 			(type default)
@@ -59176,8 +59066,8 @@
 		(uuid "e1c93df5-e58a-495c-a4f8-b47503b42305")
 	)
 	(gr_rect
-		(start 77.57 63.77)
-		(end 100 94.15)
+		(start 109.4 48.879999)
+		(end 131.88 79.309999)
 		(stroke
 			(width 0.15)
 			(type default)
@@ -59187,8 +59077,8 @@
 		(uuid "897fca78-f0e9-487e-8d47-2bc45bfa515a")
 	)
 	(gr_rect
-		(start 77.57 63.77)
-		(end 100 94.15)
+		(start 109.4 48.879999)
+		(end 131.88 79.309999)
 		(stroke
 			(width 0.15)
 			(type default)
@@ -59198,8 +59088,74 @@
 		(uuid "8a3f2c91-b8b2-4ce9-873e-aa3a265994ce")
 	)
 	(gr_rect
-		(start 81.55 47.52)
-		(end 97.28 60.48)
+		(start 109.4 84.11)
+		(end 137.309999 110.625)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "ae62f632-c230-4576-a1e5-6a427760e231")
+	)
+	(gr_rect
+		(start 109.4 84.11)
+		(end 137.309999 110.625)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "bb3a5e53-4aa3-4b0c-a7e7-6fd261133d9e")
+	)
+	(gr_rect
+		(start 142.25 1.4)
+		(end 168.73 35.21)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "9173a290-d9eb-4bd9-be56-fd6a0163dd98")
+	)
+	(gr_rect
+		(start 142.25 1.4)
+		(end 168.73 35.21)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "94219371-1e2d-49aa-a681-81d65a63a992")
+	)
+	(gr_rect
+		(start 142.25 40.01)
+		(end 167.91 48.54)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "17f1cb26-8738-4dc0-9dc5-ebb85b2e68d3")
+	)
+	(gr_rect
+		(start 142.25 40.01)
+		(end 167.91 48.54)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "5a16c6eb-5892-4168-a470-cf498a8eca87")
+	)
+	(gr_rect
+		(start 142.25 53.34)
+		(end 158.404999 66.349999)
 		(stroke
 			(width 0.15)
 			(type default)
@@ -59209,8 +59165,8 @@
 		(uuid "3add2033-c66c-46a7-9a80-675baa5eb5f1")
 	)
 	(gr_rect
-		(start 81.55 47.52)
-		(end 97.28 60.48)
+		(start 142.25 53.34)
+		(end 158.404999 66.349999)
 		(stroke
 			(width 0.15)
 			(type default)
@@ -59218,6 +59174,50 @@
 		(fill no)
 		(layer "Dwgs.User")
 		(uuid "9b3f6595-01df-4f4a-acea-6e000f6d4d24")
+	)
+	(gr_rect
+		(start 142.25 71.15)
+		(end 163.249999 86.28)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "00b44aaf-e0dd-49a4-88f2-2f1ab1d1f8c4")
+	)
+	(gr_rect
+		(start 142.25 71.15)
+		(end 163.249999 86.28)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "15b1ac79-5e17-4a01-91b7-e0253a6a38ce")
+	)
+	(gr_rect
+		(start 142.25 91.08)
+		(end 158.87 104.96)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "03505f7c-ec9e-4e11-b8fb-447bda994f8c")
+	)
+	(gr_rect
+		(start 142.25 91.08)
+		(end 158.87 104.96)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "62b2a5ce-aa59-4266-824a-a556571c765b")
 	)
 	(gr_rect
 		(start 0 0)
@@ -59231,7 +59231,7 @@
 		(uuid "a7e19a92-b74a-48f9-b0f0-b9972bca8776")
 	)
 	(gr_text "Canal CH1"
-		(at -16.099999 1.03 0)
+		(at -0.4 110.8 0)
 		(layer "Cmts.User")
 		(uuid "24cdece3-1de8-490f-ab88-ceebd7bcf6b5")
 		(effects
@@ -59243,7 +59243,7 @@
 		)
 	)
 	(gr_text "Canal CH1"
-		(at -16.099999 1.03 0)
+		(at -0.4 110.8 0)
 		(layer "Cmts.User")
 		(uuid "834b6709-5e96-43d1-b6fc-07efdef010dc")
 		(effects
@@ -59255,7 +59255,7 @@
 		)
 	)
 	(gr_text "Canal CH2"
-		(at -16.099999 33.029999 0)
+		(at -0.4 141.37 0)
 		(layer "Cmts.User")
 		(uuid "665a02a8-6283-4837-8e54-5cd01798cd70")
 		(effects
@@ -59267,7 +59267,7 @@
 		)
 	)
 	(gr_text "Canal CH2"
-		(at -16.099999 33.029999 0)
+		(at -0.4 141.37 0)
 		(layer "Cmts.User")
 		(uuid "d0779123-8fea-4a5d-80e1-66bdadc504df")
 		(effects
@@ -59279,7 +59279,7 @@
 		)
 	)
 	(gr_text "Generador"
-		(at -16.099999 67.099999 0)
+		(at 68.13 110.8 0)
 		(layer "Cmts.User")
 		(uuid "986f8f8e-dd6a-4e30-b8ff-88f99aecafaa")
 		(effects
@@ -59291,7 +59291,7 @@
 		)
 	)
 	(gr_text "Generador"
-		(at -16.099999 67.099999 0)
+		(at 68.13 110.8 0)
 		(layer "Cmts.User")
 		(uuid "d1d12dae-5585-4d6e-a749-3ce51e19ce00")
 		(effects
@@ -59302,128 +59302,8 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "Disparo y referencias (AiP3202, MCP4728)"
-		(at 49.62 42.22 0)
-		(layer "Cmts.User")
-		(uuid "50f2202a-2a82-4cd2-a11f-41e4ca67906e")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify left bottom)
-		)
-	)
-	(gr_text "Disparo y referencias (AiP3202, MCP4728)"
-		(at 49.62 42.22 0)
-		(layer "Cmts.User")
-		(uuid "52e43b7d-f98c-43cc-b9f9-838d1c31230b")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify left bottom)
-		)
-	)
-	(gr_text "MCU (RP2350B, flash, PSRAM, cristal)"
-		(at 49.77 58.099999 0)
-		(layer "Cmts.User")
-		(uuid "8c92ca60-bcaf-4b6a-a5af-e8a949f15a35")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify left bottom)
-		)
-	)
-	(gr_text "MCU (RP2350B, flash, PSRAM, cristal)"
-		(at 49.77 58.099999 0)
-		(layer "Cmts.User")
-		(uuid "e65f9e72-1a50-4503-afea-7f24bae2828f")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify left bottom)
-		)
-	)
-	(gr_text "ADC1, ADC2 y referencias"
-		(at 50.35 -0.779999 0)
-		(layer "Cmts.User")
-		(uuid "582a86e1-0c5b-4496-90a4-440398128a19")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify left bottom)
-		)
-	)
-	(gr_text "ADC1, ADC2 y referencias"
-		(at 50.35 -0.779999 0)
-		(layer "Cmts.User")
-		(uuid "cf615c43-a3fe-4780-8ece-67fdd008b7b8")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify left bottom)
-		)
-	)
-	(gr_text "SWD y botones"
-		(at 50.83 86.5 0)
-		(layer "Cmts.User")
-		(uuid "49a76448-8b28-45ad-b6ad-0597ea0fa925")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify left bottom)
-		)
-	)
-	(gr_text "SWD y botones"
-		(at 50.83 86.5 0)
-		(layer "Cmts.User")
-		(uuid "ed78ce0f-4cba-492e-9248-3ceeb32d744a")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify left bottom)
-		)
-	)
-	(gr_text "USB-C y proteccion"
-		(at 63.55 85.82 0)
-		(layer "Cmts.User")
-		(uuid "a2a22bb1-c7ce-4043-9d24-1964aa448e3c")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify left bottom)
-		)
-	)
-	(gr_text "USB-C y proteccion"
-		(at 63.55 85.82 0)
-		(layer "Cmts.User")
-		(uuid "ef623eec-ef03-441a-b5fb-4069a2522b35")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify left bottom)
-		)
-	)
 	(gr_text "Analizador logico (J_LA, ESD, 74LVC8T245)"
-		(at 76.65 2 0)
+		(at 109.6 0.8 0)
 		(layer "Cmts.User")
 		(uuid "412266a8-6389-49a5-aa22-01a98b526354")
 		(effects
@@ -59435,7 +59315,7 @@
 		)
 	)
 	(gr_text "Analizador logico (J_LA, ESD, 74LVC8T245)"
-		(at 76.65 2 0)
+		(at 109.6 0.8 0)
 		(layer "Cmts.User")
 		(uuid "9ab36974-c7e0-48d2-952a-044b4ab6c307")
 		(effects
@@ -59447,7 +59327,7 @@
 		)
 	)
 	(gr_text "Alimentacion (LDO, LM2776, V+ con INA226)"
-		(at 77.77 63.17 0)
+		(at 109.6 48.279999 0)
 		(layer "Cmts.User")
 		(uuid "670403ba-4efe-4fb4-a41c-b8b09f64d0e5")
 		(effects
@@ -59459,7 +59339,7 @@
 		)
 	)
 	(gr_text "Alimentacion (LDO, LM2776, V+ con INA226)"
-		(at 77.77 63.17 0)
+		(at 109.6 48.279999 0)
 		(layer "Cmts.User")
 		(uuid "eb8d0d79-90dd-499a-bb95-f2e90d45ea80")
 		(effects
@@ -59470,8 +59350,80 @@
 			(justify left bottom)
 		)
 	)
+	(gr_text "MCU (RP2350B, flash, PSRAM, cristal)"
+		(at 109.6 83.509999 0)
+		(layer "Cmts.User")
+		(uuid "8c92ca60-bcaf-4b6a-a5af-e8a949f15a35")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "MCU (RP2350B, flash, PSRAM, cristal)"
+		(at 109.6 83.509999 0)
+		(layer "Cmts.User")
+		(uuid "e65f9e72-1a50-4503-afea-7f24bae2828f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "ADC1, ADC2 y referencias"
+		(at 142.45 0.8 0)
+		(layer "Cmts.User")
+		(uuid "582a86e1-0c5b-4496-90a4-440398128a19")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "ADC1, ADC2 y referencias"
+		(at 142.45 0.8 0)
+		(layer "Cmts.User")
+		(uuid "cf615c43-a3fe-4780-8ece-67fdd008b7b8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "Disparo y referencias (AiP3202, MCP4728)"
+		(at 142.45 39.41 0)
+		(layer "Cmts.User")
+		(uuid "50f2202a-2a82-4cd2-a11f-41e4ca67906e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "Disparo y referencias (AiP3202, MCP4728)"
+		(at 142.45 39.41 0)
+		(layer "Cmts.User")
+		(uuid "52e43b7d-f98c-43cc-b9f9-838d1c31230b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
 	(gr_text "Expansor I2C y LEDs"
-		(at 81.75 46.92 0)
+		(at 142.45 52.739999 0)
 		(layer "Cmts.User")
 		(uuid "928c747c-017c-4d3a-9502-823de5c7e3e8")
 		(effects
@@ -59483,9 +59435,57 @@
 		)
 	)
 	(gr_text "Expansor I2C y LEDs"
-		(at 81.75 46.92 0)
+		(at 142.45 52.739999 0)
 		(layer "Cmts.User")
 		(uuid "b89fd5e6-c0bc-4753-94e5-48d6989217ba")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "SWD y botones"
+		(at 142.45 70.55 0)
+		(layer "Cmts.User")
+		(uuid "49a76448-8b28-45ad-b6ad-0597ea0fa925")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "SWD y botones"
+		(at 142.45 70.55 0)
+		(layer "Cmts.User")
+		(uuid "ed78ce0f-4cba-492e-9248-3ceeb32d744a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "USB-C y proteccion"
+		(at 142.45 90.48 0)
+		(layer "Cmts.User")
+		(uuid "a2a22bb1-c7ce-4043-9d24-1964aa448e3c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "USB-C y proteccion"
+		(at 142.45 90.48 0)
+		(layer "Cmts.User")
+		(uuid "ef623eec-ef03-441a-b5fb-4069a2522b35")
 		(effects
 			(font
 				(size 1 1)
