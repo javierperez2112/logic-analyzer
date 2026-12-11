@@ -66,7 +66,9 @@ Qué puede hacer el equipo, visto desde afuera. El detalle de diseño (piezas, p
 | | |
 |---|---|
 | Salida V+ | 1,8 / 2,5 / 3,3 / 4,0 V, elegida por software; apagada al encender |
-| Corriente | limitada por el USB (a definir) |
+| Corriente máxima | ~200 mA (lo que deja el USB después del consumo de la placa) |
+| Medición | corriente de 0 a ~400 mA con resolución de ~12,5 µA y tensión real de V+; unas miles de lecturas por segundo (consumo y registro, no picos de µs) |
+| Protección | corte por sobrecorriente con límite elegible, por hardware en ~0,3 ms (estimado) |
 | También en el conector | +5 V del USB |
 
 ## Software y conexión
@@ -82,7 +84,6 @@ Qué puede hacer el equipo, visto desde afuera. El detalle de diseño (piezas, p
 
 - Grabación continua a la PC a alta velocidad.
 - RAM externa y USB de alta velocidad (se evaluaron; se descartaron por costo). La PSRAM queda como footprint sin montar.
-- Medición de corriente en V+.
 - Aislación (la masa es la de la PC).
 - 4 canales de osciloscopio (se evaluó y se descartó por costo).
 - Acople AC/DC y autocalibración por software (son jumpers).

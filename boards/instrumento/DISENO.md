@@ -36,14 +36,14 @@ Al arrancar sus pines son entradas, así que las resistencias fijan el estado se
 | P02, P03 | CH2_G0, CH2_G1 | 10 k a GND |
 | P04 | ILV_SEL (1 = ADC2 mira CH1) | 10 k a GND |
 | P05, P06 | VSUP_S0, VSUP_S1 | 10 k a GND |
-| P07 | VSUP_EN | 10 k a GND |
+| P07 | VSUP_EN (a EN del LDO por 10 k; ver "Medición de V+") | 10 k a GND |
 | P10 | LA_DIR_L (canales 0–7) | 10 k a VIO (entrada) |
 | P11 | LA_OE_L# | 10 k a VIO (deshabilitado) |
 | P12 | LA_DIR_H (canales 8–15) | 10 k a VIO |
 | P13 | LA_OE_H# | 10 k a VIO |
 | P14, P15 | LED de estado, LED de captura | LED + 1 k a GND |
 | P16 | DAC_SLEEP (alto = DAC apagado) | 10 k a 3V3A (arranca apagado) |
-| P17 | libre (test point) | |
+| P17 | VSUP_EN_RD (entrada: lee el nodo EN del LDO; bajo = V+ apagada por firmware o por sobrecorriente) | |
 
 DIR y OE# del 74LVC8T245 se referencian a VCCA (= VIO), por eso van con pull-up a VIO y el expansor solo los baja o los suelta.
 
@@ -108,7 +108,15 @@ Salida: LMH6643MMX (±5VA) como amplificador diferencial: IOUTA → 1 k → (+),
 | +3V3A | segundo AP2112K-3.3 desde +5V |
 | +5VA | ferrite desde +5V |
 | −5VA | LM2776DBVR desde +5V → ferrite |
-| V+ | TLV75801PDBVR desde +5V, EN = VSUP_EN. FB: 22 k arriba, 9,76 k a GND; con 2N7002 se suman en paralelo 16,9 k (S0) y 8,06 k (S1) → 1,8 / 2,5 / 3,3 / 4,0 V |
+| V+ | TLV75801PDBVR desde +5V, EN = nodo VSUP_EN_RD (ver "Medición de V+"). Divisor de FB tomado DESPUÉS del shunt (compensa su caída): 22 k arriba, 9,76 k a GND; con 2N7002 se suman en paralelo 16,9 k (S0) y 8,06 k (S1) → 1,8 / 2,5 / 3,3 / 4,0 V |
+
+## Medición de V+: INA226 (dirección 0x40, 3V3)
+
+- INA226AIDGSR (C49851), A0 y A1 a GND, 100 nF en VS.
+- Shunt de 0,2 Ω 1 % 0805 entre la salida del LDO y el pin V+ (lado alto). IN+ del lado del LDO, IN− y VBUS del lado de V+ (lectura de la tensión real). Rango ±81,92 mV → ~410 mA, 12,5 µA por cuenta.
+- La V+ entrega como máximo unos 200 mA: el USB da 500 mA y la placa usa ~300 mA. El LDO limita por su cuenta a ~500 mA o más.
+- Corte por hardware: ALERT (open-drain) va directo al nodo EN del TLV75801. VSUP_EN (P07) llega a ese nodo por 10 k, así que ALERT bajo apaga la V+ aunque el firmware la tenga habilitada. Firmware: alerta por sobrecorriente con latch; el límite se elige por registro. Tiempo estimado ~0,3 ms (dos conversiones de 140 µs).
+- P17 del expansor lee ese mismo nodo.
 
 ## RP2350B y USB
 
