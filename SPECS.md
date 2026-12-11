@@ -1,6 +1,6 @@
 # Instrumento USB: especificaciones
 
-Última actualización: 11/12/2026 · Estado: esquemático terminado (rev A, ERC sin errores); layout en curso (canal 1 ruteado).
+Última actualización: 11/12/2026 · Estado: esquemático terminado (rev A, ERC sin errores); componentes ubicados en la placa (primera pasada), falta rutear.
 
 Qué puede hacer el equipo, visto desde afuera. El detalle de diseño (piezas, pines, valores) está en `boards/instrumento/DISENO.md`, y el del firmware en `extra/arquitectura_firmware.md`. Todo sale de hojas de datos y cálculos: todavía no se simuló ni se midió nada.
 
@@ -13,7 +13,7 @@ Qué puede hacer el equipo, visto desde afuera. El detalle de diseño (piezas, p
 | Microcontrolador | RP2350B |
 | Conexión a la PC | USB-C, 12 Mbit/s (captura a memoria y después envía) |
 | Alimentación | por USB (5 V) |
-| Placa | 4 capas, como máximo 100 × 100 mm |
+| Placa | 4 capas, 100 × 90 mm |
 | Costo por placa armada | ~USD 24,60, estimado (objetivo: menos de USD 25, sin setup fee ni compras mínimas) |
 
 ## Analizador lógico
