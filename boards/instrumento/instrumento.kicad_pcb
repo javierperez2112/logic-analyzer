@@ -21937,19 +21937,6 @@
 				)
 			)
 		)
-		(property "MPN" "HCB2012KF-601T20"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "2abf82b0-fa33-4437-bc32-58d4b285f7bc")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "Manufacturer" "TAI-TECH"
 			(at 0 0 0)
 			(unlocked yes)
@@ -22340,44 +22327,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "15c68874-a80f-490e-bad6-5ca41bc94387")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "4806f3c8-ebd6-4f33-812b-398fada1086d")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "0603WAF1692T5E"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "98fac33b-1078-4057-b49b-da36147ac844")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "b31e1026-382f-40a0-8517-b3c2080001ec")
 			(effects
 				(font
 					(size 1 1)
@@ -34302,44 +34251,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7e7e9a96-7589-4c57-b451-cf1e8522496f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "KiLib_Generator" "package/gullwing"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "7dedc2d4-d307-458b-a928-9a2f4feaf26c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "XL9535"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "8379fe44-ba44-468f-afe8-24e0d8bf3630")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "XINLUDA"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "78aeb107-ef38-4989-9930-4a6c66cd8e00")
 			(effects
 				(font
 					(size 1 1)
@@ -55333,19 +55244,6 @@
 				)
 			)
 		)
-		(property "MPN" "2N7002"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "7bd179a3-c9d7-4863-9de8-5fc875538be3")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "Manufacturer" "Jiangsu Changjing Electronics Technology Co., Ltd."
 			(at 0 0 0)
 			(unlocked yes)
@@ -58981,19 +58879,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "8c4566a7-4b6b-4350-8eab-3c410b4c9b8b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "0603WAF1001T5E"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "72b336e9-8764-4468-804c-f1f49ac7ccb2")
 			(effects
 				(font
 					(size 1 1)
