@@ -59246,5 +59246,26 @@
 			(justify left bottom)
 		)
 	)
+	(zone
+		(net "GND")
+		(layer "In1.Cu")
+		(uuid "af01003e-a611-486e-b0c6-2a07c30abe4b")
+		(name "GND_In1")
+		(hatch edge 0)
+		(connect_pads
+			(clearance 0.2)
+		)
+		(min_thickness 0.2)
+		(fill
+			(thermal_gap 0)
+			(thermal_bridge_width 0)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy 0 0) (xy 100 0) (xy 100 100) (xy 0 100)
+			)
+		)
+	)
 	(embedded_fonts no)
 )
