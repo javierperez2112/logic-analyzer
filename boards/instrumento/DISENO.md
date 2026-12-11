@@ -55,8 +55,10 @@ A = OFFS1, B = OFFS2, C = THR1, D = THR2. LDAC a GND. 100 nF en cada salida de o
 
 Por cada línea: conector → ESD (TPD4E05U06, junto al conector) → 220 Ω → lado A del SN74LVC8T245PWR → lado B → 220 Ω → GPIO. 100 kΩ a GND del lado A. Dos integrados: VCCA = VIO, VCCB = 3V3, desacople en ambos.
 
-- **VIO:** jumper 1×3: 3V3 – VIO – VREF (por defecto 3V3). 100 k de VIO a GND.
-- **Conector J_LA 2×12 (2,54 mm):** 1–8 LA0–LA7; 9, 10 GND; 11–18 LA8–LA15; 19, 20 GND; 21 VREF; 22 V+; 23 +5V; 24 GND. ESD en VREF y V+.
+- **VIO:** jumper 1×3 (JP501): 3V3 – VIO – VREF (por defecto 3V3). 100 k de VIO a GND.
+- **Dos tiras de pines 2×5 (2,54 mm), una por banco:** J501 = "LA 0-7" (banco A, U506, DIR = LA_DIR_L) y J502 = "LA 8-15" (banco B, U507, DIR = LA_DIR_H). Pines 1, 2, 3, 4 = LA n, n+1, n+2, n+3; 5 y 6 = GND; 7, 8, 9, 10 = LA n+4 … n+7 (n = 0 o 8). Cada pin lleva su ESD (TPD4E05U06) y su 220 Ω como antes; la fila inferior es impar (pin 1 = cuadrado). Serigrafía: sobre cada columna el número de LA de la fila inferior, la fila superior es ese número +1 (rótulos "+0" / "+1" al costado de cada fila), "GND" en la columna central, y el título "LA 0-7" / "LA 8-15".
+- **Alimentación aparte: J503 (1×4, "ALIM"):** 1 VREF, 2 V+, 3 +5V, 4 GND. Los ESD de VREF y V+ siguen.
+- **LED de dirección (uno por banco, D501 = banco A, D502 = banco B), rojo 0603:** +3V3 → 1 kΩ (R506 / R507) → LED → línea DIR del 74LVC8T245. **Encendido = SALIDA** (DIR = 0, el integrado manda del lado B al A); apagado = ENTRADA (DIR = 1). Rótulo "OUT" junto a cada LED. Sin transistor ni buffer: con 3,3 V y un LED rojo (~1,9 V) la corriente es ~1,3 mA, que el expansor (XL9535, push-pull) o el GPIO que maneja DIR baja sin problema, y a DIR = 1 el LED tiene 0 V y no carga la línea. El LED cuelga de +3V3, no de VIO, así que no depende del jumper: con VIO = 1,8 V (o menos) la entrada DIR del 74LVC8T245 (referida a VCCA = VIO, V_IL = 0,35·VCCA = 0,63 V) sigue viendo ≤ 0,1 V con el LED encendido y 3,3 V (tolerado: entradas de 5,5 V) con el LED apagado. Mapa de GPIO y de bits del expansor sin cambios.
 
 ## Canal analógico (igual para CH1 y CH2)
 
@@ -141,21 +143,34 @@ Acople AC/DC por software, aislación, USB de alta velocidad, layout (después d
 
 USD ~18 en componentes y ~22 la placa armada (estimado del hilo de BOM; sin setup fee ni compras mínimas). Objetivo: menos de USD 25.
 
-## Ubicación (preliminar, placa de 100 × 90 mm)
+## Ubicación por bloques funcionales (placa de 100 × 90 mm)
 
-Todo en la cara superior; sin ruteo todavía (se deshizo a pedido del usuario). Origen arriba a la izquierda, x a la derecha, y hacia abajo.
+Todo en la cara superior; sin ruteo todavía. Origen arriba a la izquierda, x a la derecha, y hacia abajo. Script: `extra/scripts/pcb/blocklay.py` (calcula; `layout_blocks.json`, `blocks.json`), aplicado por IPC; grupos reales de KiCad con `make_groups.py`.
 
-- **Borde izquierdo = analógico y mediciones.** BNC J101 (CH1), J201 (CH2) y J701 (W1 OUT), a x = 13,05 mm y cada 22 mm (y = 15,55 / 37,55 / 59,55), con el cuerpo colgando fuera de la placa.
-- **Filas de front-end detrás de cada BNC, de ~65 mm de largo:** DIP (SW101/SW201) a 13 mm del cuerpo del BNC (centro en x = 28), con C101 sobre el DIP; después R101/R102, divisor, D101, U101, U103 con la escalera, U102 y la salida hacia el ADC. La pata MID (R113/R114/C111) queda debajo del divisor y la entrada de 1 MΩ en el eje de la fila. CH2 es CH1 desplazado 22 mm. Serigrafía por canal: recuadro con "CH1"/"CH2", "1: AC/DC (ON=DC)" y "2: ÷20/÷2 (ON=÷20)"; rótulos "CH1", "CH2", "W1 OUT" sobre cada BNC. ON = deslizador hacia el lado marcado "ON" en el cuerpo del DIP (comprobar con el multímetro en la primera placa).
-- **ADC1 y ADC2** a la derecha de su fila (x ≈ 82–100), con el disparo (AiP3202, MCP4728) debajo. El bus digital baja por el borde derecho hacia el micro.
-- **W1:** la protección (D701), R709 y el amplificador U702 en la fila de W1, hacia el BNC; el DAC MS9708 (U701) junto al micro. El header de autocalibración J702 queda entre las filas de CH2 y W1.
-- **Analizador lógico:** J501 en el borde inferior, esquina izquierda (horizontal), con los ESD justo arriba y los 74LVC8T245 y las matrices de 220 Ω / 100 kΩ entre el header y el resto.
-- **Micro** (RP2350B, flash, PSRAM, cristal, desacoples) en el centro-derecha; expansor I2C y botones/SWD cerca. **USB-C** en el borde derecho con la boca hacia afuera.
-- **Alimentación** (LM2776, LDO de V+, INA226, ferrites, PTC) abajo a la derecha, lejos del front-end.
-- La zona analógica (filas de CH1/CH2 hasta x ≈ 80 y la de W1 hasta x ≈ 57) no lleva piezas digitales.
-- Colocación hecha por un script de empaquetado por rectángulos de courtyard: es una primera pasada, los desacoples todavía no están orientados con el pad hacia el pin ni cerca de cada pin. Las referencias que no entran van a F.Fab (153 de 254: las que pisaban otra referencia, un pad o el borde; las de los conectores, ICs grandes y rótulos quedan en la serigrafía).
-- DRC de la ubicación (con paridad contra el esquemático): 0 errores, 0 diferencias de paridad; los 499 "sin conectar" son esperados (no hay ruteo); advertencias: 199 `lib_footprint_mismatch` (huellas de la librería distinta a la del proyecto, sin efecto) y 14 de serigrafía.
+- **Contorno:** 100 × 90 mm con esquinas redondeadas de 5 mm (la dejó el usuario; el pedido era ~3 mm) y **4 agujeros no metalizados M3 de 3,2 mm** (H1–H4) en (4, 4), (96, 4), (4, 86), (96, 86) para separadores/patitas de plástico M3 (estándar: separadores hexagonales o patitas de goma con tornillo M3; hay en todos lados). Libre de piezas y de cobre en un radio de 4,6 mm alrededor (3 mm de arandela). No pisan BNC ni tiras. Marcados "no en esquemático" y fuera de BOM y de posiciones (no cuentan en la paridad). Hasta ver un modelo mecánico, el agujero se puede pasar a 2,2 mm si se prefiere M2.
+- **Flujo:** analógico a la izquierda (BNC y filas CH1, CH2, W1), digital en el centro (micro), PC a la derecha (USB-C), alimentación abajo a la derecha; ADC y disparo entre lo analógico y el micro (columna derecha). Márgenes de ~2 mm entre bloques.
+- **Bloques (cada uno es un Group de KiCad con nombre) y su rectángulo (x0, y0, x1, y1 en mm):**
+
+| Grupo | Rectángulo | Contenido |
+|---|---|---|
+| CH1 | 15,5, 6,5, 81, 25,5 (+ BNC J101 afuera) | DIP, ÷2/AC-DC cerca del nodo de 1 MΩ, buffer, escalera, salida; no se tocó (ya aprobado) |
+| CH2 | 15,5, 28,5, 81, 47,5 (+ BNC J201) | igual que CH1, 22 mm más abajo |
+| ADC1 / ADC2 | 83, 9,5, 99,5, 26 / 83, 28, 99,5, 44,5 | MS9280, selector de nivel, desacoples en cada pin, referencias, filtros |
+| Trigger | 83, 46,5, 99,5, 56 | AiP3202 (comparadores), MCP4728 |
+| Generador | 15,5, 50, 45, 67,7 (+ BNC J701) | MS9708, LMH6643, protección, filtro, autocalibración |
+| MCU | 47, 49,5, 81, 70,5 | RP2350B, flash, PSRAM, cristal 12 MHz y sus caps, desacoples por pin, inductor del regulador interno, SWD, BOOTSEL y RUN, pull-ups |
+| Expansor | 83, 58, 99,5, 67,5 | XL9535, LEDs de estado |
+| USB-C | 83, 69,5, 100, 80,5 | J301 sobresaliendo 1 mm, USBLC6, 27 Ω, 5,1 kΩ, PTC y ferrite de +5V |
+| Alimentación | 48, 72,5, 81, 89,5 | +5V/+3V3, LM2776, +3V3A y ferritas, LDO de V+, INA226 y shunt, selección de tensión, puntos de prueba |
+| Analizador | 7, 69,7, 46, 89,5 | 74LVC8T245 ×2, ESD, 220 Ω, 100 kΩ, JP501, LEDs de dirección, tiras J501/J502 y alimentación J503 sobre el borde |
+
+- **Disposición interna:** los pasivos van pegados al pad del integrado con el que comparten red, con el giro que deja ese pad del lado del pin; en los desacoples el pad de masa queda del lado opuesto al integrado (para poner la vía a In1 al lado cuando se rutee). Los pines de cada tira y de J503 caen sobre el borde inferior / izquierdo para tener los cables fuera de la placa. Courtyards: sin solapes.
+- **Serigrafía:** referencias en F.SilkS a 1,0 mm / 0,15 mm (mínimo del fab) donde caben dentro de la placa sin pisar pads ni otros rótulos; las que no, en F.Fab (112 de 264: los pasivos entre courtyards pegados, ICs con pad térmico y las de los agujeros). Rótulos nuevos: "LA 0-7", "LA 8-15", números de pin, "ALIM / VREF / V+ / +5V / GND", "OUT" al lado de cada LED.
+- **USB-C:** modelo 3D alineado con los pads (offset en y de −1,05 mm) y el conector sobresale 1,0 mm del borde (suposición: la caja del plug sobresale ~1 mm; comprobar con el STEP del fab).
+- **Modelos 3D:** todas las huellas con modelo (KiCad, STEP del fab o `instrumento.3dshapes/`), incluso DIP (SW101/SW201), LEDs, tiras de pines y los puntos de prueba (disco de 1,5 mm, `TestPoint_Pad_D1.5mm.wrl`). Sin modelo: solo los 4 agujeros (no hay cuerpo).
+- DRC con paridad contra el esquemático: **0 errores y 0 diferencias de paridad**; los 499 "sin conectar" son esperados (no hay ruteo). Advertencias: 199 `lib_footprint_mismatch` (huellas del proyecto distintas a la librería de KiCad, sin efecto) y ~28 de serigrafía (la de los BNC y J301 contra el borde son de la huella; solapes de 0,1 mm de rótulos con el contorno de las tiras).
 - Stackup: pendiente de seleccionar a mano JLC04161H-7628 en Configuración de la placa (la API de KiCad no permite fijarlo).
+- Imágenes: `extra/renders/bloques/` (una por bloque y la placa completa, F.Cu + serigrafía).
 
 ## Restricciones de layout
 
@@ -163,7 +178,7 @@ Todo en la cara superior; sin ruteo todavía (se deshizo a pedido del usuario). 
 - Todos los componentes SMD de un solo lado (ensamblado economic del fab). Los BNC y headers pasantes se sueldan a mano o se aceptan como THT del fab.
 - Test points como pads sin pieza.
 - Ningún pasivo menor que 0603 (pedido del usuario, 2026-12-11). Los que eran 0402 pasaron a 0603: 100 nF de desacople del RP2350B (CC0603KRX7R9BB104, 50 V X7R), 4,7 µF (CL10A475KO8NNNC, 16 V X5R: más capacidad efectiva a 3,3 V que el 0402 de 10 V) y los 33 Ω de los relojes (0603WAF330JT5E).
-- Modelos 3D de las piezas sin modelo en la librería de KiCad (USB-C, pulsadores, RP2350B, BNC, inductor) en `instrumento.3dshapes/`, STEP del catálogo del fab alineados por pads.
+- Modelos 3D de las piezas sin modelo en la librería de KiCad (USB-C, pulsadores, RP2350B, BNC, inductor) en `instrumento.3dshapes/`, STEP del catálogo del fab alineados por pads; los puntos de prueba usan un disco .wrl generado.
 - **Plan de capas y zonas (vale para toda la placa):**
   - In1.Cu: GND entero, sin cortes, ranuras ni pistas.
   - In2.Cu: alimentaciones por zonas (+3V3, +3V3A, ±5VA, +5V), ordenadas para poder extenderlas. Mientras tanto, pistas de 0,4 mm o más.
