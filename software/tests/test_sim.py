@@ -132,6 +132,21 @@ class TestSim(unittest.TestCase):
         self.assertTrue(r["tripped"])
         self.assertFalse(r["enabled"])
 
+    def test_divider_x2(self):
+        sim = self.dev.t.dev
+        sim.dip_atten[0] = 1.96                      # the real board's divider, slightly off nominal
+        self.dev.configure(scope_rate=10e6, scope_channels=(1,))
+        self.dev.set_frontend(1, 2.0, divider="x2")  # +-1.95 V range: the 1 V sine fills half
+        self.assertEqual(self.dev.gain[0], 0)
+        cap = self.dev.capture(timeout=1, auto_ms=10)
+        self.assertAlmostEqual(cap.ch[1].max(), 1.0 * 1.950 / 1.96, delta=0.02)
+        self.dev.set_divider_factor(1, "x2", 1.96)   # calibrate -> stored in the instrument
+        again = Instrument(self.dev.t)
+        self.assertAlmostEqual(again.div_factor["x2"][0], 1.96)
+        again.set_frontend(1, 0.2, divider="x2")
+        self.assertEqual(again.gain[0], 3)
+        self.assertAlmostEqual(again.ranges(1)[3], 0.196, delta=1e-3)
+
     def test_calibration_roundtrip(self):
         self.dev.write_calibration(b"hola")
         self.assertEqual(self.dev.calibration(), b"hola")

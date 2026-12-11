@@ -1,4 +1,5 @@
 """High-level control of the instrument."""
+import json
 import math
 import time
 import warnings
@@ -79,6 +80,9 @@ class Instrument:
         self.cfg = None
         self.gain = [0, 0]
         self.offs = [analog.offs_code(0), analog.offs_code(0)]
+        self.divider = ["x20", "x20"]                        # DIP position 2 of each channel
+        self.div_factor = {m: [f, f] for m, f in analog.DIVIDERS.items()}
+        self._load_calibration()
 
     @classmethod
     def open(cls, port=None, sim=False, usb=False):
@@ -209,11 +213,52 @@ class Instrument:
                 "scope_rate": (actual_adc * (2 if interleave else 1)) if scope_rate else None,
                 "la_samples": la_samples, "scope_samples": scope_samples}
 
-    def set_frontend(self, ch, range_v=20.0, center_v=0.0):
-        """Input range (+-volts, probe x1) and the voltage shown at mid-screen."""
-        g = analog.gain_code_for_range(range_v)
+    def atten(self, ch):
+        return self.div_factor[self.divider[ch - 1]][ch - 1]
+
+    def set_divider(self, ch, mode):
+        """Tell the software where DIP position 2 of channel `ch` is: "x20" (ON) or "x2" (OFF).
+        The instrument cannot read it; a wrong setting scales the readings by ~10."""
+        if mode not in analog.DIVIDERS:
+            raise ValueError('mode is "x20" or "x2"')
+        self.divider[ch - 1] = mode
+
+    def set_divider_factor(self, ch, mode, factor, save=True):
+        """Calibrated divider factor of a channel (nominal 20 and 1.950); saved in the instrument."""
+        self.div_factor[mode][ch - 1] = float(factor)
+        if save:
+            self._save_calibration()
+
+    def _load_calibration(self):
+        try:
+            cal = json.loads(self.calibration().decode() or "{}")
+        except (ValueError, UnicodeDecodeError, P.DeviceError):
+            return
+        for m, f in cal.get("divider", {}).items():
+            if m in self.div_factor and len(f) == 2:
+                self.div_factor[m] = [float(x) for x in f]
+
+    def _save_calibration(self):
+        try:
+            cal = json.loads(self.calibration().decode() or "{}")
+        except (ValueError, UnicodeDecodeError):
+            cal = {}
+        cal["divider"] = self.div_factor
+        self.write_calibration(json.dumps(cal, separators=(",", ":")).encode())
+
+    def ranges(self, ch):
+        """+- full scale of the four gains with the channel's current divider."""
+        return analog.ranges(self.atten(ch))
+
+    def set_frontend(self, ch, range_v=20.0, center_v=0.0, divider=None):
+        """Input range (+-volts, probe x1) and the voltage shown at mid-screen.
+        divider: "x20" or "x2", the DIP position 2 of the channel (default: last one set)."""
+        if divider is not None:
+            self.set_divider(ch, divider)
+        a = self.atten(ch)
+        g = analog.gain_code_for_range(range_v, a)
         self.gain[ch - 1] = g
-        self.offs[ch - 1] = analog.offs_code(g, center_v)
+        self.offs[ch - 1] = analog.offs_code(g, center_v, a)
         self._cmd(P.CMD_FRONTEND, P.pack("frontend_t", self.gain[0], self.gain[1], *self.offs))
 
     def set_trigger(self, kind="none", channel=0, edge="rising", level_v=0.0, mask=0, value=0):
@@ -224,7 +269,7 @@ class Instrument:
         level = 0
         if t in (P.TRIG_CH1, P.TRIG_CH2):
             c = t - P.TRIG_CH1
-            level = analog.volts_to_code(level_v, self.gain[c], self.offs[c])
+            level = analog.volts_to_code(level_v, self.gain[c], self.offs[c], self.atten(c + 1))
         e = P.EDGE_RISING if edge == "rising" else P.EDGE_FALLING
         self._cmd(P.CMD_TRIGGER, P.pack("trigger_t", t, e, channel, mask, value, level))
 
@@ -299,7 +344,8 @@ class Instrument:
             else:
                 c = s
                 src = 0 if self.cfg["interleave"] else c - 1       # ADC2 sees CH1 when interleaved
-                v = analog.code_to_volts(np.frombuffer(raw, dtype=np.uint8), self.gain[src], self.offs[src])
+                v = analog.code_to_volts(np.frombuffer(raw, dtype=np.uint8), self.gain[src], self.offs[src],
+                                         self.atten(src + 1))
                 cap.ch[c], cap.ch_t[c] = v, t
         if self.cfg["interleave"] and 1 in cap.ch and 2 in cap.ch:
             t = np.concatenate([cap.ch_t[1], cap.ch_t[2]])

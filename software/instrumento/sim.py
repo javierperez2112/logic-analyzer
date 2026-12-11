@@ -45,6 +45,7 @@ class SimDevice:
         self.awg_buf = bytearray(b"\x80" * AWG_BYTES)
         self.awg_state = P.AWG_OFF
         self.cal = b""
+        self.dip_atten = [analog.DIVIDERS["x20"], analog.DIVIDERS["x20"]]   # physical DIP state
 
     # -------------------------------------------------------------- commands
 
@@ -129,7 +130,7 @@ class SimDevice:
         src = 1 if (self.cfg["interleave"] and ch == 2) else ch
         v = ch_signal(src, t, self.rng)
         g, o = self.gain[src - 1], self.offs[src - 1]
-        v_adc = 2 * o * analog.DAC_LSB_V - v * analog.PGA_GAIN[g] / analog.ATTEN
+        v_adc = 2 * o * analog.DAC_LSB_V - v * analog.PGA_GAIN[g] / self.dip_atten[src - 1]
         return np.clip(np.floor(v_adc / analog.ADC_FULL_SCALE_V * 256), 0, 255).astype(np.uint8)
 
     def _sample(self, sid, abs_idx):
