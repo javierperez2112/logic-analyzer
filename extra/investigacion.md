@@ -7,7 +7,9 @@ Los precios de chips son del stock del fab ese día (1 unidad).
 
 - **Si solo querés un analizador lógico, no conviene diseñarlo.** El WeAct Logic Analyzer V2 cuesta unos USD 10 (16 canales, 200 MHz, USB 3.0).
 - Lo que falta en el mercado barato es un **instrumento integrado**: analizador bueno + osciloscopio con entrada decente + generador + fuente, con un solo programa. Por debajo de los USD 230 no encontré ninguno que haga bien las cuatro cosas.
-- **Recomendación:** basarlo en el **CH32H417** (WCH), validando antes con la placa de USD 10. Plan B: **RP2350B**.
+- **Recomendación:**
+  - Si querés un osciloscopio y un generador de verdad y estás dispuesto a escribir Verilog: **FPGA** con módulo Tang Primer 20K (opción D).
+  - Si la prioridad es el analizador, gastar poco y programar en C: **CH32H417** (opción C), validando antes con la placa de USD 10. Plan B: **RP2350B**.
 
 ## 2. Qué existe
 
@@ -73,11 +75,43 @@ El cuello de botella es el **USB**. Full Speed da ~1 MB/s: solo permite capturar
 - Ya hay firmware abierto del analizador.
 - Contras: chip nuevo, manual técnico solo en chino, comunidad chica, y el USB 3.0 exige 4 capas con impedancia controlada y buen ruteo. En QFN68 el bus paralelo es de 16 bits, así que no entran a la vez 16 canales lógicos y un ADC externo.
 
+### D. FPGA, con un módulo Tang Primer 20K ("el más capaz")
+
+**No conviene soldar la FPGA suelta:** en el fab el GW2AR-18 (QFN88) cuesta USD 43,6 y el GW1NR-9 USD 23,4. El módulo [Tang Primer 20K](https://wiki.sipeed.com/hardware/en/tang/tang-primer-20k/primer-20k.html) cuesta unos USD 21 y ya trae GW2A-18, 128 MB de DDR3, flash y reguladores. Mide 67,6 × 30 mm y entra en un zócalo SODIMM DDR3 de 204 pines (USD 1 en el fab). Tiene 103 E/S.
+
+La placa propia lleva solo lo analógico y el USB, sin BGA ni ruteo de DDR3.
+
+| Función | Con FPGA |
+|---|---|
+| Analizador lógico | 16 ch (o más), 100–200 MS/s, triggers complejos |
+| Osciloscopio | 2 ch simultáneos, 8 bit, 100 MS/s (AD9288), ~20 MHz según el front-end |
+| Generador | 2 ch arbitrarios, 8 bit, hasta 125 MS/s (3PD9708E) |
+| Memoria | 128 MB: 0,6 s de 16 ch lógicos a 100 MS/s, 0,3 s con los 2 analógicos |
+| USB 2.0 HS | ~40 MB/s: continuo hasta ~20 MS/s en 16 ch; más rápido, captura a RAM |
+
+USB, dos caminos:
+- **FT232H** (USD 9,36): FIFO paralela, lo más simple. Recomendado para la primera placa.
+- **PHY USB3300** (USD 1,41): más barato, pero hay que poner el dispositivo USB dentro de la FPGA.
+
+Costo estimado de componentes por unidad: módulo 21, zócalo 1, USB 9, ADC 13, DACs 6, entradas digitales 2, front-end 9, salidas 4, fuentes 5, varios 6 = **~USD 70–80**. Primera tanda (5 PCB, componentes para 2, envío e impuestos): **~USD 220–300**.
+
+En contra:
+- Hay que escribir Verilog: captura, triggers, controlador de DDR3, USB y generador. Es la mayor parte del trabajo.
+- Herramientas de Gowin (gratuitas); el flujo abierto es parcial.
+- La resolución es de 8 bit, contra 14 del Analog Discovery.
+- Dependés de que Sipeed siga fabricando el módulo.
+
+Base reutilizable: [openlogicbit](https://github.com/ultraembedded/openlogicbit) (analizador con FT232H y DDR3), [sump2](https://github.com/blackmesalabs/sump2) (analizador, GPL-3.0), [ScopeFun](https://www.scopefun.com/) (instrumento completo con Artix-7, como referencia).
+
+Prototipo sin diseñar nada: Primer 20K con su placa Dock (~USD 35), que trae un PHY USB HS (USB3317).
+
+Antes de diseñar: contar en el esquemático cuántas E/S del módulo son de 3,3 V (algunos bancos trabajan a 1,5 V; hacen falta unas 75) y elegir el zócalo con la altura y la muesca correctas.
+
 ### Descartadas
 
 | Opción | Por qué no |
 |---|---|
-| FPGA + MCU | Es lo más capaz, pero deja de ser "con un microcontrolador" y suma mucha complejidad |
+| FPGA suelta (BGA o QFN) | Mucho más cara que el módulo; BGA no se suelda a mano |
 | Cypress FX2LP | Viejo y caro en el fab (USD 10,7 el chip) |
 | ESP32-P4 | Atractivo (32 MB de PSRAM, USB HS), pero QFN104 de paso 0,35 mm, sin stock y solo ensamblado estándar |
 | STM32H7 | Caro (USD 11+). H723 solo FS sin PHY externo; H7R3 con HS casi sin stock |
@@ -163,3 +197,5 @@ El Analog Discovery 3 con precio académico (USD 249) o el ADALM2000 son mejores
 - [RP2350 A4 y error E9](https://www.cnx-software.com/2025/07/29/raspberry-pi-rp2350-a4-stepping-fixes-e9-gpio-erratum-9-glitching-bugs-introduces-2mb-flash-variants/)
 - [Soporte MATLAB para Analog Discovery](https://es.mathworks.com/sp_DADISCOVER), [Scopy](https://github.com/analogdevicesinc/scopy/releases)
 - [Franquicia courier 2026](https://comprarenelexterior.com.ar/guias/impuestos-importacion-guia-completa/)
+- [Tang Primer 20K](https://wiki.sipeed.com/hardware/en/tang/tang-primer-20k/primer-20k.html), [hoja de datos](https://dl.sipeed.com/fileList/TANG/Primer_20K/01_Specification/Sipeed%20Tang%20Primer%2020K%20Datasheet%20V1.0.pdf), [precio del módulo](https://www.aliexpress.com/i/3256804770050931.html)
+- [openlogicbit](https://github.com/ultraembedded/openlogicbit), [sump2](https://github.com/blackmesalabs/sump2), [ScopeFun](https://www.scopefun.com/)

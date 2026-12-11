@@ -5,3 +5,4 @@ Instrumento de medición USB, principalmente analizador lógico (más osciloscop
 
 # Notes
 - Primera etapa: investigar opciones de diseño, funciones, hardware y costo.
+- Se evalúa también una FPGA, si queda accesible.
