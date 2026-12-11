@@ -22,3 +22,10 @@ kinds = sorted(set(str(it[0]) for it in tree[1:] if isinstance(it, list)))
 for k in kinds:
     t = [tree[0]] + [it for it in tree[1:] if not (isinstance(it, list) and str(it[0]) == k)]
     print('without', k, ok(t))
+HDR = {'version', 'generator', 'generator_version', 'uuid', 'paper', 'title_block', 'embedded_fonts'}
+print('header only', ok([tree[0]] + [it for it in tree[1:] if str(it[0]) in HDR]))
+for k in kinds:
+    if k in HDR:
+        continue
+    t = [tree[0]] + [it for it in tree[1:] if str(it[0]) in HDR or str(it[0]) == k or (k == 'symbol' and str(it[0]) == 'lib_symbols')]
+    print('only', k, ok(t))
