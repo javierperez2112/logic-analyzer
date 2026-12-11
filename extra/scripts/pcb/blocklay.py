@@ -16,13 +16,15 @@ sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..'))
 import place_board as pb
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-W, H = 100.0, 90.0
+W, H = 100.0, 100.0
 RES = 0.25
 NX, NY = int(W / RES) + 1, int(H / RES) + 1
 EDGE = 0.45          # courtyard a borde de placa
-GAP = 0.15           # entre courtyards
+GAP = 0.15           # entre courtyards (global; cada bloque lo cambia con GAP_BLOCK)
+GAP_BLOCK = {'MCU': 0.45, 'PWR': 0.5, 'LA': 0.8}
+CUR_GAP = [GAP]
 CORNER = 5.0         # radio de las esquinas
-HOLES = [(4.5, 4.5), (95.5, 4.5), (4.5, 85.5), (95.5, 85.5)]
+HOLES = [(4.0, 4.0), (96.0, 4.0), (4.0, 96.0), (96.0, 96.0)]
 HOLE_R = 4.6         # 1,6 (agujero) + 3 mm libres
 
 cur = json.load(open(os.path.join(HERE, 'cur_fps.json')))
@@ -147,33 +149,29 @@ BLOCK_OF = {r: b for b, rs in MEMBERS.items() for r in rs}
 
 # rectangulos (x0, y0, x1, y1). Ver DISENO.md
 REGION['CH1'] = (15.5, 6.5, 81.0, 25.5)
-REGION['CH2'] = (15.5, 28.5, 81.0, 47.5)
+REGION['CH2'] = (15.5, 26.0, 81.0, 45.0)
 REGION['ADC1'] = (83.0, 9.5, 99.5, 26.0)
-REGION['ADC2'] = (83.0, 28.0, 99.5, 44.5)
+REGION['ADC2'] = (83.0, 27.0, 99.5, 43.5)
 REGION['TRG'] = (83.0, 46.5, 99.5, 56.0)
 REGION['EXP'] = (83.0, 58.0, 99.5, 67.5)
 REGION['USB'] = (83.0, 69.5, 100.0, 80.5)
-REGION['GEN'] = (15.5, 50.0, 45.0, 67.7)
-REGION['MCU'] = (47.0, 49.5, 81.0, 70.5)
-REGION['PWR'] = (48.0, 72.5, 81.0, 89.5)
-REGION['LA'] = (7.0, 69.7, 46.0, 89.5)
+REGION['GEN'] = (15.5, 45.0, 45.0, 62.7)
+REGION['MCU'] = (48.0, 48.0, 81.0, 74.0)
+REGION['PWR'] = (48.0, 76.5, 81.0, 99.5)
+REGION['LA'] = (7.0, 66.5, 46.0, 99.5)
 
-# posiciones fijas de los integrados / conectores principales: ref -> (x, y, rot)
+# bloques que se conservan tal cual estan en la placa, solo desplazados (dx, dy) para juntar los BNC (pitch 19,5 mm)
+KEEP = {'CH1': (0, 0), 'CH2': (0, -2.5), 'GEN': (0, -5.0), 'ADC1': (0, 0), 'ADC2': (0, -1.0), 'TRG': (0, 0), 'EXP': (0, 0), 'USB': (0, 0)}
 FIXED = {}
-# CH1 y CH2 quedan como estan (ya aprobados), BNC incluidos
-for b in ('CH1', 'CH2'):
-    for r in MEMBERS[b]:
-        FIXED[r] = (cur[r]['x'], cur[r]['y'], cur[r]['rot'])
-FIXED.update({
-    # ADC (analogico a la izquierda, digital a la derecha)
-    'U601': (91.25, 16.5, 180), 'U602': (91.25, 34.5, 180),
-    'U604': (87.5, 51.5, 0), 'U605': (95.0, 51.5, 0),
-    'J701': (cur['J701']['x'], cur['J701']['y'], cur['J701']['rot']),
-    'J301': (97.35, 75.0, 90),
-    'U301': (68.0, 60.0, 0),
-})
+for b_, (dx, dy) in KEEP.items():
+    for r in MEMBERS[b_]:
+        FIXED[r] = (cur[r]['x'] + dx, cur[r]['y'] + dy, cur[r]['rot'])
+FIXED['U301'] = (66.0, 60.5, 0)
 # conectores del analizador sobre el borde inferior: (giro, x minimo del courtyard); y maximo del courtyard = 89.55
-FIXBB = collections.OrderedDict([('J501', (90, 9.8)), ('J502', (90, None))])
+FIXBB = collections.OrderedDict([('J501', (90, 11.0)), ('J502', (90, None))])
+STRIP_YMAX = 97.0        # courtyard inferior de las tiras (2,5 mm del borde: aire para enchufar)
+STRIP_GAP = 4.0          # entre tiras
+LABEL_BAND = 2.6         # franja libre sobre las tiras para los numeros de pin
 # piezas que solo se colocan junto a sus vecinos de red ("auto") con rotacion fija opcional
 AUTO_ROT = {}
 
@@ -186,7 +184,7 @@ def place_near(r, tx, ty, region, ref_pad=None, rots=None, other_pad=None, ic_c=
     x0, y0, x1, y1 = region
     for rot in rots:
         cb = rcb(r, rot)
-        ok = boxsum(S, cb[0], cb[1], cb[2], cb[3], GXf, GYf) == 0
+        ok = boxsum(S, cb[0], cb[1], cb[2], cb[3], GXf, GYf, gap=CUR_GAP[0]) == 0
         ok &= (GXf + cb[0] >= x0) & (GXf + cb[2] <= x1) & (GYf + cb[1] >= y0) & (GYf + cb[3] <= y1)
         if not ok.any(): continue
         if ref_pad is not None:
@@ -228,18 +226,22 @@ def run():
     # 0) fijos
     for r, (x, y, rot) in FIXED.items():
         put(r, x, y, rot)
-    cb = rcb('J503', 0); put('J503', 9.8 - cb[0], 71.5 - cb[1], 0)
-    xmin = None
+    cb = rcb('J503', 0); put('J503', 10.5 - cb[0], 74.0 - cb[1], 0)
+    mark(occ, 5.0, 72.0, 10.5, 87.0)                      # rotulos de J503 a su izquierda
+    xmin = None; x_first = None
     for r, (rot, x0) in FIXBB.items():
         cb = rcb(r, rot)
         xmin = x0 if x0 is not None else xmin
-        put(r, xmin - cb[0], 89.55 - cb[3], rot)
-        xmin = xmin + (cb[2] - cb[0]) + 1.0
+        x_first = xmin if x_first is None else x_first
+        put(r, xmin - cb[0], STRIP_YMAX - cb[3], rot)
+        mark(occ, xmin, STRIP_YMAX + cb[1] - LABEL_BAND, xmin + (cb[2] - cb[0]), STRIP_YMAX + cb[1])   # franja de rotulos
+        xmin = xmin + (cb[2] - cb[0]) + STRIP_GAP
     # BNC y agujeros ya considerados; el resto, por bloque
     unplaced = []
     for b, members in MEMBERS.items():
-        if b in ('CH1', 'CH2'): continue
+        if b in KEEP: continue
         reg = REGION[b]
+        CUR_GAP[0] = GAP_BLOCK.get(b, GAP)
         rest = [r for r in members if r not in plan]
         # ICs y conectores "auto": junto a sus vecinos de red ya ubicados o por posicion actual
         ics = [r for r in rest if (r[0] in 'UJYSQL' and r not in plan) or r.startswith('RN')]
@@ -315,7 +317,7 @@ def run():
             if not place_near(r, cx, cy, reg, rots=rots): unplaced.append(r)
     return unplaced
 
-HINT = {'U506': (27.0, 75.0), 'U507': (41.0, 75.0), 'SW301': (52.0, 55.0), 'JP501': (44.0, 80.0)}   # ref -> (x, y) objetivo para integrados sin vecino de red ubicado
+HINT = {'U506': (20.0, 80.0), 'U507': (36.0, 80.0), 'SW301': (52.0, 55.0), 'JP501': (43.0, 84.0)}   # ref -> (x, y) objetivo para integrados sin vecino de red ubicado
 
 if __name__ == '__main__':
     exec(open(os.path.join(HERE, 'blocklay_hints.py')).read()) if os.path.exists(os.path.join(HERE, 'blocklay_hints.py')) else None
@@ -325,7 +327,7 @@ if __name__ == '__main__':
     px, py = W + 8, 0.0
     for r in un:
         cb = rcb(r)
-        if py + cb[3] - cb[1] > 90: px += 12; py = 0
+        if py + cb[3] - cb[1] > H: px += 12; py = 0
         plan[r] = (round(px - cb[0], 3), round(py - cb[1], 3), ROT[r]); py += cb[3] - cb[1] + 1
     json.dump({r: list(v) for r, v in plan.items()}, open(os.path.join(HERE, 'layout_blocks.json'), 'w'))
     json.dump(MEMBERS, open(os.path.join(HERE, 'blocks.json'), 'w'))

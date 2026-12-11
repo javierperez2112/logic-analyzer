@@ -26,7 +26,7 @@ for a in items('KOT_PCB_ZONE'):
     z = Zone(); a.Unpack(z)
     for poly in z.outline.polygons:
         for n in poly.outline.nodes:
-            if n.point.y_nm >= 99_000_000: n.point.y_nm = int(H * NM)
+            if n.point.y_nm >= 80_000_000: n.point.y_nm = int(H * NM)
     print('zone', [(n.point.x_nm / NM, n.point.y_nm / NM) for n in z.outline.polygons[0].outline.nodes])
     upd.items.add().Pack(z)
 print('delete', len(dele))
@@ -35,7 +35,9 @@ try:
     r = api.call(upd, 'kiapi.common.commands.UpdateItemsResponse'); print([x.status.code for x in r.updated_items])
     d = M('kiapi.common.commands.DeleteItems')(); d.header.document.CopyFrom(doc)
     for i in dele: d.item_ids.add().value = i
-    r = api.call(d, 'kiapi.common.commands.DeleteItemsResponse'); print('deleted', len(r.deleted_items)); ok = True
+    if dele:
+        r = api.call(d, 'kiapi.common.commands.DeleteItemsResponse'); print('deleted', len(r.deleted_items))
+    ok = True
 finally:
     ec = M('kiapi.common.commands.EndCommit')(); ec.id.CopyFrom(bc.id)
     ec.action = enum('kiapi.common.commands.CommitAction', 'CMA_COMMIT' if ok else 'CMA_DROP')
