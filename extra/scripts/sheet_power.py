@@ -30,7 +30,7 @@ def ferrite_rail(sh, x0, y0, w, src, dst, title, ptc=False):
         sh.wire((x, y), f[1])
         x = f[2][0] + 7.62
         sh.wire(f[2], (x, y))
-    fb = two(sh, 'FB', (x + 5.08, y), 'R', side='D')
+    fb = two(sh, 'FB2A' if ptc else 'FB', (x + 5.08, y), 'R', kind='FB', side='D')
     sh.wire((x, y), fb[1])
     xe = fb[2][0] + 25.4
     sh.wire(fb[2], (xe, y))

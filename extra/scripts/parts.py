@@ -17,6 +17,8 @@ P = {
     'R33':   ('33R',   RES, '0603WAF330JT5E', UR, 'C23140'),
     'R33s':  ('33R',   RES0402, '0402WGF330JTCE', UR, 'C25105'),
     'R49R9': ('49R9',  RES, '0603WAF499JT5E', UR, 'C23185'),
+    # salida del generador: ~400 mW con la salida en corto (750 mW)
+    'R49R9P': ('49R9', 'Resistor_SMD:R_2010_5025Metric', 'FRC2010F49R9TS', 'FOJAN', 'C7467405'),
     'R0R2':  ('0R2', 'Resistor_SMD:R_0805_2012Metric', 'WW08WR200FTL', 'Walsin Tech Corp', 'C171371'),
     'R100':  ('100R',  RES, '0603WAF1000T5E', UR, 'C22775'),
     'R150':  ('150R',  RES, '0603WAF1500T5E', UR, 'C22808'),
@@ -54,6 +56,8 @@ P = {
     'C180p':  ('180pF', CAP, 'CL10C181JB8NNNC', SAM, 'C17096'),
     # ---- misc passives
     'FB':    ('600R@100MHz', 'Inductor_SMD:L_0603_1608Metric', 'GZ1608D601TF', 'Sunlord', 'C1002'),
+    # entrada +5V: toda la corriente de la placa pasa por aca (2 A)
+    'FB2A':  ('600R@100MHz', 'Inductor_SMD:L_0805_2012Metric', 'HCB2012KF-601T20', 'TAI-TECH', 'C304329'),
     'PTC':   ('0.75A', 'Fuse:Fuse_1206_3216Metric', 'SMD1206B075TF/16', 'Brightking', 'C269118'),
     'L3u3':  ('3.3uH', 'instrumento:L_Abracon_AOTA-B201610', 'AOTA-B201610S3R3-101-T', 'Abracon LLC', 'C42411119'),
     'LED':   ('rojo', 'LED_SMD:LED_0603_1608Metric', 'KT-0603R', 'Hubei KENTO Elec', 'C2286'),

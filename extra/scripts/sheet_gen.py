@@ -87,7 +87,7 @@ def build(sh):
     decap(sh, 'R4k53', xn - 10.16, pp[1], side='L')
     decap(sh, 'C3p3', xn - 2.54, pp[1], side='R')
     # output -> 49R9 -> W1 node -> BNC, clamp, autocal header
-    r = two(sh, 'R49R9', (xo + 5.08, out[1]), 'R', side='U')
+    r = two(sh, 'R49R9P', (xo + 5.08, out[1]), 'R', side='U')
     sh.wire(out, r[1], color=A)
     xh = r[2][0] + 7.62
     xw = xh + 10.16
