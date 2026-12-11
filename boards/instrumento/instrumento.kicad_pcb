@@ -21861,7 +21861,7 @@
 		(layer "F.Cu")
 		(uuid "543a2b87-a77a-42ff-850d-1d5c58d76569")
 		(transform
-			(translate 77.75 91.5)
+			(translate 77.75 88.75)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -21909,6 +21909,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "HCB2012KF-601T20"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b0096b7f-dc9f-403e-b044-6baa9024628d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -22245,7 +22258,7 @@
 		(layer "F.Cu")
 		(uuid "586d4ac3-03b6-4808-928b-081e12557a05")
 		(transform
-			(translate 53.5 90.75)
+			(translate 54.5 88.5)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -22293,6 +22306,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1692T5E"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "15c68874-a80f-490e-bad6-5ca41bc94387")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -34169,7 +34195,7 @@
 		(layer "F.Cu")
 		(uuid "8ad45344-6fc4-4a27-a9cf-98fd63c97053")
 		(transform
-			(translate 62 70)
+			(translate 62 68.5)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -34217,6 +34243,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "XL9535"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7e7e9a96-7589-4c57-b451-cf1e8522496f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -52904,7 +52943,7 @@
 		(layer "F.Cu")
 		(uuid "e1b784aa-2f79-4ddb-a857-3d6298803466")
 		(transform
-			(translate 88.030734 90.945518)
+			(translate 86.5 88)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -58810,7 +58849,7 @@
 		(layer "F.Cu")
 		(uuid "fa4ae7a1-35bc-437a-a8d2-892b8493e75e")
 		(transform
-			(translate 93.285534 92.035534)
+			(translate 89.75 89)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -58858,6 +58897,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1001T5E"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b9355d6e-28ed-44fe-abee-25d4fc41336b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
