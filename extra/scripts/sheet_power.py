@@ -78,38 +78,55 @@ def build(sh):
     sh.rect(x0, y0, x0 + 101.6, y0 + 55.88, BOX['pwr'], '-5VA (LM2776, inversor de carga + ferrite)')
     sh.text('-5VA sin regular: aprox. -(5 V - 0,2 V) con 25 mA.', x0 + 2.0, y0 + 51.0, color=BOX['note'])
 
-    # ---------------- row 2: V+ programmable supply (TLV75801P)
+    # ---------------- row 2: V+ programmable supply (TLV75801P) + INA226
     x0, y0 = 127.0, 63.5
-    X, Y = x0 + 33.02, y0 + 22.86
+    X, Y = x0 + 43.18, y0 + 30.48
     u = part(sh, 'TLV758', 'Regulator_Linear:TLV75801PDBV', X, Y, refpos=(-7.62, -6.0, 'left'), valpos=(-7.62, 9.0, 'left'))
     vin, en, fbp, vo = u['1'], u['3'], u['4'], u['5']
     xi = vin[0] - 12.7
     sh.wire(vin, (xi, vin[1]))
     pwr(sh, '+5V', (vin[0] - 5.08, vin[1]))
     decap(sh, 'C1u', xi, vin[1], side='L')
-    # EN <- VSUP_EN (10k pull-down), brought in from below
+    # EN node (VSUP_EN_RD): VSUP_EN by 10k, 100k to GND, INA226 ALERT and XL9535 P17
     xen = en[0] - 2.54
     ye = en[1] + 10.16
-    sh.wire(en, (xen, en[1]), (xen, ye), (xen - 15.24, ye), color=COL['ctl'])
-    decap(sh, 'R10k', xen - 7.62, ye, side='R')
-    sh.label('VSUP_EN', (xen - 15.24, ye), 'L', 'global', 'input')
+    ye2 = ye + 7.62
+    sh.wire(en, (xen, en[1]), (xen, ye2), color=COL['ctl'])
+    sh.wire((xen, ye), (xen - 5.08, ye), color=COL['ctl'])
+    r = two(sh, 'R10k', (xen - 5.08, ye), 'L', side='D')
+    sh.wire(r[2], (r[2][0] - 5.08, ye), color=COL['ctl'])
+    sh.label('VSUP_EN', (r[2][0] - 5.08, ye), 'L', 'global', 'input')
+    decap(sh, 'R100k', xen, ye2, side='R')
+    sh.wire((xen, ye2), (xen - 7.62, ye2), color=COL['ctl'])
+    sh.label('VSUP_EN_RD', (xen - 7.62, ye2), 'L', 'global', 'bidirectional')
     pin_gnd(sh, u, '2')
-    xo = vo[0] + 7.62
-    sh.wire(vo, (xo + 27.94, vo[1]))
-    r22 = two(sh, 'R22k', (xo, vo[1]), 'D', side='L')
-    r = two(sh, 'R9k76', r22[2], 'D', side='L')
-    gnd(sh, r[2])
-    pwr(sh, 'V+', (xo + 15.24, vo[1]))
-    decap(sh, 'C1u', xo + 27.94, vo[1])
+    # OUT -> C1u -> shunt 0R2 -> V+ (FB divider taken after the shunt)
+    yu = vo[1] - 7.62
+    xk = vo[0] + 2.54
+    xc = xk + 5.08
+    xs = xk + 10.16
+    sh.wire(vo, (xk, vo[1]), (xk, yu), (xs, yu))
+    decap(sh, 'C1u', xc, yu)
+    sh.label('V_LDO', (xk, yu), 'R')
+    rs = two(sh, 'R0R2', (xs, yu), 'R', side='U')
+    xo = rs[2][0] + 5.08
+    sh.wire(rs[2], (xo + 27.94, yu))
+    r22 = two(sh, 'R22k', (xo, yu), 'D', side='L')
     yf = fbp[1]
-    sh.wire(fbp, r22[2])
+    sh.wire(r22[2], (xo, yf))
+    r = two(sh, 'R9k76', (xo, yf), 'D', side='L')
+    gnd(sh, r[2])
+    pwr(sh, 'V+', (xo + 15.24, yu))
+    flag(sh, (xo + 22.86, yu))
+    decap(sh, 'C1u', xo + 27.94, yu)
+    sh.wire(fbp, (xo, yf))
     xr = [xo, xo + 38.1, xo + 86.36]
-    sh.wire(r22[2], (xr[2], yf))
+    sh.wire((xo, yf), (xr[2], yf))
     for k, (rk, gate) in enumerate((('R16k9', 'VSUP_S0'), ('R8k06', 'VSUP_S1'))):
         x = xr[1 + k]
         rr = two(sh, rk, (x, yf), 'D')
         q = part(sh, 'Q', 'Transistor_FET:2N7002', x - 2.54, rr[2][1] + 7.62, prefix='Q',
-                 refpos=(3.5, -1.0, 'left'), valpos=(3.5, 1.2, 'left'))
+                 refpos=(5.5, -1.0, 'left'), valpos=(5.5, 1.2, 'left'))
         sh.wire(rr[2], q['3'])
         pin_gnd(sh, q, '2')
         g = q['1']
@@ -117,14 +134,39 @@ def build(sh):
         sh.wire(g, (xg - 7.62, g[1]), color=COL['ctl'])
         decap(sh, 'R10k', xg, g[1], side='R')
         sh.label(gate, (xg - 7.62, g[1]), 'L', 'global', 'input')
-    sh.rect(x0, y0, x0 + 167.64, y0 + 55.88, BOX['pwr'], 'Fuente V+ programable (TLV75801P): 1,8 / 2,5 / 3,3 / 4,0 V')
-    sh.text('Vout = 0,55 V x (1 + 22k / Rabajo)\n'
+    # INA226 (0x40): IN+ = V_LDO, IN- and VBUS = V+ (Kelvin at the shunt pads), ALERT -> EN node
+    m = part(sh, 'INA226', 'Sensor_Energy:INA226', xo + 12.7, Y + 53.34, refpos=(-2.0, -16.5, 'right'),
+             valpos=(-2.0, -14.3, 'right'))
+    xb = m['8'][0] - 12.7
+    sh.wire(m['8'], (xb, m['8'][1]), (xb, m['9'][1]), m['9'])
+    pwr(sh, 'V+', (xb, m['8'][1]))
+    labat(sh, m['10'], 'L', 'V_LDO', L=2.54)
+    vs = stub(sh, m['6'], (0, -1), 5.08)
+    pwr(sh, '+3V3', vs)
+    sh.wire(vs, (vs[0] + 7.62, vs[1]))
+    decap(sh, 'C100n', vs[0] + 7.62, vs[1])
+    pin_gnd(sh, m, '7')
+    xa = m['1'][0] + 5.08
+    ya = m['1'][1] - 5.08
+    sh.wire(m['2'], (xa, m['2'][1]), (xa, ya), (xa + 5.08, ya))
+    sh.wire(m['1'], (xa, m['1'][1]))
+    gnd(sh, (xa + 5.08, ya))
+    labat(sh, m['4'], 'R', 'I2C_SDA', L=7.62, kind='global', shape='bidirectional', color=COL['i2c'])
+    labat(sh, m['5'], 'R', 'I2C_SCL', L=7.62, kind='global', shape='input', color=COL['i2c'])
+    labat(sh, m['3'], 'R', 'VSUP_EN_RD', L=7.62, kind='global', shape='bidirectional', color=COL['ctl'])
+    sh.rect(x0, y0, x0 + 190.5, y0 + 109.22, BOX['pwr'],
+            'Fuente V+ programable (TLV75801P): 1,8 / 2,5 / 3,3 / 4,0 V, con medición INA226 (0x40)')
+    sh.text('Vout = 0,55 V x (1 + 22k / Rabajo), tomada después del shunt\n'
             'S1 S0 = 00: 9k76 -> 1,80 V    01: 9k76 || 16k9 -> 2,51 V\n'
             '        10: 9k76 || 8k06 -> 3,29 V    11: las tres -> 4,01 V\n'
-            'EN y gates con 10k a GND: apagada al arrancar.', x0 + 97.0, y0 + 6.5, color=BOX['note'])
+            'EN: 100k a GND y gates con 10k a GND: apagada al arrancar.', x0 + 110.0, y0 + 6.5, color=BOX['note'])
+    sh.text('Shunt 0,2 R: IN+ e IN-/VBUS en conexión Kelvin a sus pads.\n'
+            'Rango +-81,92 mV -> +-410 mA. Corte por hardware: ALERT (open-drain,\n'
+            'con latch) baja el nodo EN aunque VSUP_EN esté en alto (10k en serie).\n'
+            'P17 del expansor lee VSUP_EN_RD: bajo = V+ apagada.', x0 + 3.0, y0 + 94.0, color=BOX['note'])
 
     # ---------------- row 3: test points + power LED
-    x0, y0 = 20.32, 124.46
+    x0, y0 = 20.32, 177.8
     rails = ['+5V', '+3V3', '+3V3A', '+5VA', 'DVDD', 'V+']
     for i, n in enumerate(rails):
         x = x0 + 10.16 + i * 15.24

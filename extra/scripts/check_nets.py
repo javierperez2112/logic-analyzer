@@ -126,9 +126,9 @@ for mcunet, out in (('DAC_CLK_MCU', 'DAC_CLK'), ('ADC1_CLK_MCU', 'ADC1_CLK'), ('
 xp = by_lib('XL9535')[0]
 xmap = {'P00': 'CH1_G0', 'P01': 'CH1_G1', 'P02': 'CH2_G0', 'P03': 'CH2_G1', 'P04': 'ILV_SEL', 'P05': 'VSUP_S0',
         'P06': 'VSUP_S1', 'P07': 'VSUP_EN', 'P10': 'LA_DIR_L', 'P11': '~{LA_OE_L}', 'P12': 'LA_DIR_H',
-        'P13': '~{LA_OE_H}', 'P14': 'LED_EST', 'P15': 'LED_CAP', 'P16': 'DAC_SLEEP', 'P17': None}
+        'P13': '~{LA_OE_H}', 'P14': 'LED_EST', 'P15': 'LED_CAP', 'P16': 'DAC_SLEEP', 'P17': 'VSUP_EN_RD'}
 pull = {'CH1_G0': 'GND', 'CH1_G1': 'GND', 'CH2_G0': 'GND', 'CH2_G1': 'GND', 'ILV_SEL': 'GND', 'VSUP_S0': 'GND',
-        'VSUP_S1': 'GND', 'VSUP_EN': 'GND', 'LA_DIR_L': 'VIO', '~{LA_OE_L}': 'VIO', 'LA_DIR_H': 'VIO',
+        'VSUP_S1': 'GND', 'VSUP_EN': 'VSUP_EN_RD', 'LA_DIR_L': 'VIO', '~{LA_OE_L}': 'VIO', 'LA_DIR_H': 'VIO',
         '~{LA_OE_H}': 'VIO', 'DAC_SLEEP': '+3V3A'}
 print('Expansor %s:' % xp)
 xpins = {}
@@ -154,6 +154,28 @@ for bit, want in xmap.items():
         if pull[want] not in rails:
             errors.append('%s: falta 10k a %s (encontrado %s)' % (want, pull[want], rails))
     print('  %s pin %-3s %-12s %s' % (bit, p, n, ', '.join('%s.%s(%s)' % (r, pp, f or v) for r, pp, f, v in nb if r != xp)))
+
+# V+ enable node and INA226 (medicion de V+)
+ina = by_lib('INA226')[0]
+tlv = by_lib('TLV75801PDBV')[0]
+expect(tlv, 3, 'VSUP_EN_RD', 'TLV758 EN')
+expect(ina, 3, 'VSUP_EN_RD', 'INA226 ALERT')
+nb = neighbours('VSUP_EN_RD')
+rs = [r for r, pp, f, v in nb if r.startswith('R') and v == '100k']
+if not any(short(pinnet[(r, q)]) == 'GND' for r in rs for q in '12'):
+    errors.append('VSUP_EN_RD sin 100k a GND')
+for pin, net in (('1', 'GND'), ('2', 'GND'), ('4', 'I2C_SDA'), ('5', 'I2C_SCL'), ('6', '+3V3'), ('7', 'GND'),
+                 ('8', 'V+'), ('9', 'V+'), ('10', 'V_LDO')):
+    expect(ina, pin, net, 'INA226 pin ' + pin)
+expect(tlv, 5, 'V_LDO', 'TLV758 OUT')
+sh_ = [r for r in by_value('0R2')]
+if len(sh_) != 1 or sorted(short(pinnet[(sh_[0], q)]) for q in '12') != ['V+', 'V_LDO']:
+    errors.append('shunt 0R2 entre V_LDO y V+ no verificado (%s)' % sh_)
+fbn = short(pinnet[(tlv, '4')])
+top = [r for r, pp, f, v in neighbours(fbn) if v == '22k']
+if not top or not any(short(pinnet[(top[0], q)]) == 'V+' for q in '12'):
+    errors.append('FB del TLV758: 22k no va a V+ (despues del shunt)')
+print('V+: EN=%s, INA226 %s, shunt %s, FB %s' % ([x[0] + '.' + x[1] for x in nb], ina, sh_, fbn))
 
 # destinations of the expander nets
 hc = by_lib('74HC4051')

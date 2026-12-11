@@ -265,9 +265,7 @@ def exp_block(sh, x0, y0):
         lab(sh, u, pin, net, L=5.08, kind='global', shape='output', color=COL['ctl'])
     lab(sh, u, '17', 'LED_EST', L=20.32, color=COL['ctl'])
     lab(sh, u, '18', 'LED_CAP', L=20.32, color=COL['ctl'])
-    e = stub(sh, u['20'], (1, 0), 22.86)
-    tp = part(sh, 'TP', 'Connector:TestPoint', e[0], e[1], rot=270, prefix='TP', value='P17',
-              refpos=(4.5, -1.2, 'left'), valpos=(4.5, 1.2, 'left'))
+    lab(sh, u, '20', 'VSUP_EN_RD', L=5.08, kind='global', shape='input', color=COL['ctl'])
     # left: I2C, INT, address
     lab(sh, u, '23', 'I2C_SDA', L=5.08, kind='global', color=COL['i2c'])
     lab(sh, u, '22', 'I2C_SCL', L=5.08, kind='global', color=COL['i2c'])
@@ -302,7 +300,7 @@ def exp_block(sh, x0, y0):
         e = stub(sh, d['1'], (1, 0), 5.08)
         gnd(sh, e)
     sh.rect(x0, y0, x0 + 116.84, y0 + 99.06, BOX['ctl'], 'Expansor I2C XL9535 (0x20) y LEDs')
-    sh.text('P00-P07 y P16 tienen el estado seguro fijado del lado del destino\n(pull-down 10k / pull-up). P10-P13: pull-up 10k a VIO junto a los\n74LVC8T245; el firmware solo los baja o los suelta (entrada).',
+    sh.text('P00-P07 y P16 tienen el estado seguro fijado del lado del destino\n(pull-down 10k / pull-up; P07: 10k en serie + 100k a GND). P10-P13: pull-up\n10k a VIO junto a los 74LVC8T245; el firmware solo los baja o los suelta.\nP17: entrada, lee el nodo EN de V+ (bajo = V+ apagada).',
             x0 + 2.0, y0 + 90.0, color=BOX['note'])
 
 
