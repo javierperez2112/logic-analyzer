@@ -1,6 +1,6 @@
 # Design review
 
-ok · scope save · 0 must change, 1 should, 9 notes
+ok · scope save · 0 must change, 1 should, 5 notes
 
 ## Should
 
@@ -9,14 +9,10 @@ ok · scope save · 0 must change, 1 should, 9 notes
 ## Notes
 
 - **No Gerber and drill files in mfg/ yet** (outputs) A buy thread exports them when it orders; nothing to check before. Fix: Export Gerbers and drill files into mfg/<date>/ (kicad-cli pcb export gerbers / drill).
-- **J301 (TYPE-C-31-M-12) is an extended part of the fab's stock** (bom: J301) The fab charges a loading fee per extended part. Fix: A basic or preferred equivalent saves the fee (pcbparts jlc_find_alternatives).
-- **J302 (PZ254V-11-03P) is an extended part of the fab's stock** (bom: J302) The fab charges a loading fee per extended part. Fix: A basic or preferred equivalent saves the fee (pcbparts jlc_find_alternatives).
-- **L301 (AOTA-B201610S3R3-101-T) is an extended part of the fab's stock** (bom: L301) The fab charges a loading fee per extended part. Fix: A basic or preferred equivalent saves the fee (pcbparts jlc_find_alternatives).
-- **U301 (RP2350B) is an extended part of the fab's stock** (bom: U301) The fab charges a loading fee per extended part. Fix: A basic or preferred equivalent saves the fee (pcbparts jlc_find_alternatives).
-- **U302 (USBLC6-2SC6) is an extended part of the fab's stock** (bom: U302) The fab charges a loading fee per extended part. Fix: A basic or preferred equivalent saves the fee (pcbparts jlc_find_alternatives).
-- **U303 (P25Q16H-SSH-IR) is an extended part of the fab's stock** (bom: U303) The fab charges a loading fee per extended part. Fix: A basic or preferred equivalent saves the fee (pcbparts jlc_find_alternatives).
-- **U305 (XL9535) is an extended part of the fab's stock** (bom: U305) The fab charges a loading fee per extended part. Fix: A basic or preferred equivalent saves the fee (pcbparts jlc_find_alternatives).
-- **Y301 (ABM8-272-T3) is an extended part of the fab's stock** (bom: Y301) The fab charges a loading fee per extended part. Fix: A basic or preferred equivalent saves the fee (pcbparts jlc_find_alternatives).
+- **U601, U602 (MS9280) is an extended part of the fab's stock** (bom: U601, U602) The fab charges a loading fee per extended part. Fix: A basic or preferred equivalent saves the fee (pcbparts jlc_find_alternatives).
+- **U603 (SN74LVC1G3157DBVR) is an extended part of the fab's stock** (bom: U603) The fab charges a loading fee per extended part. Fix: A basic or preferred equivalent saves the fee (pcbparts jlc_find_alternatives).
+- **U604 (AiP3202SA8.TR) is an extended part of the fab's stock** (bom: U604) The fab charges a loading fee per extended part. Fix: A basic or preferred equivalent saves the fee (pcbparts jlc_find_alternatives).
+- **U605 (MCP4728-E/UN) is an extended part of the fab's stock** (bom: U605) The fab charges a loading fee per extended part. Fix: A basic or preferred equivalent saves the fee (pcbparts jlc_find_alternatives).
 
 ## Not checked
 

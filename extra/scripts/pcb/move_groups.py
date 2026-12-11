@@ -16,7 +16,7 @@ NAMES = {
     'SWD': 'SWD y botones', 'USB': 'USB-C y proteccion', 'LA': 'Analizador logico (J_LA, ESD, 74LVC8T245)',
     'EXP': 'Expansor I2C y LEDs', 'PWR': 'Alimentacion (LDO, LM2776, V+ con INA226)'}
 # columns right of the board (x >= 110) and rows below it (y >= 110)
-RIGHT = [['LA', 'PWR', 'MCU'], ['ADC', 'TRG', 'EXP', 'SWD', 'USB']]
+RIGHT = [['LA', 'PWR'], ['ADC', 'TRG', 'EXP'], ['MCU', 'SWD', 'USB']]
 BELOW = [['CH1', 'CH2'], ['GEN']]
 
 
@@ -30,7 +30,7 @@ def measure(api, doc):
     for a in r.items:
         f = FI(); a.Unpack(f); ids[f.id.value] = f.reference_field.text.text.text
     b = M('kiapi.common.commands.GetBoundingBox')(); b.header.document.CopyFrom(doc)
-    b.mode = enum('kiapi.common.commands.BoundingBoxMode', 'BBM_ITEM_ONLY')
+    b.mode = enum('kiapi.common.commands.BoundingBoxMode', 'BBM_ITEM_AND_CHILD_TEXT')
     for i in ids:
         b.items.add().value = i
     br = api.call(b, 'kiapi.common.commands.GetBoundingBoxResponse')
