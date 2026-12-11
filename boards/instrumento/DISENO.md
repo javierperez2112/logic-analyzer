@@ -141,9 +141,25 @@ Acople AC/DC por software, aislación, USB de alta velocidad, layout (después d
 
 USD ~18 en componentes y ~22 la placa armada (estimado del hilo de BOM; sin setup fee ni compras mínimas). Objetivo: menos de USD 25.
 
+## Ubicación (preliminar, placa de 100 × 90 mm)
+
+Todo en la cara superior; sin ruteo todavía (se deshizo a pedido del usuario). Origen arriba a la izquierda, x a la derecha, y hacia abajo.
+
+- **Borde izquierdo = analógico y mediciones.** BNC J101 (CH1), J201 (CH2) y J701 (W1 OUT), a x = 13,05 mm y cada 22 mm (y = 15,55 / 37,55 / 59,55), con el cuerpo colgando fuera de la placa.
+- **Filas de front-end detrás de cada BNC, de ~65 mm de largo:** DIP (SW101/SW201) a 13 mm del cuerpo del BNC (centro en x = 28), con C101 sobre el DIP; después R101/R102, divisor, D101, U101, U103 con la escalera, U102 y la salida hacia el ADC. La pata MID (R113/R114/C111) queda debajo del divisor y la entrada de 1 MΩ en el eje de la fila. CH2 es CH1 desplazado 22 mm. Serigrafía por canal: recuadro con "CH1"/"CH2", "1: AC/DC (ON=DC)" y "2: ÷20/÷2 (ON=÷20)"; rótulos "CH1", "CH2", "W1 OUT" sobre cada BNC. ON = deslizador hacia el lado marcado "ON" en el cuerpo del DIP (comprobar con el multímetro en la primera placa).
+- **ADC1 y ADC2** a la derecha de su fila (x ≈ 82–100), con el disparo (AiP3202, MCP4728) debajo. El bus digital baja por el borde derecho hacia el micro.
+- **W1:** la protección (D701), R709 y el amplificador U702 en la fila de W1, hacia el BNC; el DAC MS9708 (U701) junto al micro. El header de autocalibración J702 queda entre las filas de CH2 y W1.
+- **Analizador lógico:** J501 en el borde inferior, esquina izquierda (horizontal), con los ESD justo arriba y los 74LVC8T245 y las matrices de 220 Ω / 100 kΩ entre el header y el resto.
+- **Micro** (RP2350B, flash, PSRAM, cristal, desacoples) en el centro-derecha; expansor I2C y botones/SWD cerca. **USB-C** en el borde derecho con la boca hacia afuera.
+- **Alimentación** (LM2776, LDO de V+, INA226, ferrites, PTC) abajo a la derecha, lejos del front-end.
+- La zona analógica (filas de CH1/CH2 hasta x ≈ 80 y la de W1 hasta x ≈ 57) no lleva piezas digitales.
+- Colocación hecha por un script de empaquetado por rectángulos de courtyard: es una primera pasada, los desacoples todavía no están orientados con el pad hacia el pin ni cerca de cada pin. Las referencias que no entran van a F.Fab (153 de 254: las que pisaban otra referencia, un pad o el borde; las de los conectores, ICs grandes y rótulos quedan en la serigrafía).
+- DRC de la ubicación (con paridad contra el esquemático): 0 errores, 0 diferencias de paridad; los 499 "sin conectar" son esperados (no hay ruteo); advertencias: 199 `lib_footprint_mismatch` (huellas de la librería distinta a la del proyecto, sin efecto) y 14 de serigrafía.
+- Stackup: pendiente de seleccionar a mano JLC04161H-7628 en Configuración de la placa (la API de KiCad no permite fijarlo).
+
 ## Restricciones de layout
 
-- 4 capas, como máximo 100 × 100 mm (por encima, el PCB cuesta varias veces más).
+- 4 capas, como máximo 100 × 100 mm (por encima, el PCB cuesta varias veces más). Contorno actual: 100 × 90 mm.
 - Todos los componentes SMD de un solo lado (ensamblado economic del fab). Los BNC y headers pasantes se sueldan a mano o se aceptan como THT del fab.
 - Test points como pads sin pieza.
 - Ningún pasivo menor que 0603 (pedido del usuario, 2026-12-11). Los que eran 0402 pasaron a 0603: 100 nF de desacople del RP2350B (CC0603KRX7R9BB104, 50 V X7R), 4,7 µF (CL10A475KO8NNNC, 16 V X5R: más capacidad efectiva a 3,3 V que el 0402 de 10 V) y los 33 Ω de los relojes (0603WAF330JT5E).
