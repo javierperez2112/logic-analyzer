@@ -26,17 +26,17 @@ RP2350B con ADC, front-end analógico y DAC externos. Se va a pedir al fab con e
 | 46 | TRIG2 (comparador CH2) |
 | 47 | 0 Ω a un divisor de VREF (100 k / 120 k, con 100 nF a GND en el nodo, montado) o 0 Ω a CS de la PSRAM (DNP) |
 
-## Expansor I2C: TCA9535PWR (dirección 0x20, 3V3)
+## Expansor I2C: XL9535 (compatible con TCA9535; dirección 0x20, 3V3)
 
 Al arrancar sus pines son entradas, así que las resistencias fijan el estado seguro.
 
 | Bit | Señal | Resistencia |
 |---|---|---|
-| P00, P01 | CH1_G0, CH1_G1 | 100 k a GND (00 = ±20 V) |
-| P02, P03 | CH2_G0, CH2_G1 | 100 k a GND |
-| P04 | ILV_SEL (1 = ADC2 mira CH1) | 100 k a GND |
-| P05, P06 | VSUP_S0, VSUP_S1 | 100 k a GND |
-| P07 | VSUP_EN | 100 k a GND |
+| P00, P01 | CH1_G0, CH1_G1 | 10 k a GND (00 = ±20 V) |
+| P02, P03 | CH2_G0, CH2_G1 | 10 k a GND |
+| P04 | ILV_SEL (1 = ADC2 mira CH1) | 10 k a GND |
+| P05, P06 | VSUP_S0, VSUP_S1 | 10 k a GND |
+| P07 | VSUP_EN | 10 k a GND |
 | P10 | LA_DIR_L (canales 0–7) | 10 k a VIO (entrada) |
 | P11 | LA_OE_L# | 10 k a VIO (deshabilitado) |
 | P12 | LA_DIR_H (canales 8–15) | 10 k a VIO |
@@ -63,14 +63,14 @@ Por cada línea: conector → ESD (TPD4E05U06, junto al conector) → 220 Ω →
 1. BNC KH-BNC50-3511 → jumper AC/DC (100 nF / 100 V en paralelo con un header de 2 pines; con el jumper puesto es DC).
 2. Divisor compensado: R1 = 953 k (o 2 × 475 k) con C1 = 10 pF C0G 100 V en paralelo; R2 = 49,9 k con C2 = 180 pF C0G a GND, más un capacitor DNP en paralelo para ajustar. Atenuación 1/20.
 3. Protección: BAV199 del nodo a +5VA y −5VA.
-4. **OPA2810IDR** (±5VA), mitad A: buffer unitario.
+4. **AiP8072SA8** (±5VA; máximo ±6 V), mitad A: buffer unitario.
 5. Mitad B: ganancia programable no inversora. Escalera desde la salida a GND: 499 → 249 → 150 → 100 Ω (E96, 1 %).
 6. **CD74HC4051PWR** (VCC = 3V3A, VEE = −5VA, E# y S2 a GND): A0 = salida (×1), A1 = ×2, A2 = ×4, A3 = ×10; común → entrada inversora. S0 = CHx_G0, S1 = CHx_G1.
-7. Desplazador de nivel inversor: **TPH2502** (3V3A), Rin = Rf = 1 k (footprint DNP para Cf), entrada + = OFFSx. `V_ADC = 2·OFFSx − V_PGA`; nominal OFFS = 0,5 V. La señal queda invertida (lo corrige el software).
+7. Desplazador de nivel inversor: **RS8752XM** (3V3A), Rin = Rf = 1 k (footprint DNP para Cf), entrada + = OFFSx. `V_ADC = 2·OFFSx − V_PGA`; nominal OFFS = 0,5 V. La señal queda invertida (lo corrige el software).
 8. A ADC1: salida CH1 → 33 Ω → AIN, con 22 pF a GND.
 9. A ADC2: **SN74LVC1G3157** (3V3A) elige entre salida CH2 (ILV_SEL = 0) y salida CH1 (ILV_SEL = 1) → 33 Ω → AIN, con 22 pF. Verificar el pinout del símbolo contra la hoja de datos.
 
-**Trigger:** un TLV3202AIDR (3V3A). Por canal: entrada − = salida del desplazador, entrada + = THRx, salida → TRIGx. La salida es alta cuando la señal de entrada supera el nivel.
+**Trigger:** un AiP3202SA8 (3V3A). Por canal: entrada − = salida del desplazador, entrada + = THRx, salida → TRIGx. La salida es alta cuando la señal de entrada supera el nivel.
 
 **Autocalibración:** header 1×3: CH1 – W1 – CH2 (jumper a un lado o al otro).
 
@@ -97,7 +97,7 @@ Modo de 2 V, referencia interna: AIN 0–2 V.
 
 DB0 (pin 8) = GPIO32 … DB7 (pin 1) = GPIO39. CLOCK = GPIO40 por 33 Ω. SLEEP (pin 15; activo en alto según la hoja de datos, con pull-down interno) = DAC_SLEEP del expansor, con 10 k a 3V3A: el DAC arranca apagado y W1 queda en 0 V hasta que el firmware lo habilita (despierta en ~3,25 ms con 100 nF en COMP2). REFLO, ACOM, DCOM a GND. REFIO 100 nF a GND. FSADJ 1,91 kΩ a GND (20 mA). COMP1 100 nF a AVDD; COMP2 100 nF a GND. AVDD = 3V3A, DVDD = 3V3. IOUTA e IOUTB con 49,9 Ω a GND.
 
-Salida: OPA2810IDR (±5VA) como amplificador diferencial: IOUTA → 1 k → (+), IOUTB → 1 k → (−); 4,53 k ∥ 3,3 pF de (+) a GND y de (−) a la salida. Salida → 49,9 Ω → BNC W1, con BAV199 a ±5VA del lado del conector. La otra mitad del operacional: (+) a GND, seguidor.
+Salida: LMH6643MMX (±5VA) como amplificador diferencial: IOUTA → 1 k → (+), IOUTB → 1 k → (−); 4,53 k ∥ 3,3 pF de (+) a GND y de (−) a la salida. Salida → 49,9 Ω → BNC W1, con BAV199 a ±5VA del lado del conector. La otra mitad del operacional: (+) a GND, seguidor.
 
 ## Alimentación
 
@@ -112,11 +112,11 @@ Salida: OPA2810IDR (±5VA) como amplificador diferencial: IOUTA → 1 k → (+),
 
 ## RP2350B y USB
 
-Seguir la guía "Hardware design with RP2350" de Raspberry Pi para el QFN80: RP2350B (revisión A3/A4), flash W25Q32JVSSIQ, cristal ABM8-272-T3 con 2 × 15 pF y 1 k en XOUT, inductor AOTA-B201610S3R3-101-T (**respetar la polaridad**), 33 Ω + 4,7 µF en VREG_AVDD, un desacople por pin de alimentación. Botón BOOTSEL (1 k a QSPI_SS), botón RUN, header SWD (SWCLK, GND, SWDIO). PSRAM APS6404L-3SQR-SN **DNP** en el bus QSPI, con 10 k de pull-up en CS.
+Seguir la guía "Hardware design with RP2350" de Raspberry Pi para el QFN80: RP2350B (revisión A3/A4), flash P25Q16H de 2 MB (SOP-8 150 mil), cristal ABM8-272-T3 con 2 × 15 pF y 1 k en XOUT, inductor AOTA-B201610S3R3-101-T (**respetar la polaridad**), 33 Ω + 4,7 µF en VREG_AVDD, un desacople por pin de alimentación. Botón BOOTSEL (1 k a QSPI_SS), botón RUN, header SWD (SWCLK, GND, SWDIO). PSRAM APS6404L-3SQR-SN **DNP** en el bus QSPI, con 10 k de pull-up en CS.
 
 USB-C TYPE-C-31-M-12: CC1 y CC2 con 5,1 k a GND, USBLC6-2SC6, 27 Ω en serie en D+ y D−.
 
-Test points: GND, +5V, +3V3, +3V3A, ±5VA, DVDD, V+, las dos entradas de ADC. LED de encendido en +3V3.
+Test points (pads sin pieza): GND, +5V, +3V3, +3V3A, ±5VA, DVDD, V+, las dos entradas de ADC. LED de encendido en +3V3.
 
 ## Fuera de esta revisión
 
@@ -124,4 +124,10 @@ Acople AC/DC por software, aislación, USB de alta velocidad, layout (después d
 
 ## Costo estimado de componentes
 
-USD 30–35 por unidad (sin PCB, envío ni impuestos).
+USD ~18 en componentes y ~22 la placa armada (estimado del hilo de BOM; sin setup fee ni compras mínimas). Objetivo: menos de USD 25.
+
+## Restricciones de layout
+
+- 4 capas, como máximo 100 × 100 mm (por encima, el PCB cuesta varias veces más).
+- Todos los componentes SMD de un solo lado (ensamblado economic del fab). Los BNC y headers pasantes se sueldan a mano o se aceptan como THT del fab.
+- Test points como pads sin pieza.
