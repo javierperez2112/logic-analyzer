@@ -3,7 +3,7 @@ import sys
 from kapi import Api, M, enum
 NM = 1_000_000
 api = Api(sys.argv[1]); doc = api.board_doc('D:/Desktop/backplane-test/logic-analyzer/boards/instrumento')
-POS = {'H1': (4.5, 4.5), 'H2': (95.5, 4.5), 'H3': (4.5, 85.5), 'H4': (95.5, 85.5)}
+POS = {'H1': (4.0, 4.0), 'H2': (96.0, 4.0), 'H3': (4.0, 86.0), 'H4': (96.0, 86.0)}
 bc = api.call(M('kiapi.common.commands.BeginCommit')(), 'kiapi.common.commands.BeginCommitResponse'); ok = False
 try:
     for ref, (x, y) in POS.items():
