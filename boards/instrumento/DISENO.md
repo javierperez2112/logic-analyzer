@@ -15,7 +15,7 @@ RP2350B con ADC, front-end analógico y DAC externos. Se va a pedir al fab con e
 
 | GPIO | Señal |
 |---|---|
-| 0–15 | LA0–LA15 (se puede permutar dentro del grupo para rutear) |
+| 0–15 | LA0–LA15 (se puede permutar solo dentro de cada banco, 0–7 y 8–15, nunca entre bancos) |
 | 16–23 | ADC1 D2–D9 (en orden) |
 | 24–31 | ADC2 D2–D9 (en orden) |
 | 32–39 | DAC DB0–DB7 (en orden) |
@@ -24,7 +24,7 @@ RP2350B con ADC, front-end analógico y DAC externos. Se va a pedir al fab con e
 | 42, 43 | reloj ADC1, reloj ADC2 |
 | 44, 45 | I2C0 SDA, SCL (pull-up 2,2 kΩ) |
 | 46 | TRIG2 (comparador CH2) |
-| 47 | 0 Ω a un divisor de VREF (100 k / 120 k, montado) o 0 Ω a CS de la PSRAM (DNP) |
+| 47 | 0 Ω a un divisor de VREF (100 k / 120 k, con 100 nF a GND en el nodo, montado) o 0 Ω a CS de la PSRAM (DNP) |
 
 ## Expansor I2C: TCA9535PWR (dirección 0x20, 3V3)
 
@@ -42,7 +42,8 @@ Al arrancar sus pines son entradas, así que las resistencias fijan el estado se
 | P12 | LA_DIR_H (canales 8–15) | 10 k a VIO |
 | P13 | LA_OE_H# | 10 k a VIO |
 | P14, P15 | LED de estado, LED de captura | LED + 1 k a GND |
-| P16, P17 | libres (test points) | |
+| P16 | DAC_SLEEP (alto = DAC apagado) | 10 k a 3V3A (arranca apagado) |
+| P17 | libre (test point) | |
 
 DIR y OE# del 74LVC8T245 se referencian a VCCA (= VIO), por eso van con pull-up a VIO y el expansor solo los baja o los suelta.
 
@@ -94,7 +95,7 @@ Modo de 2 V, referencia interna: AIN 0–2 V.
 
 ## Generador: MS9708 (TSSOP-28)
 
-DB0 (pin 8) = GPIO32 … DB7 (pin 1) = GPIO39. CLOCK = GPIO40 por 33 Ω. SLEEP, REFLO, ACOM, DCOM a GND. REFIO 100 nF a GND. FSADJ 1,91 kΩ a GND (20 mA). COMP1 100 nF a AVDD; COMP2 100 nF a GND. AVDD = 3V3A, DVDD = 3V3. IOUTA e IOUTB con 49,9 Ω a GND.
+DB0 (pin 8) = GPIO32 … DB7 (pin 1) = GPIO39. CLOCK = GPIO40 por 33 Ω. SLEEP (pin 15; activo en alto según la hoja de datos, con pull-down interno) = DAC_SLEEP del expansor, con 10 k a 3V3A: el DAC arranca apagado y W1 queda en 0 V hasta que el firmware lo habilita (despierta en ~3,25 ms con 100 nF en COMP2). REFLO, ACOM, DCOM a GND. REFIO 100 nF a GND. FSADJ 1,91 kΩ a GND (20 mA). COMP1 100 nF a AVDD; COMP2 100 nF a GND. AVDD = 3V3A, DVDD = 3V3. IOUTA e IOUTB con 49,9 Ω a GND.
 
 Salida: OPA2810IDR (±5VA) como amplificador diferencial: IOUTA → 1 k → (+), IOUTB → 1 k → (−); 4,53 k ∥ 3,3 pF de (+) a GND y de (−) a la salida. Salida → 49,9 Ω → BNC W1, con BAV199 a ±5VA del lado del conector. La otra mitad del operacional: (+) a GND, seguidor.
 
