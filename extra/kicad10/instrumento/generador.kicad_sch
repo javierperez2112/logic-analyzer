@@ -4734,22 +4734,22 @@
 			(uuid "721187be-7803-579a-abc2-8f59bb31504f")
 		)
 		(pin "1"
-			(uuid "9d8ffa89-941d-4b8b-8861-4af5a58fd49c")
+			(uuid "53b089a7-f949-4585-9da0-0084a5d2f321")
 		)
 		(pin "2"
-			(uuid "4d537bd5-187f-494c-b9a7-f9e96c031874")
+			(uuid "ff98bb97-3c9c-4dfe-9318-e9e32a39b936")
 		)
 		(pin "3"
-			(uuid "ff811e40-809f-4ea8-ade5-2d070d9f6c41")
+			(uuid "441d9304-79e6-49fc-a950-a82355872f01")
 		)
 		(pin "5"
-			(uuid "ddf414e0-bfd2-4d6a-8ecb-b157291cfd59")
+			(uuid "671f5142-bf1d-40ac-bbd9-078be206ecef")
 		)
 		(pin "6"
-			(uuid "ccfe2447-893c-41ea-86ba-b096c2819abb")
+			(uuid "20482131-e6c0-4699-8d7a-a95094480aa0")
 		)
 		(pin "7"
-			(uuid "021de83b-9af9-4eec-b2f5-5c4e0d98f8e2")
+			(uuid "f0bbc573-a1ca-44e1-bbf4-e7a3d1caa117")
 		)
 		(instances
 			(project "instrumento"
@@ -6933,19 +6933,19 @@
 			(uuid "f93f3364-9e8d-56f8-9699-8d478780c874")
 		)
 		(pin "5"
-			(uuid "cce4ca54-6814-4678-8049-f159d818168f")
+			(uuid "4f16f9b9-d0be-4006-9cbe-6edcf2a911ef")
 		)
 		(pin "6"
-			(uuid "18ba6d74-98bb-4fb5-b7e6-c9a93dd0de73")
+			(uuid "f9d5adc6-3eb7-4376-a925-7ca7677e3061")
 		)
 		(pin "7"
-			(uuid "6129b700-a89f-49eb-b91f-b73baa622241")
+			(uuid "37bdcf59-6951-46f1-a4fd-548d6bb8a650")
 		)
 		(pin "4"
-			(uuid "aad6d5cb-6d83-4072-bfee-58f2b51858b4")
+			(uuid "f9bf2fb6-e99c-4468-9de1-d6c896041359")
 		)
 		(pin "8"
-			(uuid "a87a2bd9-c7b5-4162-9eac-ee7d22011bdc")
+			(uuid "b201bc55-dea8-473f-aadd-1b476b7917de")
 		)
 		(instances
 			(project "instrumento"
@@ -8135,19 +8135,19 @@
 			(uuid "6a5842ae-ed01-51ec-8a81-c72e00bbc55a")
 		)
 		(pin "1"
-			(uuid "a7b8b6e6-2266-4471-b5e7-70092d017723")
+			(uuid "335c1349-dd3e-4971-9e36-6dabeeef9355")
 		)
 		(pin "2"
-			(uuid "29d7724a-2d62-4864-96d5-0f53124ecda4")
+			(uuid "6d0aa911-b014-48bb-8c1c-e2b578f90c23")
 		)
 		(pin "3"
-			(uuid "eb9f98ab-b35c-403f-809b-f7d8049dbc3b")
+			(uuid "ffcc418d-6ba1-4671-9a85-54de8fef09e6")
 		)
 		(pin "4"
-			(uuid "b44d5852-3f94-499e-bb88-13a4a704e016")
+			(uuid "ed2a983d-84a0-4c2d-a061-b35cffed33ee")
 		)
 		(pin "8"
-			(uuid "8999cb0c-83dc-451a-8a92-673b5a6561a4")
+			(uuid "a1846f08-5ff6-46c7-8ace-46f286f17c71")
 		)
 		(instances
 			(project "instrumento"
