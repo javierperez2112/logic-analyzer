@@ -7,18 +7,18 @@ Detalle por línea: `mfg/instrumento/BOM_instrumento.csv` (generado; no editar a
 
 | Concepto | USD |
 |---|---|
-| Componentes (231 piezas montadas, 70 tipos) | 19,44 |
+| Componentes (237 piezas montadas, 70 tipos) | 20,82 |
 | PCB de 4 capas, hasta 100 × 100 mm (**estimado, sin cotizar**) | 1,50 |
-| Soldado SMD (907 puntos a 0,0016) | 1,45 |
-| Soldado de BNC y headers (53 puntos a 0,0164) | 0,87 |
-| **Total** | **23,26** |
+| Soldado SMD (927 puntos a 0,0016) | 1,48 |
+| Soldado de BNC y headers (49 puntos a 0,0164) | 0,80 |
+| **Total** | **24,60** |
 
 ## Componentes por bloque
 
 | Bloque | USD |
 |---|---|
-| Canal 1 (BNC incluido) | 1,96 |
-| Canal 2 (BNC incluido) | 1,96 |
+| Canal 1 (BNC incluido) | 2,65 |
+| Canal 2 (BNC incluido) | 2,65 |
 | Microcontrolador, flash y USB | 3,15 |
 | Alimentación | 1,97 |
 | Analizador lógico | 1,30 |
@@ -33,6 +33,7 @@ Detalle por línea: `mfg/instrumento/BOM_instrumento.csv` (generado; no editar a
 | MCP4728-E/UN | 1 | 2,35 |
 | KH-BNC50-3511 | 3 | 2,33 |
 | MS9708 | 1 | 1,70 |
+| DSHP-02-R | 2 | 1,37 |
 | RP2350B | 1 | 1,28 |
 | LMH6643MMX/NOPB | 1 | 0,95 |
 | RS8752XM | 2 | 0,78 |
@@ -59,12 +60,12 @@ Detalle por línea: `mfg/instrumento/BOM_instrumento.csv` (generado; no editar a
 | Setup del armado | 8,18 |
 | Stencil | 1,53 |
 | Soldado a mano (BNC y headers), una vez | 3,58 |
-| Carga de piezas "extendidas": 40 tipos SMD a 3,07 | 122,80 |
-| **Total fijo** | **~136,09** |
+| Carga de piezas "extendidas": 41 tipos SMD a 3,07 | 125,87 |
+| **Total fijo** | **~139,16** |
 
-Sin envío ni impuestos de importación. Con 5 placas armadas el pedido queda en ~USD 252 (116 de placas + 136 fijos), o sea ~USD 50 por placa. El cargo fijo pesa menos cuantas más placas se pidan.
+Sin envío ni impuestos de importación. Con 5 placas armadas el pedido queda en ~USD 262 (123 de placas + 139 fijos), o sea ~USD 52 por placa. El cargo fijo pesa menos cuantas más placas se pidan.
 
-Si comprás las piezas y las soldás vos, no hay cargos de armado: quedan ~USD 21 por placa (componentes y PCB), más las compras mínimas. El RP2350B (QFN80, con pad central) y los integrados de paso fino piden stencil y aire caliente o plancha.
+Si comprás las piezas y las soldás vos, no hay cargos de armado: quedan ~USD 22 por placa (componentes y PCB), más las compras mínimas. El RP2350B (QFN80, con pad central) y los integrados de paso fino piden stencil y aire caliente o plancha.
 
 ## Sin montar (DNP)
 
@@ -98,9 +99,12 @@ Correcciones de valor nominal, también aplicadas: FB401 pasó a una ferrita de 
 
 Agregado después: medición de la corriente de V+ (INA226 + shunt de 0,2 Ω + pasivos), +USD 0,73 por placa y +6,14 de cargo fijo (2 tipos extendidos más). Está incluida en el total.
 
+Cambio en el canal analógico: los 2 jumpers AC/DC pasaron a 2 llaves DIP SMD (DSHP-02-R), con 4 resistencias de 475 k y 2 capacitores de 10 pF más: +USD 1,34 por placa y +3,07 de cargo fijo. Está incluido en el total.
+
 Efecto en las prestaciones (por hoja de datos, sin medir): ancho de banda en ±2 V ~6 MHz en vez de ~7; seno a amplitud máxima del generador hasta ~4 MHz.
 
 ## Para bajar más, si hiciera falta
 
+- Llaves DIP (1,37 las dos): hay equivalentes de paso 1,27 mm a ~0,38 cada una (por ejemplo ZX-1.27BM-2PSMD, C7462922), pero son de 24 V en vez de 50 V y hay que verificar el footprint. Ahorro ~0,6 por placa.
 - MCP4728 (2,35): no encontré un DAC I2C de 4 canales más barato. Un microcontrolador chico que haga de expansor y DAC ahorraría ~3, a cambio de un segundo firmware.
 - MS9708 (1,70): un DAC R-2R con resistencias ahorra ~1,6 y pierde precisión.
