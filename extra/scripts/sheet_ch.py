@@ -12,14 +12,18 @@ def build(sh):
     pin_gnd(sh, j, '2')
     xin = 43.18
     sh.wire(j['1'], (xin, y), color=A)
-    labat(sh, (xin, y), 'U', 'IN', L=10.16, kind='hier', shape='bidirectional')
+    labat(sh, (xin, y), 'D', 'IN', L=10.16, kind='hier', shape='bidirectional')
     cac = two(sh, 'C100nHV', (48.26, y), 'R', side='D')
     sh.wire((xin, y), cac[1], color=A)
     xn = 58.42
-    jp = part(sh, 'H2', 'Jumper:Jumper_2_Bridged', 50.8, y - 7.62, prefix='JP', value='AC/DC',
-              refpos=(0, -4.0, None), valpos=(0, -1.8, None))
-    sh.wire((45.72, y), (45.72, y - 7.62), jp['1'], color=A)
-    sh.wire(jp['2'], (55.88, y - 7.62), (55.88, y), color=A)
+    # DIP SW de 2 posiciones (mirror x: posición 1 = pines 1-4 abajo, posición 2 = pines 2-3 arriba)
+    sw = part(sh, 'DIP2', 'Switch:SW_DIP_x02', 50.8, y - 10.16, mirror='x', prefix='SW',
+              refpos=(0, -4.6, None), valpos=(0, 7.0, None))
+    sh.wire(sw['1'], (xin, y), color=A)
+    sh.wire(sw['4'], (xn, y), color=A)
+    e = stub(sh, sw['2'], (-1, 0), 2.54)
+    gnd(sh, e)
+    labat(sh, sw['3'], 'R', 'MID', L=2.54, color=A)
     sh.wire(cac[2], (xn, y), color=A)
     r1 = two(sh, 'R475k', (xn + 5.08, y), 'R', side='D')
     r1b = two(sh, 'R475k', (r1[2][0] + 2.54, y), 'R', side='D')
@@ -31,16 +35,26 @@ def build(sh):
     sh.wire(c1[2], (xatt, y - 7.62), (xatt, y), color=A)
     xd = xatt + 35.56
     sh.wire(r1b[2], (xd, y), color=A)
-    decap(sh, 'R49k9', xatt + 5.08, y)
-    decap(sh, 'C180p', xatt + 15.24, y)
-    decap(sh, 'C10p', xatt + 25.4, y, dnp=True)
+    # pata de abajo: R49k9 || 180p (+10p DNP) hasta MID; MID -> 2 x 475k || 10p -> GND (puenteada por SW pos. 2)
+    ym = y + 7.62
+    for k, dx, dn in (('R49k9', 5.08, False), ('C180p', 15.24, False), ('C10p', 25.4, True)):
+        c = two(sh, k, (xatt + dx, y), 'D', dnp=dn)
+        sh.wire(c[2], (xatt + dx, ym), color=A)
+    sh.wire((xatt + 2.54, ym), (xatt + 25.4, ym), color=A)
+    sh.label('MID', (xatt + 2.54, ym), 'L')
+    ra = two(sh, 'R475k', (xatt + 5.08, ym), 'D', ref='R§13')
+    rb = two(sh, 'R475k', ra[2], 'D', ref='R§14')
+    gnd(sh, rb[2])
+    c2b = two(sh, 'C10pHV', (xatt + 15.24, ym), 'D', ref='C§11')
+    gnd(sh, c2b[2])
     d = part(sh, 'BAV199', 'instrumento:BAV199', xd + 5.08, y, prefix='D', refpos=(2.0, -1.0, 'left'), valpos=(2.0, 1.2, 'left'))
     sh.wire(d['3'], (xd, y), color=A)
     pwr(sh, '+5VA', stub(sh, d['2'], (0, -1), 2.54))
     pwr(sh, '-5VA', stub(sh, d['1'], (0, 1), 2.54))
-    sh.rect(22.86, 40.64, xd + 15.24, 96.52, A, 'Entrada 1 MOhm, acople AC/DC y atenuador 1/20')
-    sh.text('JP puesto = acople DC.  Compensar: R1 x C1 = R2 x (C2 + Cin + Cajuste).\n'
-            'Nodo atenuado: +-1 V a fondo de escala en x1.', 25.4, 88.9, color=BOX['note'])
+    sh.rect(22.86, 40.64, xd + 15.24, 96.52, A, 'Entrada, acople AC/DC y atenuador conmutable ÷20 / ÷2')
+    sh.text('SW pos. 1 ON = acople DC.  SW pos. 2 ON = ÷20 (Zin 1 MOhm); OFF = ÷1,95 (Zin 1,95 MOhm).\n'
+            'Compensar: R1 x C1 = R2 x (C2 + Cin + Cajuste).  Nodo atenuado: +-1 V a fondo de escala en x1.',
+            25.4, 90.17, color=BOX['note'])
 
     # ---------------- buffer (unit A) and PGA (unit B) ----------------
     xb = xd + 33.02

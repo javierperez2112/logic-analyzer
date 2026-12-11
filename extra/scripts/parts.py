@@ -66,6 +66,7 @@ P = {
     'Q':     ('2N7002', 'Package_TO_SOT_SMD:SOT-23', '2N7002', 'Jiangsu Changjing Electronics Technology Co., Ltd.', 'C8545'),
     'BAV199': ('BAV199', 'Package_TO_SOT_SMD:SOT-23', 'BAV199', 'Jiangsu Changjing Electronics Technology Co., Ltd.', 'C68971'),
     # ---- connectors
+    'DIP2':  ('DSHP-02-R', 'Button_Switch_SMD:SW_DIP_SPSTx02_Slide_KingTek_DSHP02TS_W7.62mm_P1.27mm', 'DSHP-02-R', 'USAKRO', 'C7428604'),  # 50 VDC
     'H2':    ('1x02', 'Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical', 'PZ254V-11-02P', 'XFCN', 'C492401'),
     'H3':    ('1x03', 'Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical', 'PZ254V-11-03P', 'XFCN', 'C2937625'),
     'H2x12': ('2x12', 'Connector_PinHeader_2.54mm:PinHeader_2x12_P2.54mm_Vertical', 'PZ254V-12-24P', 'XFCN', 'C492429'),
