@@ -60369,9 +60369,9 @@
 		)
 	)
 	(gr_text "R104-R107"
-		(at 56.7 10 0)
+		(at 52.3 10 0)
 		(layer "F.SilkS")
-		(uuid "89823cdb-de88-4de1-b293-81021c338aae")
+		(uuid "4ff6d6c3-994a-4a96-b285-f7567fe328b7")
 		(effects
 			(font
 				(size 1 0.8)
