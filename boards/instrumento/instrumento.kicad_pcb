@@ -167,19 +167,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "b5661520-dd59-40eb-b28e-3fc58ac7774b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "0603WAF1002T5E"
 			(at 0 0 0)
 			(unlocked yes)
@@ -365,19 +352,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "9e185be7-eb4c-46fa-b222-a9a35b24ede6")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "e4f8d4e3-63ee-46ab-89dd-cea05ab5b05c")
 			(effects
 				(font
 					(size 1 1)
@@ -577,19 +551,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "0fc1eba1-7f2b-4e9f-bc84-d4440efaf3d1")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "0603WAF1000T5E"
 			(at 0 0 0)
 			(unlocked yes)
@@ -775,19 +736,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "1aa28530-3e19-4666-b50f-8af852d97d22")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "18a3aa7a-be46-40a9-a26e-e93b8ad620f6")
 			(effects
 				(font
 					(size 1 1)
@@ -987,19 +935,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "1ac18900-0fb3-440f-91d0-fcca895b9dd7")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(unlocked yes)
@@ -1185,19 +1120,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "3532c897-1f0d-4391-96dc-1dbeac2ae86a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "Sunlord"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "2b70f89d-eac5-49bb-8dd3-2fcb99ad89b5")
 			(effects
 				(font
 					(size 1 1)
@@ -1391,19 +1313,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "0704a020-b1fb-4805-8929-f3bb4da7b7f4")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "AOTA-B201610S3R3-101-T"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "cd01584a-feb2-4482-a310-3d4a2341e0d3")
 			(effects
 				(font
 					(size 1 1)
@@ -1626,19 +1535,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "45db56a0-6901-4909-9996-8c1bd1b3a552")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CL10A105KB8NNNC"
 			(at 0 0 0)
 			(unlocked yes)
@@ -1824,19 +1720,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "cb49afbb-b665-401e-8fc0-483b871bee68")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "XFCN"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "18260d9d-6579-42b5-9f48-7e04ab725001")
 			(effects
 				(font
 					(size 1 1)
@@ -2117,19 +2000,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "243b6aa1-150f-499c-a40f-b85281ab95aa")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(unlocked yes)
@@ -2315,19 +2185,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "337dbf51-af81-4250-98b8-1eb80089485b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "1539dc93-a61b-40d1-bf5c-860aedc0ab3c")
 			(effects
 				(font
 					(size 1 1)
@@ -2527,19 +2384,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "00cd4041-dfa5-4929-9ce0-3ea5b9db0ac5")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(unlocked yes)
@@ -2725,19 +2569,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "8b170e13-8ba3-4753-aac3-a5d59276445f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "Hangzhou Ruimeng Tech"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "3d433b7c-742a-4554-9ea3-e6ae361193d6")
 			(effects
 				(font
 					(size 1 1)
@@ -3307,19 +3138,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "987ed047-cec0-4741-b6f4-32ba508f8c00")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "0603WAF270JT5E"
 			(at 0 0 0)
 			(unlocked yes)
@@ -3505,19 +3323,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "0ee44129-ec71-4d08-a7d3-76fba854de03")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "TECH PUBLIC"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "65cd69d5-fe6a-402b-af59-a2df2b41c60d")
 			(effects
 				(font
 					(size 1 1)
@@ -3953,19 +3758,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "a9998775-1031-494d-ace7-2744a58d68de")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "0603WAF8061T5E"
 			(at 0 0 0)
 			(unlocked yes)
@@ -4151,19 +3943,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "72b77b9a-ba24-4ef6-82b0-20e632dd3a28")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "TECH PUBLIC"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "38d9014a-3f42-4c5a-bdf4-c73513d60574")
 			(effects
 				(font
 					(size 1 1)
@@ -4599,19 +4378,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "29b3c43f-d4ce-4c0b-aa2b-f6063c3aeab4")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CL10A225KO8NNNC"
 			(at 0 0 0)
 			(unlocked yes)
@@ -4798,19 +4564,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "471e20bf-cb3c-43d4-98d4-c889adaec722")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "TS-1187A-B-A-B"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "f3e5b94a-f714-4768-947e-9c9e7b4abd71")
 			(effects
 				(font
 					(size 1 1)
@@ -5334,19 +5087,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "a755ba7f-2566-4ea1-89d1-9367d5454198")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(unlocked yes)
@@ -5532,19 +5272,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "2752c50b-3773-4853-a904-6c0a851c7a1f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "070de342-477b-4453-b0d0-25f90998e757")
 			(effects
 				(font
 					(size 1 1)
@@ -5744,19 +5471,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "9d4a1b29-bd84-4ac6-aeac-51e26a30369a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(unlocked yes)
@@ -5949,19 +5663,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "72c4a0fd-022c-4538-b532-c14678f65ced")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "0603WAF1001T5E"
 			(at 0 0 0)
 			(unlocked yes)
@@ -6147,19 +5848,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "5b971121-4671-430b-8e1d-4f542476b72e")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "XFCN"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "08da8e39-6bec-49c7-ae4f-f22eefa6763f")
 			(effects
 				(font
 					(size 1 1)
@@ -6434,19 +6122,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ea50450d-9c2d-4cf6-a8f8-d805e19611c7")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "TS-1187A-B-A-B"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "b5b4bf5a-3271-48ce-828a-708e7d3ce331")
 			(effects
 				(font
 					(size 1 1)
@@ -6970,19 +6645,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "5c7b0b66-c69b-4994-a3e3-ca146d755dd0")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "0603WAF1002T5E"
 			(at 0 0 0)
 			(unlocked yes)
@@ -7175,19 +6837,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "1eddb1b3-b77d-4d26-8f3b-dc61e681ec9c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(unlocked yes)
@@ -7372,19 +7021,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "cd33a42e-bdab-4c20-bdc8-cfb4297a67bf")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "Abracon LLC"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "60cdf842-45cb-4bd9-afbd-2120005435f6")
 			(effects
 				(font
 					(size 1 1)
@@ -7595,19 +7231,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "56a197cf-3e32-40bf-9da1-bea331d3d5cf")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "TPD4E05U06DQAR"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "7562ed99-7a11-49be-a2e1-4907c0cdd526")
 			(effects
 				(font
 					(size 1 1)
@@ -7938,19 +7561,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "bac2344c-3411-4507-b3b3-182569429129")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "1206W4F4753T5E"
 			(at 0 0 0)
 			(unlocked yes)
@@ -8136,19 +7746,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "c061b5b0-4a3b-4ffe-9f95-346deb3678e8")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "37c25a1f-4639-4d4d-bef8-0dc450ac2c5f")
 			(effects
 				(font
 					(size 1 1)
@@ -8348,19 +7945,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "442907de-ccc7-47de-83fe-5480263b2c50")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(unlocked yes)
@@ -8546,19 +8130,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "83445e3d-2145-492e-b7d3-b045b4ef00e2")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "b1749b48-3143-4493-a54d-8c441cd8555c")
 			(effects
 				(font
 					(size 1 1)
@@ -8758,19 +8329,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "451b6cc5-c876-4ada-9e77-5719162feda7")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "0603WAF330JT5E"
 			(at 0 0 0)
 			(unlocked yes)
@@ -8963,19 +8521,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "75eb7d04-6db6-4bad-86d9-7d8c5488b988")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "0603WAF1001T5E"
 			(at 0 0 0)
 			(unlocked yes)
@@ -9161,19 +8706,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "39ab9559-d0ba-4988-ae36-21e4f7029c20")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "67e7d221-3a10-48fa-98f1-6760f831bb7c")
 			(effects
 				(font
 					(size 1 1)
@@ -9476,19 +9008,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "730d3446-fac8-4fb4-ae89-b161e3684b82")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CL10A106KP8NNNC"
 			(at 0 0 0)
 			(unlocked yes)
@@ -9681,19 +9200,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Sunlord"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "d6b21e5d-b03c-4818-832d-642fcb4eb1f2")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "GZ1608D601TF"
 			(at 0 0 0)
 			(unlocked yes)
@@ -9879,19 +9385,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "657c7375-6b28-48dc-a19f-2159cce52848")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "RUNIC"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "6938c79a-7f97-4e97-aa41-1c6ad0ec9d38")
 			(effects
 				(font
 					(size 1 1)
@@ -10301,19 +9794,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "4d5fcb47-56a5-450c-9dd6-937b7dbd1075")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "0603WAF1500T5E"
 			(at 0 0 0)
 			(unlocked yes)
@@ -10499,19 +9979,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "91629653-97d6-4001-a404-11fe06265962")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "677ec137-eb4e-4518-a262-e71efa03895d")
 			(effects
 				(font
 					(size 1 1)
@@ -10711,19 +10178,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "649cfa47-89eb-4f11-87a4-9c950d664a74")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "0603WAF4990T5E"
 			(at 0 0 0)
 			(unlocked yes)
@@ -10909,19 +10363,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "e8950876-c09c-439f-815e-fbf30196d363")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "Wuxi I-core"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "4d57a5d0-0ac0-4d9c-845e-78124a13022b")
 			(effects
 				(font
 					(size 1 1)
@@ -11331,19 +10772,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "f534681c-4716-4def-bed3-ffdd125fcef5")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CC0603JRNPO0BN100"
 			(at 0 0 0)
 			(unlocked yes)
@@ -11529,19 +10957,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "42d45b2f-68ec-4518-a004-0bae7f2d61c1")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "9ed408f6-835d-4fcf-9c32-f6d4d89b9231")
 			(effects
 				(font
 					(size 1 1)
@@ -11735,19 +11150,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7d58bf3e-6ca1-4691-84d0-6a010a7c61b1")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "4D03WGJ0104T5E"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "a6649912-26cd-4616-b5a3-cffae24de3cf")
 			(effects
 				(font
 					(size 1 1)
@@ -12032,19 +11434,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "eabe5ed4-48b2-46f5-9573-74a60f001001")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(unlocked yes)
@@ -12230,19 +11619,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "06e734da-9415-4092-a881-8acebfdcb23d")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "a9006978-5311-402f-99ac-3e0a01a77187")
 			(effects
 				(font
 					(size 1 1)
@@ -12544,19 +11920,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "f9d16d50-c234-4480-a9c7-3c4bf1282fda")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "0603WAF1002T5E"
 			(at 0 0 0)
 			(unlocked yes)
@@ -12743,19 +12106,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "fd613516-bb78-4050-9d72-4898d0b468ec")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "TPD4E05U06DQAR"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "c525b659-7215-4f0b-8877-699dd36e8766")
 			(effects
 				(font
 					(size 1 1)
@@ -13086,19 +12436,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "7597d7db-0eeb-475f-ac54-4db50952228d")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(unlocked yes)
@@ -13284,19 +12621,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "6bc50551-f786-4227-a6bf-718aebcba2a1")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "fd3b16ed-2900-4396-8ede-dae08af1cd1b")
 			(effects
 				(font
 					(size 1 1)
@@ -13496,19 +12820,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "a92b07f8-3eb9-4629-9a54-3fdd1d51f49e")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "0603WAF330JT5E"
 			(at 0 0 0)
 			(unlocked yes)
@@ -13694,19 +13005,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "32a9f4a4-978a-44d0-8681-bd34f71f62a2")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "6776018b-94fe-4ac5-ac7e-77bf50163f00")
 			(effects
 				(font
 					(size 1 1)
@@ -13906,19 +13204,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "bf59e0d2-e782-4a8b-8f7c-c95ee0d958a3")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(unlocked yes)
@@ -14105,19 +13390,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3a2dd982-de2a-468d-a8cb-4615ff194f31")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "4D03WGJ0221T5E"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "ee1c6bb2-ade6-4ffb-88a8-6b461a6a4392")
 			(effects
 				(font
 					(size 1 1)
@@ -14402,19 +13674,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "a73524e3-7761-46af-9837-f2d44abc0ecd")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CL10A105KB8NNNC"
 			(at 0 0 0)
 			(unlocked yes)
@@ -14600,19 +13859,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "1686962d-4172-4c9f-865a-054058ab3857")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "Texas Instruments"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "d0312c44-e629-46ab-806c-b174499ed2a4")
 			(effects
 				(font
 					(size 1 1)
@@ -15148,19 +14394,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "200d8113-b27a-42ea-a8d2-8a172f041730")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "0603WAF1002T5E"
 			(at 0 0 0)
 			(unlocked yes)
@@ -15346,19 +14579,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "ef713bed-5426-4915-a79d-3c7fafbfc487")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "e314a022-d7d8-4249-ac1d-1b1b2f61aecd")
 			(effects
 				(font
 					(size 1 1)
@@ -15558,19 +14778,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "eaf90d01-081a-475d-b0e2-8ea1dc81f4d1")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(unlocked yes)
@@ -15756,19 +14963,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "1317ff89-6a16-4088-bd3e-36cb50177c5f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "03ffeaed-e188-4fdc-9048-b17d9a6dc0b8")
 			(effects
 				(font
 					(size 1 1)
@@ -15968,19 +15162,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "eddd21d1-bbed-430e-b980-ead5ce9897f1")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "0603WAF1001T5E"
 			(at 0 0 0)
 			(unlocked yes)
@@ -16166,19 +15347,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "0f1063dc-9423-474d-b760-5f47e05af1af")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "Hubei KENTO Elec"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "8228a362-930f-4712-bc09-031917feda91")
 			(effects
 				(font
 					(size 1 1)
@@ -16427,19 +15595,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "d2caca17-b738-4134-8938-9c9f6bf5e5dd")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(unlocked yes)
@@ -16625,19 +15780,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "8b57fc13-fbe9-4f1e-9982-39a13b688fae")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "a8368775-1778-4ae9-b478-73221f4c063e")
 			(effects
 				(font
 					(size 1 1)
@@ -16831,19 +15973,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "00b7c69e-ef62-4a7c-9a36-ab62f2f9f948")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "KH-BNC50-3511"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "515ec046-dfa2-4bc3-8c48-bdc317f0d2dc")
 			(effects
 				(font
 					(size 1 1)
@@ -17197,19 +16326,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "59a17779-d757-4674-8c40-89be4e6eb995")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "0603WAF1001T5E"
 			(at 0 0 0)
 			(unlocked yes)
@@ -17396,19 +16512,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e282a82c-8ca2-4687-967c-c229f6bd21f4")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "TPD4E05U06DQAR"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "a221cafd-0842-4adf-b086-a25a57f1b600")
 			(effects
 				(font
 					(size 1 1)
@@ -17739,19 +16842,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "5ac36680-1a72-4df5-a7a2-848590115cd3")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "0603WAF1001T5E"
 			(at 0 0 0)
 			(unlocked yes)
@@ -17937,19 +17027,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "91fcca48-acc6-4c34-be83-a1f5ba07a339")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "XFCN"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "4e3b4061-43d8-4a00-9830-0968d8c641f1")
 			(effects
 				(font
 					(size 1 1)
@@ -18239,19 +17316,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "2803d03e-5b52-431e-854d-c06b1fa82360")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CL10A106KP8NNNC"
 			(at 0 0 0)
 			(unlocked yes)
@@ -18437,19 +17501,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "fcb022f1-a32f-44f8-9ead-f6ae49faebb4")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "cc250f3c-9438-4cbd-8f20-484a5176a396")
 			(effects
 				(font
 					(size 1 1)
@@ -18643,19 +17694,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "187c00cb-29b1-4298-9306-e1929636ea95")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "4D03WGJ0104T5E"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "900c7368-9558-48bf-8614-de0aaa06d2e2")
 			(effects
 				(font
 					(size 1 1)
@@ -18940,19 +17978,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "a22686a9-fe06-4959-a51f-a8faf5408929")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "0603WAF4992T5E"
 			(at 0 0 0)
 			(unlocked yes)
@@ -19138,19 +18163,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "aab8acb9-5650-4470-8942-ff1b30badb96")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "1e3e9f67-47e4-4dbf-a9da-21a16acf4957")
 			(effects
 				(font
 					(size 1 1)
@@ -19350,19 +18362,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "93298a07-1da0-41cc-9caf-fac1f3d5de4e")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CC0603JRNPO0BN100"
 			(at 0 0 0)
 			(unlocked yes)
@@ -19548,19 +18547,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "b79d55da-ba57-49b5-8a26-53ac80736428")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "406ac2b4-dc73-4274-b7be-02a5e3571106")
 			(effects
 				(font
 					(size 1 1)
@@ -19760,19 +18746,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "c7820a0c-1453-487c-8a16-9cce80a0c853")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(unlocked yes)
@@ -19958,19 +18931,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "8fec56db-5441-4016-af05-597d34eed138")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "2530e0ed-471a-4386-b77d-9319555363b1")
 			(effects
 				(font
 					(size 1 1)
@@ -20170,19 +19130,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "dab8a0c5-72d9-45fc-8dfc-e66f22e49c6c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(unlocked yes)
@@ -20368,19 +19315,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "08ce23c6-aec4-4e4a-a16b-20617f2e02b7")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "04591c60-3738-4ba9-a3ba-8f886589c017")
 			(effects
 				(font
 					(size 1 1)
@@ -20580,100 +19514,12 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "8209d35c-0a30-4916-813a-91924b781140")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "1206W4F4753T5E"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "e4afc204-79ce-49f0-9a5f-7c6956365524")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "992a37a3-00f7-4692-8c35-cb7d97cfa31c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "1206W4F4753T5E"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "d3d4b332-03a8-4698-8e38-b184887f2093")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "4f8f53bd-ec0a-4e87-b2bd-15139686e9e0")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "dded8e4f-b55a-4680-af78-f6a3795f7a46")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "b8528783-e638-4ec8-967c-71856bd5480f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "1206W4F4753T5E"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "4d132524-4405-467a-a2a5-d86ef2a8fd2e")
 			(effects
 				(font
 					(size 1 1)
@@ -20853,19 +19699,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "8fd750ac-0b12-4574-bcf6-9ecf2d06b047")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "ec4a252d-4f1e-4f98-b24f-ccd5989b8cb8")
 			(effects
 				(font
 					(size 1 1)
@@ -21065,19 +19898,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "e7a0cdeb-37e1-400b-93f0-f6bea8ca8754")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "0603WAF1003T5E"
 			(at 0 0 0)
 			(unlocked yes)
@@ -21263,19 +20083,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "5c2660bf-edb5-4452-98a2-560bc8acd8c9")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "Texas Instruments"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "f2c871d4-4f96-47f0-a415-e4f15e04d5db")
 			(effects
 				(font
 					(size 1 1)
@@ -21773,19 +20580,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "46fbae4c-42e5-4620-8f8c-454e9574b9ea")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CL10C150JB8NNNC"
 			(at 0 0 0)
 			(unlocked yes)
@@ -21971,19 +20765,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "c50779ff-17a2-47f9-9e27-aa82ea76e77f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "b84378c0-202f-407d-8b0e-d63b32835d96")
 			(effects
 				(font
 					(size 1 1)
@@ -22184,19 +20965,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "f050e790-15ed-45b2-9060-979423a49538")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(unlocked yes)
@@ -22382,19 +21150,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "91056d7c-7d80-4239-819b-6e42ba36b22e")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "f9bc2950-cd3f-4687-a149-9447b5cd880d")
 			(effects
 				(font
 					(size 1 1)
@@ -22594,19 +21349,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "f192968e-1661-4e26-9c15-b6407cfde62f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CL10A105KB8NNNC"
 			(at 0 0 0)
 			(unlocked yes)
@@ -22792,19 +21534,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "d82324f9-0285-4375-bd96-b3df303e7fe9")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "TAI-TECH"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "8dddf29c-26c6-4760-9101-3599375e4c84")
 			(effects
 				(font
 					(size 1 1)
@@ -23004,19 +21733,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "019e70f1-cc91-4a50-a0a8-d3b43111a1df")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CL10A106KP8NNNC"
 			(at 0 0 0)
 			(unlocked yes)
@@ -23202,19 +21918,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "d3c4c6a5-7c02-439c-b068-69049eed8d66")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "f5ec5e52-19d7-4025-90db-d9685245f9d9")
 			(effects
 				(font
 					(size 1 1)
@@ -23414,19 +22117,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "338f4a1c-10ab-4783-9e48-19820d7ab529")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(unlocked yes)
@@ -23613,19 +22303,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c4fff279-0c84-4e1e-a7c4-65efb3f416a4")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "TYPE-C-31-M-12"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "0776098d-cb3b-4e46-921f-b112a4917d78")
 			(effects
 				(font
 					(size 1 1)
@@ -24079,44 +22756,6 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "89e84352-06d0-4e8b-92cd-9e13f9f83b21")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "2f98e0e7-6812-467f-abbe-425c061cc95a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "1206W4F4753T5E"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "fef90019-5d0d-4802-95f6-d94f17a0338e")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "LCSC" "C74155"
 			(at 0 0 0)
 			(unlocked yes)
@@ -24289,19 +22928,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "fe026a32-10c9-477d-821b-65a51d39941a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "882ef714-b5b5-42fc-b2e0-dc37f1157993")
 			(effects
 				(font
 					(size 1 1)
@@ -24603,19 +23229,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "6527cc45-77c5-4985-8a2e-ed9a6f69e9a3")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "0603WAF270JT5E"
 			(at 0 0 0)
 			(unlocked yes)
@@ -24801,19 +23414,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "60eb72e6-030a-472c-b289-8bd226638625")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "93000922-1d35-4098-90df-1e9ee87b75d0")
 			(effects
 				(font
 					(size 1 1)
@@ -25007,19 +23607,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "9cb53d3a-6f3a-4fb9-8113-6893c6ac1c6d")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "fde9b218-c850-4db7-ae8e-2b0bc6acad43")
 			(effects
 				(font
 					(size 1 1)
@@ -25321,19 +23908,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "21d091e5-af71-4518-aab9-fa78e3b65020")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(unlocked yes)
@@ -25519,19 +24093,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "ccda30c2-d7ca-4778-a055-fc3f9b816f4b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "Jiangsu Changjing Electronics Technology Co., Ltd."
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "da5e088d-6f1b-418f-8792-f933df211ac3")
 			(effects
 				(font
 					(size 1 1)
@@ -25951,19 +24512,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "9a7b3466-3c8f-4272-88b0-4566422cfbf0")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(unlocked yes)
@@ -26150,19 +24698,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b865340e-57ab-45a1-aabf-48a4d38e2f44")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "4D03WGJ0221T5E"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "0f1f6697-f640-4af2-8a10-e90186964d58")
 			(effects
 				(font
 					(size 1 1)
@@ -26447,19 +24982,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "c08a9966-e51d-4a12-808d-f997a3809c39")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "0603WAF1002T5E"
 			(at 0 0 0)
 			(unlocked yes)
@@ -26645,19 +25167,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "c6dedfae-ded1-4e24-bc89-87f55e8e4691")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "Hubei KENTO Elec"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "78f8e5dd-622a-4dbf-b941-2235bba03ff7")
 			(effects
 				(font
 					(size 1 1)
@@ -26906,19 +25415,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "03647f97-bf6d-4d4b-86a6-7f94ab651ce8")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CL10C181JB8NNNC"
 			(at 0 0 0)
 			(unlocked yes)
@@ -27104,19 +25600,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "3f14d1b4-e90e-43db-a9c6-17ff4c577fba")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "315be8e7-0db5-4f4d-a6b9-5314f1ad4b16")
 			(effects
 				(font
 					(size 1 1)
@@ -27316,19 +25799,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "ea6308ed-8cc7-4203-9e38-29cd7aa24eb0")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CL10A105KB8NNNC"
 			(at 0 0 0)
 			(unlocked yes)
@@ -27514,19 +25984,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "951e30b7-bd0f-4b88-be52-4e78309ab88f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "a2bc9744-fbaa-48cb-b54a-fc099fc95fec")
 			(effects
 				(font
 					(size 1 1)
@@ -27726,19 +26183,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Brightking"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "59dc9097-ed56-42cb-8a78-37b32763d701")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "SMD1206B075TF/16"
 			(at 0 0 0)
 			(unlocked yes)
@@ -27924,19 +26368,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "b8c15b27-82ac-4a72-a856-836a52c5dea1")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "755a9f46-7263-42b8-9c72-141e4fc000fe")
 			(effects
 				(font
 					(size 1 1)
@@ -28130,19 +26561,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "36ed798d-f4e8-4e6f-8dfd-8dc92b2edfc7")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "4D03WGJ0221T5E"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "0eecb8ba-0fbd-4a91-9a13-180979a3e146")
 			(effects
 				(font
 					(size 1 1)
@@ -28427,19 +26845,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "d8ceca99-e552-49dc-acd6-599f0b87f4a7")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "0603WAF499JT5E"
 			(at 0 0 0)
 			(unlocked yes)
@@ -28625,19 +27030,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "8f58970f-9458-43cd-b798-46f22161b0ff")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "Hangzhou Ruimeng Tech"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "637dee45-0bd7-4df0-b357-555d6d93969d")
 			(effects
 				(font
 					(size 1 1)
@@ -29207,19 +27599,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "ffde85e0-d310-45ab-b824-95240c114142")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(unlocked yes)
@@ -29405,19 +27784,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "f4b74e17-6e67-401b-9d30-96302a6fe507")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "RUNIC"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "b07956ca-a905-494c-aa1d-c16f9a99bc81")
 			(effects
 				(font
 					(size 1 1)
@@ -29827,19 +28193,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "69aaef96-6097-47f4-b962-50fda770c869")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(unlocked yes)
@@ -30025,19 +28378,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "0c418f45-5bc0-4374-a6be-ffd6c136a803")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "1b7c67e3-bd0c-4896-a9e0-4a381d8b83d4")
 			(effects
 				(font
 					(size 1 1)
@@ -30237,19 +28577,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "9ae3d84b-c67a-4f3f-9933-86c5fafcff97")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CL10A105KB8NNNC"
 			(at 0 0 0)
 			(unlocked yes)
@@ -30435,19 +28762,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "6aefe095-74ad-4c56-9bc7-ca2354a77a81")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "FH (Guangdong Fenghua Advanced Tech)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "d9f0ac1b-d9ac-41a3-83b7-92847b53662b")
 			(effects
 				(font
 					(size 1 1)
@@ -30647,19 +28961,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "e08f48c5-9cca-4227-9317-5b6b5b441185")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "0603WAF1002T5E"
 			(at 0 0 0)
 			(unlocked yes)
@@ -30845,19 +29146,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "1d60ec1b-07bd-4cbc-82d4-a7e18de19c32")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "Jiangsu Changjing Electronics Technology Co., Ltd."
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "68843af2-6acb-4d90-8b4b-fab5b2a8ed2e")
 			(effects
 				(font
 					(size 1 1)
@@ -31277,19 +29565,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "7560b452-af49-46cc-b1db-5c530c98b083")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(unlocked yes)
@@ -31482,19 +29757,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "b7d88198-3994-47aa-b404-fb408cd29835")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(unlocked yes)
@@ -31680,19 +29942,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "3c872d6c-fd0e-436a-a0c5-377ad838443d")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "AP Memory"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "10f00b6e-0985-431d-a214-69d7f096e003")
 			(effects
 				(font
 					(size 1 1)
@@ -32103,19 +30352,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "af3cdee4-4aca-41a7-a3c9-cd0c2778f88f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "0603WAF1002T5E"
 			(at 0 0 0)
 			(unlocked yes)
@@ -32301,19 +30537,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "10ab1de9-e507-4fa9-9cba-02b9798d3069")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "19d02c2d-aea7-4fb1-82ab-bcb509389340")
 			(effects
 				(font
 					(size 1 1)
@@ -32513,19 +30736,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "8f4e5dee-ae12-44e9-a9cb-ca177626fa7e")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "1206W4F4753T5E"
 			(at 0 0 0)
 			(unlocked yes)
@@ -32711,19 +30921,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "12c1319a-e608-47fc-bae2-b389f3c32a11")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "76ac112b-c174-4a2d-80dd-620eef03349c")
 			(effects
 				(font
 					(size 1 1)
@@ -32917,19 +31114,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "bae8dfbf-ef85-4f44-b58d-8953856002b6")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "4D03WGJ0104T5E"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "73c14f88-17ea-41e0-93b6-adbb81c7077e")
 			(effects
 				(font
 					(size 1 1)
@@ -33214,19 +31398,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "0e68a352-5af2-46c8-9597-a8467bf7a5ad")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "0603WAF1002T5E"
 			(at 0 0 0)
 			(unlocked yes)
@@ -33413,19 +31584,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "271d842a-9144-4f07-8e6f-c2950fa735b6")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "4D03WGJ0221T5E"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "96b54684-8178-482e-988e-9e8566239bd5")
 			(effects
 				(font
 					(size 1 1)
@@ -33710,19 +31868,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "4c827761-8fbc-4228-8fb4-aead3f4be50e")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(unlocked yes)
@@ -33908,19 +32053,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "aa9b79f1-f486-4f4b-b7cb-61285145bed7")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "Wuxi I-core"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "a3b195ab-73fd-4cd6-953d-a99f24d75278")
 			(effects
 				(font
 					(size 1 1)
@@ -34330,19 +32462,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "c6ff9a1c-570a-43f4-81d6-eaf020f71488")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CL10C100JB8NNNC"
 			(at 0 0 0)
 			(unlocked yes)
@@ -34530,19 +32649,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "4d0bc618-dc88-48c5-9ce5-d2edfee4526d")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "TPD4E05U06DQAR"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "0c232d6a-cb8f-4f4e-a0ba-61d0ebb6d3f2")
 			(effects
 				(font
 					(size 1 1)
@@ -34866,19 +32972,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "97fb7e1a-9321-4f4d-af5a-33a6eae28297")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "Texas Instruments"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "dbf6b7be-3b63-4a10-b240-5f041a525af8")
 			(effects
 				(font
 					(size 1 1)
@@ -35376,19 +33469,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "XINLUDA"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "3f9fdf0b-ad21-4d6d-ae22-099f83e80f7b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "XL9535"
 			(at 0 0 0)
 			(unlocked yes)
@@ -35879,19 +33959,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "deb95934-6322-41b4-b379-cf71d5b68bb9")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "0603WAF1002T5E"
 			(at 0 0 0)
 			(unlocked yes)
@@ -36077,19 +34144,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "6f77ca24-5933-42df-ac75-828f134ad608")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "49097acb-dd52-430c-9596-8933b3c4286d")
 			(effects
 				(font
 					(size 1 1)
@@ -36283,19 +34337,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "662f9ed1-b182-491c-b191-61f2514d5e31")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "KH-BNC50-3511"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "9d5bedb0-6551-4fe6-b2e3-3fdd8656249c")
 			(effects
 				(font
 					(size 1 1)
@@ -36751,19 +34792,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "ea37eb3f-e9c9-4de4-b2e1-bdd511fd6ed8")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(unlocked yes)
@@ -36949,19 +34977,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "3945eced-78bd-457a-aba7-235b37acad44")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "54ace1f6-a22a-4547-9baf-9c2aa60bed7b")
 			(effects
 				(font
 					(size 1 1)
@@ -37155,19 +35170,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "9430347b-3256-48aa-83b6-b2515b1bef44")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "TPD4E05U06DQAR"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "171204cc-8a45-4571-aced-0a1bcff7dcdf")
 			(effects
 				(font
 					(size 1 1)
@@ -37498,19 +35500,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "b96d4b4c-614e-4553-95c1-c048dc5b0710")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "0603WAF5101T5E"
 			(at 0 0 0)
 			(unlocked yes)
@@ -37703,19 +35692,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "e7fa8945-4984-45e1-9e4b-3f5889df28b8")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(unlocked yes)
@@ -37901,19 +35877,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "17304cd2-f315-4057-bf8c-13f4e863aeb4")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "PUYA"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "d745e7ba-870d-4bbd-8b11-aa74d3acf588")
 			(effects
 				(font
 					(size 1 1)
@@ -38324,19 +36287,6 @@
 				)
 			)
 		)
-		(property "MPN" "4D03WGJ0104T5E"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "a136838b-76a6-41d7-8f4a-e6034025358c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "LCSC" "C1996"
 			(at 0 0 0)
 			(unlocked yes)
@@ -38614,19 +36564,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "7348863e-bfef-4f8f-b030-4c1927841354")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "0603WAF0000T5E"
 			(at 0 0 0)
 			(unlocked yes)
@@ -38820,19 +36757,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "66e7128f-4541-447f-b7ca-4dc02b357d28")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CL10A105KB8NNNC"
 			(at 0 0 0)
 			(unlocked yes)
@@ -39018,19 +36942,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "3c540ece-3037-47d2-9e81-7ca5b66d80de")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "Raspberry Pi"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "bd182b92-1a72-4b7c-8aae-799b6432106b")
 			(effects
 				(font
 					(size 1 1)
@@ -40188,19 +38099,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "98bbd985-b2e0-4505-b737-45ee25431412")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "0603WAF1002T5E"
 			(at 0 0 0)
 			(unlocked yes)
@@ -40386,19 +38284,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "20fa7ba3-57d1-4826-bee3-553326b26bad")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "fb1402a3-31d7-4dbd-8ff4-5e03ee0c7196")
 			(effects
 				(font
 					(size 1 1)
@@ -40598,19 +38483,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "fc3cdfef-4aaf-42c3-9e73-8b3ddaf15efc")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "0603WAF330JT5E"
 			(at 0 0 0)
 			(unlocked yes)
@@ -40803,19 +38675,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "1a2b38d8-aed4-4563-a18a-04dcd52a1847")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(unlocked yes)
@@ -41001,19 +38860,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "4e68a170-68ff-4c0f-a0a2-fde0a4050c44")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "Texas Instruments"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "4817a815-7ddd-4cb0-81bb-a6dcb9e92816")
 			(effects
 				(font
 					(size 1 1)
@@ -41423,19 +39269,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "569c4d95-1aad-4487-a84b-fc37d88b6335")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "0603WAF4531T5E"
 			(at 0 0 0)
 			(unlocked yes)
@@ -41621,19 +39454,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "48cf810d-d3c9-4436-970b-18a7b5963c16")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "615ad8ec-c630-4fae-b4a7-fcdb41e7f002")
 			(effects
 				(font
 					(size 1 1)
@@ -41833,19 +39653,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "401e5f41-0ca7-4c9f-ada9-b44306e0d20a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "0603WAF9761T5E"
 			(at 0 0 0)
 			(unlocked yes)
@@ -42031,19 +39838,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "86a47b77-589a-4f4c-95ff-86f37c6a2c61")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "18ff1a3d-b847-4184-ac1c-f7203347fa2b")
 			(effects
 				(font
 					(size 1 1)
@@ -42345,19 +40139,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "516c83cd-26ad-4211-8282-2793b61b3002")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CL10C220JB8NNNC"
 			(at 0 0 0)
 			(unlocked yes)
@@ -42543,19 +40324,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "33b8855a-c8de-4ec2-9d85-c37384c7e924")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "2bdec3ef-e2dc-4300-aa02-2b771ec62a8c")
 			(effects
 				(font
 					(size 1 1)
@@ -42755,19 +40523,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "799a40d4-586a-49c7-a962-614bc6ac5b3e")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(unlocked yes)
@@ -42953,19 +40708,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "f1b26d8f-b618-49b2-beea-a6b07958e9a0")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "7e79964b-bcd5-4329-bae7-943087253e08")
 			(effects
 				(font
 					(size 1 1)
@@ -43165,19 +40907,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "284cc000-d1dd-4b4d-ab05-e9491b041200")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CL21B104KCFNNNE"
 			(at 0 0 0)
 			(unlocked yes)
@@ -43363,19 +41092,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "ee2d1495-1afb-4c92-bc6d-87134be18c78")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "a3f21d07-f9cf-4700-9ddc-eea96a756f2c")
 			(effects
 				(font
 					(size 1 1)
@@ -43575,19 +41291,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "1f63602e-739b-47b1-ad2a-6632803b060b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "0603WAF1002T5E"
 			(at 0 0 0)
 			(unlocked yes)
@@ -43780,19 +41483,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "5b82f6a6-0b2b-43cf-b83a-0421d1740227")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(unlocked yes)
@@ -43978,19 +41668,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "21764ec0-e4b8-4862-b7dd-e506ffbf1c15")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "Texas Instruments"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "f655ac0c-2223-4b77-a10a-202f32b8e6ae")
 			(effects
 				(font
 					(size 1 1)
@@ -44424,19 +42101,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "3201dec7-93f2-450b-afa8-7df8b8c371d7")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "0603WAF1003T5E"
 			(at 0 0 0)
 			(unlocked yes)
@@ -44622,19 +42286,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "70dba1e1-c7f6-4a7b-b47d-c39cbfda1105")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "482edc07-01b5-4044-834e-f339e0adb553")
 			(effects
 				(font
 					(size 1 1)
@@ -44834,19 +42485,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "4d059c34-71f6-4201-9706-17a21130029e")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CL10A106KP8NNNC"
 			(at 0 0 0)
 			(unlocked yes)
@@ -45032,19 +42670,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "114bc19d-5b84-4af7-bfb8-6865b68818bf")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "Texas Instruments"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "b278d97b-fe4f-41e0-9b05-c368007c1935")
 			(effects
 				(font
 					(size 1 1)
@@ -45533,19 +43158,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "8c818c12-d4c6-4481-ad17-2eb8a1e46d61")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "Hangzhou Ruimeng Tech"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "f8c87587-31d0-489b-ba14-be1799c30a5d")
 			(effects
 				(font
 					(size 1 1)
@@ -46115,19 +43727,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "f9e55ce8-c61c-473a-a532-af9f513d19ed")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(unlocked yes)
@@ -46320,19 +43919,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "02ed7cd8-1f70-4bfc-ac70-113eb1c01062")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(unlocked yes)
@@ -46518,19 +44104,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "6816b6d9-d68a-4e4a-9c7c-e8695317ed1c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "Wuxi I-core"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "ea2d45cd-0de2-42b4-bc3b-a41204d04c66")
 			(effects
 				(font
 					(size 1 1)
@@ -46940,19 +44513,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "86ed3d15-e11f-4456-a3ab-cc55ffb73888")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(unlocked yes)
@@ -47138,19 +44698,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "340868d3-7ea2-4cbf-b4ee-4bbcbfac1b84")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "38690226-65c2-4a72-9039-6d3bc98587d0")
 			(effects
 				(font
 					(size 1 1)
@@ -47350,19 +44897,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "23fa49e1-84d8-437f-9e50-116161ad500b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(unlocked yes)
@@ -47548,19 +45082,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "ac408aa7-633c-488c-99f5-72eb50e0cb49")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "Hubei KENTO Elec"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "6bb47c2d-f744-43e7-8097-53cfbb99e7f8")
 			(effects
 				(font
 					(size 1 1)
@@ -47809,19 +45330,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "bd1a23ca-9d5d-49dc-9e04-511bc5e9eaed")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CL10C150JB8NNNC"
 			(at 0 0 0)
 			(unlocked yes)
@@ -48007,19 +45515,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "782baec0-c815-47b8-a25f-3b9a1a233b51")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "0ba6242d-6109-4413-821b-df661b32ae7f")
 			(effects
 				(font
 					(size 1 1)
@@ -48213,19 +45708,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "6b2018e5-1e39-4f5f-8c8f-df473ce9c094")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "4D03WGJ0221T5E"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "ea00058c-6771-43c7-8b4e-325c27ccdc57")
 			(effects
 				(font
 					(size 1 1)
@@ -48510,19 +45992,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "a3a19ba8-0ec8-4d3e-87b3-ca29b849c908")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "0603WAF1001T5E"
 			(at 0 0 0)
 			(unlocked yes)
@@ -48708,19 +46177,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "033f25ff-7c89-44c1-8930-b5987aeb3546")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "8f3bce1c-30a7-4659-8cd9-1e795aefd6dc")
 			(effects
 				(font
 					(size 1 1)
@@ -48920,19 +46376,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "e62648f2-53a7-4e4a-864d-85898e14f9e0")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "0603WAF1000T5E"
 			(at 0 0 0)
 			(unlocked yes)
@@ -49118,19 +46561,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "0e54273a-3b25-480d-9af8-5fe7f3b53805")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "TECH PUBLIC"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "9d3c7bc8-331b-4ee8-9ea8-6941583fc749")
 			(effects
 				(font
 					(size 1 1)
@@ -49524,19 +46954,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "2f3f3afe-7c8f-4d69-a6b5-f8c1abed699f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(unlocked yes)
@@ -49729,19 +47146,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "6d22d5f2-2b0c-41c0-b95b-c3a61bbe501a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "0603WAF1003T5E"
 			(at 0 0 0)
 			(unlocked yes)
@@ -49927,19 +47331,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "02c5b70b-3835-43c4-a0be-99c3cf6654ec")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "969e3042-add2-4eb8-89a1-2f9ecf42563f")
 			(effects
 				(font
 					(size 1 1)
@@ -50241,19 +47632,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "f9596388-1933-4d84-bafb-c8012f36a0ae")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(unlocked yes)
@@ -50439,19 +47817,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "9c9bc567-dbbc-42e1-96f1-d99da70ef934")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "Texas Instruments"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "9ff3b258-8b22-4c94-bdd5-9b837f523414")
 			(effects
 				(font
 					(size 1 1)
@@ -50845,19 +48210,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "f0cb85ca-127f-420a-97e7-5ba2ce575f48")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CL10A106KP8NNNC"
 			(at 0 0 0)
 			(unlocked yes)
@@ -51043,19 +48395,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "758aea4b-a460-4a10-9d6a-b9dc0a875e5a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "Texas Instruments"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "16431c5d-b2a0-471d-8ce5-e58604744c0b")
 			(effects
 				(font
 					(size 1 1)
@@ -51482,19 +48821,6 @@
 				)
 			)
 		)
-		(property "MPN" "4D03WGJ0221T5E"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "8342eb70-6c9b-4636-907a-efb855c9acec")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "LCSC" "C29719"
 			(at 0 0 0)
 			(unlocked yes)
@@ -51772,19 +49098,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "ec914967-3351-4fbe-9937-656c06aa3ff2")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CL10A475KO8NNNC"
 			(at 0 0 0)
 			(unlocked yes)
@@ -51970,19 +49283,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "71fb4913-b625-45cb-8512-8b49289125a0")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "bb2422cf-49ee-4ff0-84eb-8f16d1864fed")
 			(effects
 				(font
 					(size 1 1)
@@ -52182,19 +49482,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "15430041-a80b-42ae-aedc-3029f6ce7c30")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(unlocked yes)
@@ -52380,19 +49667,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "48325bb0-74d1-43ec-b0fc-8a565938ce38")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "Microchip Tech"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "0718b0bf-3604-4a84-8470-71cefafb5b16")
 			(effects
 				(font
 					(size 1 1)
@@ -52818,19 +50092,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "b2102e22-2c44-466a-b768-90e820736e8e")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(unlocked yes)
@@ -53023,19 +50284,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "556a8ac4-b2ac-4bb8-9150-87e8dbe0b98b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "0603WAF1001T5E"
 			(at 0 0 0)
 			(unlocked yes)
@@ -53221,19 +50469,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "b1330b12-77d1-4de4-a013-42d0efc777bc")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "XFCN"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "f722e88b-e296-4929-a0cc-57f8221ecd87")
 			(effects
 				(font
 					(size 1 1)
@@ -53516,19 +50751,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "4f0d9f6b-8cdd-465a-b8d5-da0f003019c0")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "XFCN"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "6d031e35-b8f7-4ae3-a4ed-da150524bb51")
 			(effects
 				(font
 					(size 1 1)
@@ -54027,19 +51249,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "c995f9d3-6015-4e31-a98f-7c6a12827da4")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "0603WAF2202T5E"
 			(at 0 0 0)
 			(unlocked yes)
@@ -54225,19 +51434,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "c93f8f07-1bfa-4da8-adf3-4a5152ac4bc7")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "ee516b36-76c9-4bba-97ee-6bc0255a09f4")
 			(effects
 				(font
 					(size 1 1)
@@ -54539,19 +51735,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "95b4472b-7837-42e9-af3c-f7979c772ee3")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "0603WAF330JT5E"
 			(at 0 0 0)
 			(unlocked yes)
@@ -54738,19 +51921,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a0fcb723-f020-4736-a307-ab0eb7042948")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "KH-BNC50-3511"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "3385e0e7-a163-4f35-a948-86b536ed405f")
 			(effects
 				(font
 					(size 1 1)
@@ -55104,19 +52274,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "8285219c-d733-4942-828c-e63eba783574")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "0603WAF5101T5E"
 			(at 0 0 0)
 			(unlocked yes)
@@ -55303,19 +52460,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "224f7fa2-3cac-4a0b-8e55-02581bec2785")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "4D03WGJ0221T5E"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "c111231d-0bcf-41d2-b207-60f872e1ecfe")
 			(effects
 				(font
 					(size 1 1)
@@ -55600,19 +52744,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "263447fb-8b19-4679-ad3a-fc5a4e84745b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CL10C100JB8NNNC"
 			(at 0 0 0)
 			(unlocked yes)
@@ -55799,19 +52930,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "fd0bb435-003f-4ec5-94ea-39062fa47643")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "c656cf2a-9a79-4a4f-98fa-624fe73ed704")
 			(effects
 				(font
 					(size 1 1)
@@ -56011,19 +53129,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "6b869f0f-f5e6-4320-940e-5fc6afca50c9")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(unlocked yes)
@@ -56209,19 +53314,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "ac165682-6387-433d-9858-b5a8b7df999b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "fb371111-a65d-4d50-bae2-73c763721257")
 			(effects
 				(font
 					(size 1 1)
@@ -56421,19 +53513,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "225b5303-f05d-4b8b-88c1-de913beea2c6")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "0603WAF4531T5E"
 			(at 0 0 0)
 			(unlocked yes)
@@ -56626,19 +53705,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "a464d05d-702a-413a-816c-f4107d11b873")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(unlocked yes)
@@ -56824,19 +53890,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "fe29f2d1-b859-426b-ba5f-b36a7543b110")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "Jiangsu Changjing Electronics Technology Co., Ltd."
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "88a49a56-316b-4560-a96d-33a250a2a88b")
 			(effects
 				(font
 					(size 1 1)
@@ -57256,19 +54309,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "643aa636-5aa3-483b-ba68-a4b8a54a41e2")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CL10A225KO8NNNC"
 			(at 0 0 0)
 			(unlocked yes)
@@ -57454,19 +54494,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "18974f58-3842-494e-bf48-39367d841f4e")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "bb8010ff-3a80-48d6-b4c0-3258877f3618")
 			(effects
 				(font
 					(size 1 1)
@@ -57666,19 +54693,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "FH (Guangdong Fenghua Advanced Tech)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "0dae09b5-ece9-4fd1-9cfe-aafbdcdebcfd")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "0603CG3R3C500NT"
 			(at 0 0 0)
 			(unlocked yes)
@@ -57864,19 +54878,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "3635f1f4-bca6-4be2-af44-025b3899aed7")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "05788b62-0b89-4b86-9f1f-9864f56e751b")
 			(effects
 				(font
 					(size 1 1)
@@ -58076,19 +55077,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "810f9212-fde6-446a-8808-4134514ce268")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "0603WAF1002T5E"
 			(at 0 0 0)
 			(unlocked yes)
@@ -58274,19 +55262,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "8eb19dcf-8c03-4a05-ac22-3245d56744aa")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "Walsin Tech Corp"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "02ccdabc-658d-4dfb-a31d-7d8c845f7180")
 			(effects
 				(font
 					(size 1 1)
@@ -58486,19 +55461,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "777e2617-a801-4fa8-9b0a-607ea0705e6f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(unlocked yes)
@@ -58684,19 +55646,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "1e1be47c-02e9-432e-881b-c61830fb8e69")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "29870fe7-56cd-4565-9d89-547d2c2f5d4c")
 			(effects
 				(font
 					(size 1 1)
@@ -58890,19 +55839,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c7b88e09-6d6f-47ea-8038-eea6268c936a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "4D03WGJ0221T5E"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "c72c838a-3570-4ebe-acca-8e7a7289bc63")
 			(effects
 				(font
 					(size 1 1)
@@ -59180,19 +56116,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "c900e60e-1c18-4558-aa96-e71e058930f3")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "Jiangsu Changjing Electronics Technology Co., Ltd."
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "ad07d8be-23ed-4d98-87e0-1742c71eea3b")
 			(effects
 				(font
 					(size 1 1)
@@ -59612,19 +56535,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "1efdffab-8967-4027-b175-cbfe5246f9eb")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CL10A105KB8NNNC"
 			(at 0 0 0)
 			(unlocked yes)
@@ -59817,19 +56727,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "FOJAN"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "631fb8a7-3013-48f9-9666-58900458046b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "FRC2010F49R9TS"
 			(at 0 0 0)
 			(unlocked yes)
@@ -60015,19 +56912,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "579437c9-757e-4ab4-827f-7b42b1103a66")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "Texas Instruments"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "3a7f0068-bda4-4ae1-b293-56c195fb28d6")
 			(effects
 				(font
 					(size 1 1)
@@ -60463,19 +57347,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "241b4201-82e6-47c0-a24d-2b04aee83dc3")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "0603WAF0000T5E"
 			(at 0 0 0)
 			(unlocked yes)
@@ -60668,19 +57539,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "a6ff05c6-9cb6-4c6c-9484-eda9398056fe")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "0603WAF1001T5E"
 			(at 0 0 0)
 			(unlocked yes)
@@ -60866,19 +57724,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "302c62c7-148c-4bd7-bf99-78bafc99a053")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "XFCN"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "f1e8dccf-7503-4424-a460-7e46aee6c219")
 			(effects
 				(font
 					(size 1 1)
@@ -61168,19 +58013,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "20e0c848-a45a-4eda-920d-34f186ecc950")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "0603WAF1001T5E"
 			(at 0 0 0)
 			(unlocked yes)
@@ -61373,19 +58205,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "c3caeb8c-a3c8-4821-82fa-258a09240681")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(unlocked yes)
@@ -61571,19 +58390,6 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "28704228-77b0-45b6-bd8c-5440c4fc4c35")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "Jiangsu Changjing Electronics Technology Co., Ltd."
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "1c95c431-e333-46ae-9791-a1ce1be4e3c4")
 			(effects
 				(font
 					(size 1 1)
