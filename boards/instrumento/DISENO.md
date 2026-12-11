@@ -63,7 +63,7 @@ Por cada línea: conector → ESD (TPD4E05U06, junto al conector) → 220 Ω →
 1. BNC KH-BNC50-3511 → jumper AC/DC (100 nF / 100 V en paralelo con un header de 2 pines; con el jumper puesto es DC).
 2. Divisor compensado: R1 = 953 k (o 2 × 475 k) con C1 = 10 pF C0G 100 V en paralelo; R2 = 49,9 k con C2 = 180 pF C0G a GND, más un capacitor DNP en paralelo para ajustar. Atenuación 1/20.
 3. Protección: BAV199 del nodo a +5VA y −5VA.
-4. **AiP8072SA8** (±5VA; máximo ±6 V), mitad A: buffer unitario.
+4. **AiP8072SA8** (±5VA; máximo ±6 V; alternativa por stock: LTA6042XS8/R8, C18211641, mismo footprint), mitad A: buffer unitario.
 5. Mitad B: ganancia programable no inversora. Escalera desde la salida a GND: 499 → 249 → 150 → 100 Ω (E96, 1 %).
 6. **CD74HC4051PWR** (VCC = 3V3A, VEE = −5VA, E# y S2 a GND): A0 = salida (×1), A1 = ×2, A2 = ×4, A3 = ×10; común → entrada inversora. S0 = CHx_G0, S1 = CHx_G1.
 7. Desplazador de nivel inversor: **RS8752XM** (3V3A), Rin = Rf = 1 k (footprint DNP para Cf), entrada + = OFFSx. `V_ADC = 2·OFFSx − V_PGA`; nominal OFFS = 0,5 V. La señal queda invertida (lo corrige el software).
