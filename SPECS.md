@@ -2,7 +2,9 @@
 
 Última actualización: 11/12/2026 · Estado: esquemático en curso (rev A).
 
-Qué puede hacer el equipo, visto desde afuera. El detalle de diseño (piezas, pines, valores) está en `boards/instrumento/DISENO.md`. Los valores marcados "estimado" todavía no se midieron.
+Qué puede hacer el equipo, visto desde afuera. El detalle de diseño (piezas, pines, valores) está en `boards/instrumento/DISENO.md`, y el del firmware en `extra/arquitectura_firmware.md`. Todo sale de hojas de datos y cálculos: todavía no se simuló ni se midió nada.
+
+"Overclock" significa el micro a 200 MHz en vez de sus 150 MHz nominales.
 
 ## Resumen
 
@@ -19,13 +21,15 @@ Qué puede hacer el equipo, visto desde afuera. El detalle de diseño (piezas, p
 | | |
 |---|---|
 | Canales | 16 (dos bancos de 8) |
-| Velocidad de muestreo | 100 MS/s (hasta 150 MS/s sin overclock, sin probar) |
-| Señales útiles | hasta ~20–25 MHz a 100 MS/s (estimado) |
-| Profundidad | ~200.000 muestras con 16 canales; el doble con 8 |
+| Velocidad de muestreo | 75 MS/s; 100 MS/s con overclock. Hay un modo de 150/200 MS/s en el firmware, sin probar |
+| Señales útiles | hasta ~15–20 MHz a 75 MS/s |
+| Profundidad | ~225.000 muestras con 16 canales; ~450.000 con 8 (banco LA0–7). Memoria compartida con el osciloscopio |
 | Niveles lógicos | 1,8 a 5 V, elegidos con un jumper: 3,3 V o la tensión VREF que se conecta en el conector |
 | Entrada | 100 kΩ a masa, protección ESD y resistencia en serie |
-| Trigger | por flanco o por patrón (firmware) |
-| Como salida | cada banco puede ser salida: generador de patrones, puente UART (TX = LA0, RX = LA8), I2C/SPI/SWD parciales |
+| Trigger | flanco en cualquier canal (por hardware, ve pulsos de ~10 ns); patrón sobre los 16 canales (por software: pulsos de menos de ~20–50 ns pueden escaparse); desde el osciloscopio |
+| Modos de trigger | automático, normal y único; pre-trigger de 0 a 100 % |
+| Protocolos | decodificación sobre la captura (sin trigger por protocolo en vivo) |
+| Como salida | puente UART (TX = LA0, RX = LA8 del conector) y salidas estáticas; previstos: generador de patrones y maestro SPI. I2C/SWD parciales |
 | Conector | header 2 × 12 de 2,54 mm (16 canales, masas, VREF, V+, +5 V) |
 
 ## Osciloscopio
@@ -33,14 +37,14 @@ Qué puede hacer el equipo, visto desde afuera. El detalle de diseño (piezas, p
 | | |
 |---|---|
 | Canales | 2 simultáneos, o 1 entrelazado |
-| Velocidad de muestreo | 35 MS/s por canal; 70 MS/s con 1 canal entrelazado |
+| Velocidad de muestreo | 30 MS/s por canal (60 entrelazado); 33,3 MS/s (66,7) con overclock |
 | Resolución | 8 bit |
-| Ancho de banda útil | ~7 MHz (estimado) |
+| Ancho de banda útil | ~6 MHz en ±2 V, más en los otros rangos (limitado también por la velocidad de muestreo) |
 | Rangos | ±20, ±10, ±5 y ±2 V |
 | Impedancia de entrada | 1 MΩ |
 | Acople | AC o DC por jumper |
-| Trigger | analógico por hardware (comparador), nivel ajustable |
-| Profundidad | captura a la memoria del micro, compartida con el analizador |
+| Profundidad | ~225.000 muestras por canal con los dos; ~450.000 con uno o entrelazado |
+| Trigger | analógico por hardware (comparador, nivel ajustable) o desde el analizador lógico, con la posición exacta en los datos |
 | Conectores | BNC |
 
 ## Generador de señales
@@ -48,10 +52,11 @@ Qué puede hacer el equipo, visto desde afuera. El detalle de diseño (piezas, p
 | | |
 |---|---|
 | Salidas | 1 (W1) |
-| Resolución | 8 bit |
-| Rango | ±4,5 V, salida de 50 Ω |
-| Frecuencia | hasta unos MHz (estimado) |
-| Al encender | apagado (0 V) hasta que el firmware lo habilita |
+| Resolución | 8 bit, 16.384 puntos de forma de onda |
+| Actualización | 75 MS/s; 100 MS/s con overclock |
+| Rango | ±4,5 V sin carga; ±2,25 V sobre 50 Ω (salida de 50 Ω) |
+| Frecuencia | seno a plena amplitud hasta ~4 MHz (límite del operacional de salida); más alto con menos amplitud |
+| Al encender | apagado (0 V); tarda ~4 ms en estar listo al habilitarlo |
 | Autocalibración | un jumper conecta W1 a CH1 o a CH2 |
 | Conector | BNC |
 
@@ -63,10 +68,14 @@ Qué puede hacer el equipo, visto desde afuera. El detalle de diseño (piezas, p
 | Corriente | limitada por el USB (a definir) |
 | También en el conector | +5 V del USB |
 
-## Software
+## Software y conexión
 
-- Programa propio para la PC y biblioteca para MATLAB (en `software/`), por USB con WinUSB, sin drivers.
-- Firmware en `firmware/`.
+- **USB:** una interfaz WinUSB para el programa de PC y dos puertos serie: uno con el mismo protocolo (para MATLAB con `serialport`, sin toolboxes) y otro para el puente UART. Sin drivers en Windows.
+- **Programa de PC:** Python (PySide6 + pyqtgraph), con decodificadores de protocolos a través de sigrok-cli. Biblioteca en Python y clase de MATLAB.
+- **Funciones previstas en software:** Bode automático, FFT, mediciones, XY, trazador de curvas V-I, modo de alta resolución, registrador lento (~400 kS/s en total).
+- **Firmware:** se actualiza arrastrando un archivo UF2 (modo BOOTSEL o por comando). La calibración se guarda en la flash del equipo.
+- **Estado:** biblioteca y equipo simulado en curso; la interfaz gráfica todavía no.
+- **Pendiente antes de distribuirlo:** un VID/PID de USB propio (hoy usa el de prueba de pid.codes).
 
 ## No incluye (rev A)
 

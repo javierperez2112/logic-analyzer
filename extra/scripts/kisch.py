@@ -56,7 +56,7 @@ DIRS = {0: (1, 0), 90: (0, -1), 180: (-1, 0), 270: (0, 1)}  # screen vectors for
 
 
 class Part:
-    def __init__(self, sheet, libid, sym, ref, unit, x, y, rot):
+    def __init__(self, sheet, libid, sym, ref, unit, x, y, rot, mirror=False):
         self.sheet, self.libid, self.sym, self.ref, self.unit = sheet, libid, sym, ref, unit
         self.x, self.y, self.rot = x, y, rot
         self.pinmap = {}
@@ -64,8 +64,12 @@ class Part:
             if u not in (0, unit):
                 continue
             dx, dy = rot_pt(px, py, rot)
+            if mirror:
+                dx = -dx
             # outward direction: opposite of pin direction (toward body)
             bx, by = rot_pt(math.cos(math.radians(ang)), math.sin(math.radians(ang)), rot)
+            if mirror:
+                bx = -bx
             self.pinmap.setdefault(num, (P(x + dx, y + dy), (-round(bx), -round(by)), name, typ))
 
     def __getitem__(self, num):
@@ -103,10 +107,10 @@ class Sheet:
 
     def place(self, libid, sym, ref, value, x, y, rot=0, unit=1, fp='', fields=None,
               dnp=False, refpos=None, valpos=None, hide_value=False, in_bom=True, on_board=True,
-              datasheet='', desc=''):
+              datasheet='', desc='', mirror=False):
         x, y = snap(x), snap(y)
         self.libsym(libid, sym)
-        part = Part(self, libid, sym, ref, unit, x, y, rot)
+        part = Part(self, libid, sym, ref, unit, x, y, rot, mirror)
         props = []
         isPower = ref.startswith('#')
         # default text positions
@@ -136,7 +140,7 @@ class Sheet:
         props.append(pr('Description', desc, (0, 0), hide=True))
         for k, v in (fields or {}).items():
             props.append(pr(k, v, (0, 0), hide=True))
-        e = [Sym('symbol'), [Sym('lib_id'), libid], [Sym('at'), x, y, rot], [Sym('unit'), unit],
+        e = [Sym('symbol'), [Sym('lib_id'), libid], [Sym('at'), x, y, rot]] + ([[Sym('mirror'), Sym('y')]] if mirror else []) + [[Sym('unit'), unit],
              [Sym('body_style'), 1],
              [Sym('exclude_from_sim'), Sym('no')], [Sym('in_bom'), Sym('yes' if in_bom else 'no')],
              [Sym('on_board'), Sym('yes' if on_board else 'no')], [Sym('in_pos_files'), Sym('yes' if on_board else 'no')],
