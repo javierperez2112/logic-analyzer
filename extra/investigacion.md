@@ -213,3 +213,33 @@ El Analog Discovery 3 con precio académico (USD 249) o el ADALM2000 son mejores
 - [Franquicia courier 2026](https://comprarenelexterior.com.ar/guias/impuestos-importacion-guia-completa/)
 - [Tang Primer 20K](https://wiki.sipeed.com/hardware/en/tang/tang-primer-20k/primer-20k.html), [hoja de datos](https://dl.sipeed.com/fileList/TANG/Primer_20K/01_Specification/Sipeed%20Tang%20Primer%2020K%20Datasheet%20V1.0.pdf), [precio del módulo](https://www.aliexpress.com/i/3256804770050931.html)
 - [openlogicbit](https://github.com/ultraembedded/openlogicbit), [sump2](https://github.com/blackmesalabs/sump2), [ScopeFun](https://www.scopefun.com/)
+
+## 10. STM32 contra RP (11/12/2026)
+
+Se decidió hacerlo con microcontrolador. Esta sección reemplaza la recomendación de la sección 1.
+
+| | RP2350B | STM32G474 | STM32H723 | STM32H7R3 |
+|---|---|---|---|---|
+| Chip en el fab (USD) | 1,28 | 4–5 | 11–13 | ~11 (casi sin stock) |
+| Analizador lógico | 16 ch, 100 MS/s (más con overclock) | ~20 MS/s | ~60 MS/s por PSSI (sin verificar; necesita reloj externo) | parecido (sin verificar) |
+| ADC propio | 500 kS/s | 5 de 12 bit, 4 MS/s | 2 de 16 bit 3,6 MS/s + 1 de 12 bit 5 MS/s | 12 bit 5 MS/s |
+| DAC | no | sí | sí | no |
+| USB | 12 Mbit | 12 Mbit | 480 Mbit con USB3300 (USD 1,41) | 480 Mbit integrado |
+| RAM | 520 KB | 128 KB | 564 KB | ~620 KB |
+
+STM32 con PHY USB rápido integrado y stock: F723 (USD 20–25, casi todo BGA) y U5A5 (~USD 23). Descartados por precio.
+
+**CH32H417 en QFN68:** la hoja de datos confirma un solo DAC. El autor de [un analizador con ese encapsulado](https://oshwhub.com/xljxlj/project_zlwgwauv) indica además que lo analógico y lo lógico comparten alimentación (con analógico activo, la lógica queda a 3,3 V) y que se muestrea un canal a la vez. Es bastante menos de lo supuesto en las secciones 3 y 4.
+
+### Propuesta: RP2350B (revisión A3 o A4)
+
+| Función | Objetivo |
+|---|---|
+| Analizador lógico | 16 ch, 100 MS/s, ~200.000 muestras, 1,8–5 V |
+| Osciloscopio | 2 ch simultáneos, 8 bit, 35 MS/s (2× MS9280), ~7 MHz, ±20 V |
+| Generador | 1 ch, DAC de 8 bit (3PD9708E), ±5 V, hasta unos MHz |
+| Extras | fuente programable, UART/I2C/SPI, programador SWD |
+| PC | USB 12 Mbit: captura a memoria y después envía |
+| Componentes por unidad | ~USD 30 (estimado) |
+
+Patas: 16 lógicas + 17 de los ADC + 9 del DAC = 42 de 48; quedan 6 para controlar el front-end.
