@@ -41,9 +41,9 @@ Qué puede hacer el equipo, visto desde afuera. El detalle de diseño (piezas, p
 | Velocidad de muestreo | 30 MS/s por canal (50 entrelazado); 33,3 MS/s (66,7 entrelazado) con overclock |
 | Resolución | 8 bit |
 | Ancho de banda útil | ~6 MHz en ±2 V, más en los otros rangos (limitado también por la velocidad de muestreo) |
-| Rangos | ±20, ±10, ±5 y ±2 V |
-| Impedancia de entrada | 1 MΩ |
-| Acople | AC o DC por jumper |
+| Rangos | ±20, ±10, ±5 y ±2 V (atenuador ÷20); ±2, ±1, ±0,5 y ±0,2 V (atenuador ÷2) |
+| Impedancia de entrada | 1 MΩ con ÷20 (sirve para puntas ×10); ~2 MΩ con ÷2 (usar punta ×1) |
+| Acople y atenuador | interruptores deslizantes por canal, en el borde de la placa: AC/DC y ÷20/÷2. El micro no los lee: el modo se indica en el software |
 | Profundidad | ~225.000 muestras por canal con los dos; ~450.000 con uno o entrelazado |
 | Trigger | analógico por hardware (comparador, nivel ajustable) o desde el analizador lógico, con la posición exacta en los datos |
 | Conectores | BNC |
@@ -86,4 +86,4 @@ Qué puede hacer el equipo, visto desde afuera. El detalle de diseño (piezas, p
 - RAM externa y USB de alta velocidad (se evaluaron; se descartaron por costo). La PSRAM queda como footprint sin montar.
 - Aislación (la masa es la de la PC).
 - 4 canales de osciloscopio (se evaluó y se descartó por costo).
-- Acople AC/DC y autocalibración por software (son jumpers).
+- Acople AC/DC, atenuador y autocalibración controlados por software (son interruptores y un jumper).
