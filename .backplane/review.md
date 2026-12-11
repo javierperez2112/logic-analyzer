@@ -1,6 +1,6 @@
 # Design review
 
-ok · scope save · 0 must change, 1 should, 7 notes
+ok · scope save · 0 must change, 1 should, 12 notes
 
 ## Should
 
@@ -9,12 +9,17 @@ ok · scope save · 0 must change, 1 should, 7 notes
 ## Notes
 
 - **No Gerber and drill files in mfg/ yet** (outputs) A buy thread exports them when it orders; nothing to check before. Fix: Export Gerbers and drill files into mfg/<date>/ (kicad-cli pcb export gerbers / drill).
-- **J501 (PZ254V-12-24P) is an extended part of the fab's stock** (bom: J501) The fab charges a loading fee per extended part. Fix: A basic or preferred equivalent saves the fee (pcbparts jlc_find_alternatives).
-- **JP501 (PZ254V-11-03P) is an extended part of the fab's stock** (bom: JP501) The fab charges a loading fee per extended part. Fix: A basic or preferred equivalent saves the fee (pcbparts jlc_find_alternatives).
-- **RN501, RN503, RN504, RN506, RN507, RN509, RN510, RN512 (4D03WGJ0221T5E) is an extended part of the fab's stock** (bom: RN501, RN503, RN504, RN506) The fab charges a loading fee per extended part. Fix: A basic or preferred equivalent saves the fee (pcbparts jlc_find_alternatives).
-- **RN502, RN505, RN508, RN511 (4D03WGJ0104T5E) is an extended part of the fab's stock** (bom: RN502, RN505, RN508, RN511) The fab charges a loading fee per extended part. Fix: A basic or preferred equivalent saves the fee (pcbparts jlc_find_alternatives).
-- **U501, U502, U503, U504, U505 (TPD4E05U06DQAR) is an extended part of the fab's stock** (bom: U501, U502, U503, U504) The fab charges a loading fee per extended part. Fix: A basic or preferred equivalent saves the fee (pcbparts jlc_find_alternatives).
-- **U506, U507 (SN74LVC8T245PWR) is an extended part of the fab's stock** (bom: U506, U507) The fab charges a loading fee per extended part. Fix: A basic or preferred equivalent saves the fee (pcbparts jlc_find_alternatives).
+- **C102, C111 (CC0603JRNPO0BN100) is an extended part of the fab's stock** (bom: C102, C111) The fab charges a loading fee per extended part. Fix: A basic or preferred equivalent saves the fee (pcbparts jlc_find_alternatives).
+- **C103 (CL10C181JB8NNNC) is an extended part of the fab's stock** (bom: C103) The fab charges a loading fee per extended part. Fix: A basic or preferred equivalent saves the fee (pcbparts jlc_find_alternatives).
+- **D101 (BAV199) is an extended part of the fab's stock** (bom: D101) The fab charges a loading fee per extended part. Fix: A basic or preferred equivalent saves the fee (pcbparts jlc_find_alternatives).
+- **J101 (KH-BNC50-3511) is an extended part of the fab's stock** (bom: J101) The fab charges a loading fee per extended part. Fix: A basic or preferred equivalent saves the fee (pcbparts jlc_find_alternatives).
+- **R101, R102, R113, R114 (1206W4F4753T5E) is an extended part of the fab's stock** (bom: R101, R102, R113, R114) The fab charges a loading fee per extended part. Fix: A basic or preferred equivalent saves the fee (pcbparts jlc_find_alternatives).
+- **R104 (0603WAF4990T5E) is an extended part of the fab's stock** (bom: R104) The fab charges a loading fee per extended part. Fix: A basic or preferred equivalent saves the fee (pcbparts jlc_find_alternatives).
+- **R105 (0603WAF2490T5E) is an extended part of the fab's stock** (bom: R105) The fab charges a loading fee per extended part. Fix: A basic or preferred equivalent saves the fee (pcbparts jlc_find_alternatives).
+- **SW101 (DSHP-02-R) is an extended part of the fab's stock** (bom: SW101) The fab charges a loading fee per extended part. Fix: A basic or preferred equivalent saves the fee (pcbparts jlc_find_alternatives).
+- **U101 (AiP8072SA8.TR) is an extended part of the fab's stock** (bom: U101) The fab charges a loading fee per extended part. Fix: A basic or preferred equivalent saves the fee (pcbparts jlc_find_alternatives).
+- **U102 (RS8752XM) is an extended part of the fab's stock** (bom: U102) The fab charges a loading fee per extended part. Fix: A basic or preferred equivalent saves the fee (pcbparts jlc_find_alternatives).
+- **U103 (CD74HC4051PWR) is an extended part of the fab's stock** (bom: U103) The fab charges a loading fee per extended part. Fix: A basic or preferred equivalent saves the fee (pcbparts jlc_find_alternatives).
 
 ## Not checked
 
