@@ -62587,14 +62587,6 @@
 		(uuid "fc4d58c5-a61f-4478-9e2b-574768c3a891")
 	)
 	(segment
-		(start 46.1275 15.545)
-		(end 45.025 15.545)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "/Canal CH1/PGA_FB")
-		(uuid "00a72697-62d4-4ab9-9a61-e4074cd44128")
-	)
-	(segment
 		(start 49.1375 15.555)
 		(end 49.1275 15.545)
 		(width 0.2)
@@ -62923,14 +62915,6 @@
 		(uuid "5c5cf017-b020-421c-be19-f19c5ea7b022")
 	)
 	(segment
-		(start 54.175 14.46)
-		(end 54.175 12.9)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "+3V3A")
-		(uuid "6f4b6dfc-fb44-4650-af7f-1eb6960734a2")
-	)
-	(segment
 		(start 53.825 14.255)
 		(end 54.8625 14.255)
 		(width 0.4)
@@ -62947,28 +62931,12 @@
 		(uuid "89e6b63b-8981-40f2-9b73-25d140a3e40d")
 	)
 	(segment
-		(start 53.08 15.555)
-		(end 51.8625 15.555)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "+3V3A")
-		(uuid "948f8489-5f6e-4069-8635-8fba79ca0563")
-	)
-	(segment
 		(start 67.9 12.6)
 		(end 69.125 12.6)
 		(width 0.4)
 		(layer "F.Cu")
 		(net "+3V3A")
 		(uuid "bcd068b2-c60c-456f-9774-ec9914effaad")
-	)
-	(segment
-		(start 54.175 14.46)
-		(end 53.08 15.555)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "+3V3A")
-		(uuid "d728f310-3199-44d5-8952-ec161b7b50a7")
 	)
 	(via
 		(at 52.75 12.95)
