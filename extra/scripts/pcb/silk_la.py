@@ -17,24 +17,43 @@ def text(s, x, y, h=1.0, w=None, al='HA_CENTER', rot=0, th=0.15):
     a.angle.value_degrees = rot
     a.visible = True
     return t
+import json, os
+HERE = os.path.dirname(os.path.abspath(__file__))
+cur = json.load(open(os.path.join(HERE, 'cur_fps.json')))       # ginfo.py: posiciones actuales
 items = []
-YL = 83.95                                   # fila de numeros sobre la fila superior de pines
-# Cada columna de la tira lleva el numero de LA de su pin de la fila inferior (impar); el de la fila superior es +1.
-# Al costado de cada fila va la etiqueta "+0" / "+1" para que se lea sin ambiguedad.
-for n0, x0, title, tx in ((0, 11.57, 'LA 0-7', 9.9), (8, 26.27, 'LA 8-15', 37.7)):
+def pos(r): return cur[r]['x'], cur[r]['y']
+# tiras J501 / J502 (giradas 90 grados: pin 1 abajo a la izquierda, fila superior = pines pares)
+for n0, r, title in ((0, 'J501', 'LA 0-7'), (8, 'J502', 'LA 8-15')):
+    x0, y1 = pos(r); ytop = y1 - 2.54
+    YL = ytop - 2.05                                     # fila de numeros sobre la fila superior de pines (despeja el contorno de la tira)
     labs = [str(n0), str(n0 + 2), 'GND', str(n0 + 4), str(n0 + 6)]
-    for k, s in enumerate(labs):
-        items.append(text(s, x0 + 2.54 * k, YL, 1.0, 0.85 if s == 'GND' else 1.0))
-    items.append(text(title, tx, YL, 1.0, 0.85 if title == 'LA 0-7' else 0.62, 'HA_RIGHT' if title == 'LA 0-7' else 'HA_LEFT'))
-    xt = x0 - 2.35
-    items.append(text('+1', xt, 85.64, 1.0, 0.7)); items.append(text('+0', xt, 88.18, 1.0, 0.7))
-# conector de alimentacion J503 (1x4 vertical en x = 11,57): rotulo a la izquierda de cada pin
-for i, s in enumerate(('VREF', 'V+', '+5V', 'GND')):
-    items.append(text(s, 9.45, 73.27 + 2.54 * i, 1.0, 0.85, 'HA_RIGHT'))
-items.append(text('ALIM', 9.45, 71.35, 1.0, 0.85, 'HA_RIGHT'))
-# LED de direccion: encendido = SALIDA
-items.append(text('OUT', 46.9, 71.25, 1.0, 0.85, 'HA_CENTER', 90))
-items.append(text('OUT', 46.9, 74.5, 1.0, 0.85, 'HA_CENTER', 90))
+    for k, s_ in enumerate(labs):
+        items.append(text(s_, x0 + 2.54 * k, YL, 1.0, 0.85 if s_ == 'GND' else 1.0))
+    items.append(text('+1', x0 - 2.35, ytop, 1.0, 0.7)); items.append(text('+0', x0 - 2.35, y1, 1.0, 0.7))
+    items.append(text(title, x0 + 5.08, y1 + 2.8, 1.0, 0.85))       # titulo debajo de la tira
+# conector de alimentacion J503 (1x4 vertical): rotulo a la izquierda de cada pin
+xj, yj = pos('J503')
+for i, s_ in enumerate(('VREF', 'V+', '+5V', 'GND')):
+    items.append(text(s_, xj - 2.1, yj + 2.54 * i, 1.0, 0.85, 'HA_RIGHT'))
+items.append(text('ALIM', xj - 2.1, yj - 2.0, 1.0, 0.85, 'HA_RIGHT'))
+# LED de direccion: "OUT" (encendido = SALIDA) en el primer lugar libre junto a cada LED
+boxes = []
+for r, v in cur.items():
+    x, y = v['x'], v['y']; b_ = v['cb']; boxes.append((r, x + b_[0], y + b_[1], x + b_[2], y + b_[3]))
+placed = []
+def free(bx, own):
+    for r, x0_, y0_, x1_, y1_ in boxes:
+        if r != own and not (bx[2] <= x0_ or x1_ <= bx[0] or bx[3] <= y0_ or y1_ <= bx[1]): return False
+    return all(bx[2] <= p[0] or p[2] <= bx[0] or bx[3] <= p[1] or p[3] <= bx[1] for p in placed)
+for r in ('D501', 'D502'):
+    x, y = pos(r); w, h = 2.4, 1.3
+    for dx, dy, al in ((-2.6, 0, 'HA_RIGHT'), (2.6, 0, 'HA_LEFT'), (0, -1.8, 'HA_CENTER'), (0, 1.8, 'HA_CENTER')):
+        tx, ty = x + dx, y + dy
+        bx = (tx - w, ty - h / 2, tx, ty + h / 2) if al == 'HA_RIGHT' else ((tx, ty - h / 2, tx + w, ty + h / 2) if al == 'HA_LEFT' else (tx - w / 2, ty - h / 2, tx + w / 2, ty + h / 2))
+        if free(bx, r):
+            items.append(text('OUT', tx, ty, 1.0, 0.85, al)); placed.append(bx); break
+    else:
+        print('OUT sin lugar junto a', r)
 g = M('kiapi.common.commands.GetItems')(); g.header.document.CopyFrom(doc)
 g.types.append(enum('kiapi.common.types.KiCadObjectType', 'KOT_PCB_TEXT'))
 old = []

@@ -23,18 +23,24 @@ def rect(x0, y0, x1, y1):
     s.shape.rectangle.bottom_right.x_nm, s.shape.rectangle.bottom_right.y_nm = int(x1 * NM), int(y1 * NM)
     return s
 items = []
-for ch, dy in (('CH1', 0), ('CH2', 22)):
+for ch, dy in (('CH1', 0), ('CH2', 19.5)):
     items += [rect(16.0, 9.6 + dy, 33.0, 22.9 + dy), text(ch, 16.6, 10.7 + dy),
               text('1: AC/DC (ON=DC)', 16.6, 19.9 + dy, 1.0, 0.85),
               text('2: \u00f720/\u00f72 (ON=\u00f720)', 16.6, 21.4 + dy, 1.0, 0.85)]
-items += [text('CH1', 8.0, 4.6, 1.5, 1.5, 'HA_CENTER', 0.2), text('CH2', 8.0, 26.6, 1.5, 1.5, 'HA_CENTER', 0.2),
-          text('W1 OUT', 8.0, 48.6, 1.5, 1.5, 'HA_CENTER', 0.2), text('LA 0-15', 36.2, 87.3, 1.0, 0.85)]
+# rotulos sobre cada BNC (BNC a 19,5 mm: J101 y = 15,55, J201 35,05, J701 54,55; entre cuerpos hay 3,7 mm)
+items += [text('CH1', 14.0, 5.2, 1.5, 1.5, 'HA_CENTER', 0.2), text('CH2', 8.0, 25.3, 1.5, 1.5, 'HA_CENTER', 0.2),
+          text('W1 OUT', 8.0, 44.8, 1.5, 1.5, 'HA_CENTER', 0.2)]
 g = M('kiapi.common.commands.GetItems')(); g.header.document.CopyFrom(doc)
 g.types.append(enum('kiapi.common.types.KiCadObjectType', 'KOT_PCB_TEXT'))
 old = []
 for a in api.call(g, 'kiapi.common.commands.GetItemsResponse').items:
     t = Text(); a.Unpack(t)
     if t.layer == SILK: old.append(t.id.value)
+gs = M('kiapi.common.commands.GetItems')(); gs.header.document.CopyFrom(doc)
+gs.types.append(enum('kiapi.common.types.KiCadObjectType', 'KOT_PCB_SHAPE'))
+for a in api.call(gs, 'kiapi.common.commands.GetItemsResponse').items:       # recuadros de interruptores viejos
+    sh = Shape(); a.Unpack(sh)
+    if sh.layer == SILK: old.append(sh.id.value)
 print('viejos', len(old))
 bc = api.call(M('kiapi.common.commands.BeginCommit')(), 'kiapi.common.commands.BeginCommitResponse'); ok = False
 try:

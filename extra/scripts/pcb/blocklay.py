@@ -161,7 +161,7 @@ REGION['PWR'] = (48.0, 76.5, 81.0, 99.5)
 REGION['LA'] = (7.0, 66.5, 46.0, 99.5)
 
 # bloques que se conservan tal cual estan en la placa, solo desplazados (dx, dy) para juntar los BNC (pitch 19,5 mm)
-KEEP = {'CH1': (0, 0), 'CH2': (0, -2.5), 'GEN': (0, -5.0), 'ADC1': (0, 0), 'ADC2': (0, -1.0), 'TRG': (0, 0), 'EXP': (0, 0), 'USB': (0, 0)}
+KEEP = {'CH1': (0, 0), 'CH2': (0, 0), 'GEN': (0, 0), 'ADC1': (0, 0), 'ADC2': (0, 0), 'TRG': (0, 0), 'EXP': (0, 0), 'USB': (0, 0), 'MCU': (0, 0), 'PWR': (0, 0)}   # (ya aplicados; MCU y PWR ya reubicados y aflojados: CH2 -2,5; GEN -5; ADC2 -1 mm)
 FIXED = {}
 for b_, (dx, dy) in KEEP.items():
     for r in MEMBERS[b_]:
@@ -171,7 +171,7 @@ FIXED['U301'] = (66.0, 60.5, 0)
 FIXBB = collections.OrderedDict([('J501', (90, 11.0)), ('J502', (90, None))])
 STRIP_YMAX = 97.0        # courtyard inferior de las tiras (2,5 mm del borde: aire para enchufar)
 STRIP_GAP = 4.0          # entre tiras
-LABEL_BAND = 2.6         # franja libre sobre las tiras para los numeros de pin
+LABEL_BAND = 1.5         # franja libre sobre las tiras para los numeros de pin
 # piezas que solo se colocan junto a sus vecinos de red ("auto") con rotacion fija opcional
 AUTO_ROT = {}
 
