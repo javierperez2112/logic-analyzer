@@ -7,11 +7,11 @@ Detalle por línea: `mfg/instrumento/BOM_instrumento.csv` (generado; no editar a
 
 | Concepto | USD |
 |---|---|
-| Componentes (237 piezas montadas, 70 tipos) | 20,82 |
+| Componentes (243 piezas montadas, 71 tipos) | 20,83 |
 | PCB de 4 capas, hasta 100 × 100 mm (**estimado, sin cotizar**) | 1,50 |
-| Soldado SMD (927 puntos a 0,0016) | 1,48 |
+| Soldado SMD (935 puntos a 0,0016) | 1,50 |
 | Soldado de BNC y headers (49 puntos a 0,0164) | 0,80 |
-| **Total** | **24,60** |
+| **Total** | **24,63** |
 
 ## Componentes por bloque
 
@@ -21,7 +21,7 @@ Detalle por línea: `mfg/instrumento/BOM_instrumento.csv` (generado; no editar a
 | Canal 2 (BNC incluido) | 2,65 |
 | Microcontrolador, flash y USB | 3,15 |
 | Alimentación | 1,97 |
-| Analizador lógico | 1,30 |
+| Analizador lógico | 1,32 |
 | ADC, trigger y referencias | 5,54 |
 | Generador (BNC incluido) | 3,56 |
 
@@ -51,7 +51,7 @@ Detalle por línea: `mfg/instrumento/BOM_instrumento.csv` (generado; no editar a
 | AP2112K-3.3TRG1 | 2 | 0,22 |
 | TYPE-C-31-M-12 | 1 | 0,19 |
 | P25Q16H-SSH-IR | 1 | 0,16 |
-| Todo lo demás (pasivos, protecciones, conectores chicos) | | 1,37 |
+| Todo lo demás (pasivos, protecciones, conectores chicos) | | 1,38 |
 
 ## Cargos fijos por pedido (no incluidos en el total)
 
@@ -100,6 +100,8 @@ Correcciones de valor nominal, también aplicadas: FB401 pasó a una ferrita de 
 Agregado después: medición de la corriente de V+ (INA226 + shunt de 0,2 Ω + pasivos), +USD 0,73 por placa y +6,14 de cargo fijo (2 tipos extendidos más). Está incluida en el total.
 
 Cambio en el canal analógico: los 2 jumpers AC/DC pasaron a 2 llaves DIP SMD (DSHP-02-R), con 4 resistencias de 475 k y 2 capacitores de 10 pF más: +USD 1,34 por placa y +3,07 de cargo fijo. Está incluido en el total.
+
+Cambio en el analizador lógico: el header 2×12 se reemplazó por 2 tiras 2×5 (LA0–7 y LA8–15), un header 1×4 de alimentación y 2 LED de dirección con su resistencia: ver el CSV.
 
 Efecto en las prestaciones (por hoja de datos, sin medir): ancho de banda en ±2 V ~6 MHz en vez de ~7; seno a amplitud máxima del generador hasta ~4 MHz.
 
