@@ -19,4 +19,5 @@
 	(pad "1" smd rect (at -1 0) (size 1 1.6) (layers "F.Cu" "F.Paste" "F.Mask"))
 	(pad "2" smd rect (at 1 0) (size 1 1.6) (layers "F.Cu" "F.Paste" "F.Mask"))
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/instrumento.3dshapes/L_Abracon_AOTA-B201610.step" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
 )

@@ -15,7 +15,7 @@ P = {
     'R0':    ('0R',    RES, '0603WAF0000T5E', UR, 'C21189'),
     'R27':   ('27R',   RES, '0603WAF270JT5E', UR, 'C25190'),
     'R33':   ('33R',   RES, '0603WAF330JT5E', UR, 'C23140'),
-    'R33s':  ('33R',   RES0402, '0402WGF330JTCE', UR, 'C25105'),
+    'R33s':  ('33R',   RES, '0603WAF330JT5E', UR, 'C23140'),  # antes 0402: nada menor que 0603
     'R49R9': ('49R9',  RES, '0603WAF499JT5E', UR, 'C23185'),
     # salida del generador: ~400 mW con la salida en corto (750 mW)
     'R49R9P': ('49R9', 'Resistor_SMD:R_2010_5025Metric', 'FRC2010F49R9TS', 'FOJAN', 'C7467405'),
@@ -42,11 +42,11 @@ P = {
     'RN100k': ('4x100k', 'Resistor_SMD:R_Array_Convex_4x0603', '4D03WGJ0104T5E', UR, 'C1996'),
     # ---- capacitors
     'C100n':  ('100nF', CAP, 'CC0603KRX7R9BB104', 'YAGEO', 'C14663'),
-    'C100ns': ('100nF', CAP0402, 'CL05B104KO5NNNC', SAM, 'C1525'),
+    'C100ns': ('100nF', CAP, 'CC0603KRX7R9BB104', 'YAGEO', 'C14663'),  # antes 0402 16V; 0603 50V X7R
     'C100nHV': ('100nF/100V', CAP0805, 'CL21B104KCFNNNE', SAM, 'C28233'),
     'C1u':    ('1uF',   CAP, 'CL10A105KB8NNNC', SAM, 'C15849'),
     'C2u2':   ('2.2uF', CAP, 'CL10A225KO8NNNC', SAM, 'C23630'),
-    'C4u7s':  ('4.7uF', CAP0402, 'CL05A475MP5NRNC', SAM, 'C23733'),
+    'C4u7s':  ('4.7uF', CAP, 'CL10A475KO8NNNC', SAM, 'C19666'),  # antes 0402 10V; 0603 16V X5R (mas C efectiva a 3,3 V)
     'C10u':   ('10uF',  CAP, 'CL10A106KP8NNNC', SAM, 'C19702'),
     'C3p3':   ('3.3pF', CAP, '0603CG3R3C500NT', 'FH (Guangdong Fenghua Advanced Tech)', 'C1660'),
     'C10p':   ('10pF',  CAP, 'CL10C100JB8NNNC', SAM, 'C1634'),
@@ -62,18 +62,18 @@ P = {
     'L3u3':  ('3.3uH', 'instrumento:L_Abracon_AOTA-B201610', 'AOTA-B201610S3R3-101-T', 'Abracon LLC', 'C42411119'),
     'LED':   ('rojo', 'LED_SMD:LED_0603_1608Metric', 'KT-0603R', 'Hubei KENTO Elec', 'C2286'),
     'XTAL':  ('12MHz', 'Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm', 'ABM8-272-T3', 'Abracon LLC', 'C20625731'),
-    'SW':    ('TS-1187A', 'Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A', 'TS-1187A-B-A-B', 'XKB Connection', 'C318884'),
+    'SW':    ('TS-1187A', 'instrumento:SW_Push_1P1T_XKB_TS-1187A', 'TS-1187A-B-A-B', 'XKB Connection', 'C318884'),
     'Q':     ('2N7002', 'Package_TO_SOT_SMD:SOT-23', '2N7002', 'Jiangsu Changjing Electronics Technology Co., Ltd.', 'C8545'),
     'BAV199': ('BAV199', 'Package_TO_SOT_SMD:SOT-23', 'BAV199', 'Jiangsu Changjing Electronics Technology Co., Ltd.', 'C68971'),
     # ---- connectors
     'H2':    ('1x02', 'Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical', 'PZ254V-11-02P', 'XFCN', 'C492401'),
     'H3':    ('1x03', 'Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical', 'PZ254V-11-03P', 'XFCN', 'C2937625'),
     'H2x12': ('2x12', 'Connector_PinHeader_2.54mm:PinHeader_2x12_P2.54mm_Vertical', 'PZ254V-12-24P', 'XFCN', 'C492429'),
-    'USBC':  ('TYPE-C-31-M-12', 'Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12', 'TYPE-C-31-M-12', 'Korean Hroparts Elec', 'C165948'),
+    'USBC':  ('TYPE-C-31-M-12', 'instrumento:USB_C_Receptacle_HRO_TYPE-C-31-M-12', 'TYPE-C-31-M-12', 'Korean Hroparts Elec', 'C165948'),
     'BNC':   ('KH-BNC50-3511', 'instrumento:BNC_Kinghelm_KH-BNC50-3511_Horizontal', 'KH-BNC50-3511', 'Shenzhen Kinghelm Elec', 'C2837587'),
     'TP':    ('TP', 'TestPoint:TestPoint_Pad_D1.5mm', '', '', ''),
     # ---- ICs
-    'RP2350B': ('RP2350B', 'Package_DFN_QFN:QFN-80-1EP_10x10mm_P0.4mm_EP3.4x3.4mm', 'RP2350B', 'Raspberry Pi', 'C42415655'),
+    'RP2350B': ('RP2350B', 'instrumento:QFN-80-1EP_10x10mm_P0.4mm_EP3.4x3.4mm', 'RP2350B', 'Raspberry Pi', 'C42415655'),
     'FLASH':  ('P25Q16H', 'Package_SO:SOIC-8_3.9x4.9mm_P1.27mm', 'P25Q16H-SSH-IR', 'PUYA', 'C559216'),
     'PSRAM':  ('APS6404L', 'Package_SO:SOIC-8_3.9x4.9mm_P1.27mm', 'APS6404L-3SQR-SN', 'AP Memory', 'C5333729'),
     'XL9535': ('XL9535', 'Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm', 'XL9535', 'XINLUDA', 'C561273'),

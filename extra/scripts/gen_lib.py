@@ -149,14 +149,20 @@ BNC_FP = ('(footprint "BNC_Kinghelm_KH-BNC50-3511_Horizontal"\n\t(version 202412
           '\t(tags "BNC coaxial")\n'
           + _txt('Reference', 'REF**', 0, -4.5, 'F.SilkS') + _txt('Value', 'KH-BNC50-3511', 0, 16, 'F.Fab')
           + '\t(attr through_hole)\n'
-          + _rect(-7.4, 1.0, 7.4, 15.0, 'F.Fab', 0.1)
-          + _rect(-7.6, 0.8, 7.6, 15.2, 'F.SilkS', 0.12)
-          + _rect(-7.9, -3.6, 7.9, 15.5, 'F.CrtYd', 0.05)
+          # cuerpo -1,6..12,9 mm y caño hasta 28,9 mm (medido sobre el STEP del fabricante, alineado por pines y pernos)
+          + _rect(-7.4, -1.6, 7.4, 12.9, 'F.Fab', 0.1)
+          + _rect(-6.0, 12.9, 6.0, 21.0, 'F.Fab', 0.1)
+          + _rect(-4.8, 21.0, 4.8, 28.9, 'F.Fab', 0.1)
+          + _rect(-7.6, -1.8, 7.6, 13.1, 'F.SilkS', 0.12)
+          + _rect(-7.9, -2.1, 7.9, 29.2, 'F.CrtYd', 0.05)
           + '\t(pad "1" thru_hole circle (at 0 0) (size 1.6 1.6) (drill 1) (layers "*.Cu" "*.Mask"))\n'
           '\t(pad "2" thru_hole circle (at 2.5 0) (size 1.6 1.6) (drill 1) (layers "*.Cu" "*.Mask"))\n'
           '\t(pad "2" thru_hole circle (at -5.05 5.05) (size 2.6 2.6) (drill 2.2) (layers "*.Cu" "*.Mask"))\n'
           '\t(pad "2" thru_hole circle (at 5.05 5.05) (size 2.6 2.6) (drill 2.2) (layers "*.Cu" "*.Mask"))\n'
-          '\t(embedded_fonts no)\n)\n')
+          '\t(embedded_fonts no)\n'
+          # 3D: STEP del catalogo del fab; alineado con un render desde abajo (pines y pernos en sus agujeros)
+          '	(model "${KIPRJMOD}/instrumento.3dshapes/BNC_Kinghelm_KH-BNC50-3511_Horizontal.step" (offset (xyz 0 -16.1 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 180)))\n'
+          ')\n')
 
 # AOTA-B201610S3R3-101-T: recommended land 1.0 x 1.6 mm pads, 1.0 mm gap (Abracon datasheet rev A).
 L_FP = ('(footprint "L_Abracon_AOTA-B201610"\n\t(version 20241229)\n\t(generator "instrumento")\n'
@@ -169,4 +175,6 @@ L_FP = ('(footprint "L_Abracon_AOTA-B201610"\n\t(version 20241229)\n\t(generator
         + '\t(fp_circle (center -2.0 -1.0) (end -1.85 -1.0) (stroke (width 0.3) (type solid)) (fill yes) (layer "F.SilkS"))\n'
         '\t(pad "1" smd rect (at -1 0) (size 1 1.6) (layers "F.Cu" "F.Paste" "F.Mask"))\n'
         '\t(pad "2" smd rect (at 1 0) (size 1 1.6) (layers "F.Cu" "F.Paste" "F.Mask"))\n'
-        '\t(embedded_fonts no)\n)\n')
+        '\t(embedded_fonts no)\n'
+        '	(model "${KIPRJMOD}/instrumento.3dshapes/L_Abracon_AOTA-B201610.step" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))\n'
+        ')\n')
