@@ -19,7 +19,7 @@
 			)
 		)
 		(property "Value" "MS9280"
-			(at -12.7 -29.21 0)
+			(at -12.7 -34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -57,7 +57,7 @@
 		(symbol "MS9280_0_1"
 			(rectangle
 				(start -12.7 25.4)
-				(end 12.7 -27.94)
+				(end 12.7 -33.02)
 				(stroke
 					(width 0.254)
 					(type default)
@@ -87,7 +87,7 @@
 				)
 			)
 			(pin input line
-				(at -15.24 17.78 0)
+				(at -15.24 12.7 0)
 				(length 2.54)
 				(name "CLK"
 					(effects
@@ -105,7 +105,7 @@
 				)
 			)
 			(pin passive line
-				(at -15.24 12.7 0)
+				(at -15.24 7.62 0)
 				(length 2.54)
 				(name "VREF"
 					(effects
@@ -123,7 +123,7 @@
 				)
 			)
 			(pin passive line
-				(at -15.24 10.16 0)
+				(at -15.24 5.08 0)
 				(length 2.54)
 				(name "REFTS"
 					(effects
@@ -141,7 +141,7 @@
 				)
 			)
 			(pin passive line
-				(at -15.24 0 0)
+				(at -15.24 -5.08 0)
 				(length 2.54)
 				(name "REFTF"
 					(effects
@@ -159,7 +159,7 @@
 				)
 			)
 			(pin passive line
-				(at -15.24 -5.08 0)
+				(at -15.24 -10.16 0)
 				(length 2.54)
 				(name "REFBF"
 					(effects
@@ -177,7 +177,7 @@
 				)
 			)
 			(pin passive line
-				(at -15.24 -12.7 0)
+				(at -15.24 -17.78 0)
 				(length 2.54)
 				(name "REFSENSE"
 					(effects
@@ -195,7 +195,7 @@
 				)
 			)
 			(pin passive line
-				(at -15.24 -15.24 0)
+				(at -15.24 -20.32 0)
 				(length 2.54)
 				(name "REFBS"
 					(effects
@@ -213,7 +213,7 @@
 				)
 			)
 			(pin input line
-				(at -15.24 -17.78 0)
+				(at -15.24 -22.86 0)
 				(length 2.54)
 				(name "CLAMP"
 					(effects
@@ -231,7 +231,7 @@
 				)
 			)
 			(pin input line
-				(at -15.24 -20.32 0)
+				(at -15.24 -25.4 0)
 				(length 2.54)
 				(name "CLAMPIN"
 					(effects
@@ -249,7 +249,7 @@
 				)
 			)
 			(pin input line
-				(at -15.24 -22.86 0)
+				(at -15.24 -27.94 0)
 				(length 2.54)
 				(name "STBY"
 					(effects
@@ -267,7 +267,7 @@
 				)
 			)
 			(pin input line
-				(at -15.24 -25.4 0)
+				(at -15.24 -30.48 0)
 				(length 2.54)
 				(name "THREE-STATE"
 					(effects
@@ -537,7 +537,7 @@
 				)
 			)
 			(pin power_in line
-				(at -5.08 -30.48 90)
+				(at -5.08 -35.56 90)
 				(length 2.54)
 				(name "AVSS"
 					(effects
@@ -555,7 +555,7 @@
 				)
 			)
 			(pin power_in line
-				(at 5.08 -30.48 90)
+				(at 5.08 -35.56 90)
 				(length 2.54)
 				(name "DRVSS"
 					(effects

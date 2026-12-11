@@ -68,12 +68,12 @@ def bav199():
 def ms9280():
     L, R, T, B = 'L', 'R', 'T', 'B'
     pins = [
-        (27, 'AIN', 'input', L, 22.86), (15, 'CLK', 'input', L, 17.78),
-        (26, 'VREF', 'passive', L, 12.7), (21, 'REFTS', 'passive', L, 10.16),
-        (22, 'REFTF', 'passive', L, 0), (24, 'REFBF', 'passive', L, -5.08),
-        (18, 'REFSENSE', 'passive', L, -12.7), (25, 'REFBS', 'passive', L, -15.24),
-        (19, 'CLAMP', 'input', L, -17.78), (20, 'CLAMPIN', 'input', L, -20.32),
-        (17, 'STBY', 'input', L, -22.86), (16, 'THREE-STATE', 'input', L, -25.4),
+        (27, 'AIN', 'input', L, 22.86), (15, 'CLK', 'input', L, 12.7),
+        (26, 'VREF', 'passive', L, 7.62), (21, 'REFTS', 'passive', L, 5.08),
+        (22, 'REFTF', 'passive', L, -5.08), (24, 'REFBF', 'passive', L, -10.16),
+        (18, 'REFSENSE', 'passive', L, -17.78), (25, 'REFBS', 'passive', L, -20.32),
+        (19, 'CLAMP', 'input', L, -22.86), (20, 'CLAMPIN', 'input', L, -25.4),
+        (17, 'STBY', 'input', L, -27.94), (16, 'THREE-STATE', 'input', L, -30.48),
         (12, 'D9', 'output', R, 15.24), (11, 'D8', 'output', R, 12.7), (10, 'D7', 'output', R, 10.16),
         (9, 'D6', 'output', R, 7.62), (8, 'D5', 'output', R, 5.08), (7, 'D4', 'output', R, 2.54),
         (6, 'D3', 'output', R, 0), (5, 'D2', 'output', R, -2.54), (4, 'D1', 'output', R, -5.08),
@@ -81,7 +81,7 @@ def ms9280():
         (23, 'MODE', 'input', T, 0), (28, 'AVDD', 'power_in', T, -5.08), (2, 'DRVDD', 'power_in', T, 5.08),
         (1, 'AVSS', 'power_in', B, -5.08), (14, 'DRVSS', 'power_in', B, 5.08)]
     return make_ic('MS9280', 'U', 'MS9280', 'Package_SO:SSOP-28_5.3x10.2mm_P0.65mm',
-                   'ADC 10 bit 35 MS/s (equivalente AD9280), SSOP-28 208 mil', (-12.7, -27.94, 12.7, 25.4), pins)
+                   'ADC 10 bit 35 MS/s (equivalente AD9280), SSOP-28 208 mil', (-12.7, -33.02, 12.7, 25.4), pins)
 
 
 def ms9708():

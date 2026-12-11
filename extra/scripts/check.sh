@@ -22,5 +22,5 @@ if [ "$1" = "render" ]; then
   "$CLI" sch export pdf -o $O/inst.pdf instrumento.kicad_sch 2>&1 | grep -v Fontconfig || true
   rm -f $O/pg-*.png
   pdftoppm -r ${2:-80} -png $O/inst.pdf $O/pg
-  ls $O/pg-*.png
+  rm -f $O/hi-*.png; pdftoppm -r 150 -png $O/inst.pdf $O/hi
 fi
