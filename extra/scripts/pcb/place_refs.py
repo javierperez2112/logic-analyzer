@@ -29,6 +29,7 @@ def hit(a, b, c=CLR):
 
 def main():
     sock = sys.argv[1]; dry = '--dry' in sys.argv
+    only = set(sys.argv[sys.argv.index('--only') + 1:]) if '--only' in sys.argv else None
     api = Api(sock)
     doc = api.board_doc('D:/Desktop/backplane-test/logic-analyzer/boards/instrumento')
     L = lambda n: enum('kiapi.board.types.BoardLayer', n)
@@ -90,6 +91,9 @@ def main():
     def find(ref, b, obstacles, placed):
         cx, cy = (b[0] + b[2]) / 2, (b[1] + b[3]) / 2
         tw = len(ref) * CW + LW; th = H + LW
+        rr = 90 if vert.get(ref) else 0
+        if rr:
+            tw, th = th, tw
         for gap in (0.2, 0.6, 1.2):
             cands = [
                 (cx, b[1] - gap - th / 2), (cx, b[3] + gap + th / 2),
@@ -98,12 +102,20 @@ def main():
                 (b[0] + tw / 2, b[3] + gap + th / 2), (b[2] - tw / 2, b[3] + gap + th / 2),
             ]
             for x, y in cands:
-                tb = tbox(x, y, ref, 0)
+                tb = tbox(x, y, ref, rr)
                 if any(hit(tb, ob) for _, ob in obstacles) or any(hit(tb, pb) for pb in placed):
                     continue
-                return (x, y, 0, tb)
+                return (x, y, rr, tb)
         return None
     # big parts first: they have the fewest good spots next to them
+    vert = {f.reference_field.text.text.text: int(round(f.orientation.value_degrees)) % 180 == 90 for f in fps}
+    if only is not None:
+        for f in fps:
+            r_ = f.reference_field.text.text.text
+            if r_ not in only:
+                p_ = f.reference_field.text.text.position
+                placed.append(tbox(p_.x_nm / NM, p_.y_nm / NM, r_, 90 if vert[r_] else 0))
+        fps = [f for f in fps if f.reference_field.text.text.text in only]
     fps.sort(key=lambda f: -((crt[f.reference_field.text.text.text][2] - crt[f.reference_field.text.text.text][0]) *
                              (crt[f.reference_field.text.text.text][3] - crt[f.reference_field.text.text.text][1])))
     for f in fps:
@@ -111,7 +123,7 @@ def main():
         b = crt[ref]; cx, cy = (b[0] + b[2]) / 2, (b[1] + b[3]) / 2
         tw = len(ref) * CW + LW; th = H + LW
         best = find(ref, b, obstacles, placed)
-        if not best and len(own_pads(ref)) <= 4:
+        if not best and only is None and len(own_pads(ref)) <= 4:
             # nudge the small part: spiral up to 3 mm, keeping its courtyard clear of others
             others = [(o, ob) for o, ob in obstacles if o != ref]
             for rad in (0.4, 0.8, 1.2, 1.6, 2.0, 2.5, 3.0, 3.5, 4.0, 5.0):
@@ -142,7 +154,6 @@ def main():
         tt.position.x_nm, tt.position.y_nm = int(round(best[0] * NM)), int(round(best[1] * NM))
         tt.attributes.size.x_nm = tt.attributes.size.y_nm = int(H * NM)
         tt.attributes.stroke_width.value_nm = int(LW * NM)
-        tt.attributes.angle.value_degrees = best[2]
         tt.attributes.horizontal_alignment = enum('kiapi.common.types.HorizontalAlignment', 'HA_CENTER')
         tt.attributes.vertical_alignment = enum('kiapi.common.types.VerticalAlignment', 'VA_CENTER')
         tt.attributes.visible = True
