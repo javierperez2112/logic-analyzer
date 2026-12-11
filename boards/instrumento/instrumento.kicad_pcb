@@ -13148,7 +13148,7 @@
 		(layer "F.Cu")
 		(uuid "323293a1-bcf8-44bf-8d6c-e37a9efe40c5")
 		(transform
-			(translate 35.975 151.715)
+			(translate 33.5 151.715)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -13197,6 +13197,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "DSHP-02-R"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "801ac6c2-215c-4913-951d-9778634b0ba3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
