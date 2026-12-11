@@ -3072,17 +3072,6 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 66.04) (xy 60.96 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 190 0 0 1)
-		)
-		(uuid "6e10aad9-b64d-5be2-a39c-2a477169ae55")
-	)
-	(wire
-		(pts
 			(xy 106.68 66.04) (xy 116.84 66.04)
 		)
 		(stroke
@@ -3261,7 +3250,7 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 66.04) (xy 58.42 66.04)
+			(xy 55.88 66.04) (xy 60.96 66.04)
 		)
 		(stroke
 			(width 0)
@@ -5056,19 +5045,19 @@
 			(uuid "653bf0a6-48ca-5ac3-908a-db3cd5dbda8f")
 		)
 		(pin "5"
-			(uuid "6370934c-7b83-47b7-8606-321d0d2299c7")
+			(uuid "eec7a847-311e-4efb-af0f-1032969ed4ad")
 		)
 		(pin "6"
-			(uuid "4112961f-ae34-427c-8f32-0d0d5823949e")
+			(uuid "6778dcb5-cb9d-4041-8ec4-9f0c8f1c8c3b")
 		)
 		(pin "7"
-			(uuid "dd7ec881-d302-4748-9885-9f5b9a40b5db")
+			(uuid "a32e2b88-c255-4f7b-a073-85e8f790dbe4")
 		)
 		(pin "4"
-			(uuid "70484a08-586a-46c6-a5bf-1068e48a2f54")
+			(uuid "4ae76cbc-71c2-41cf-aacd-0da2e9f73a12")
 		)
 		(pin "8"
-			(uuid "206ae721-e0ae-4a6c-b8da-6f9d54af575c")
+			(uuid "8b92e835-bd0a-4e05-a53f-ca298bfd7b07")
 		)
 		(instances
 			(project "instrumento"
@@ -5507,22 +5496,22 @@
 			(uuid "1abc6689-c149-545a-8d05-e6dc01b71de8")
 		)
 		(pin "1"
-			(uuid "546196af-ad6c-4e7d-a83a-6fdc7a91e83f")
+			(uuid "564cacfe-fafa-47ba-a787-f98e9f126122")
 		)
 		(pin "2"
-			(uuid "25bdb326-d5e5-420f-94c4-93f08ec22c5d")
+			(uuid "539e8d82-4b5f-41b4-b6ce-814a550f7653")
 		)
 		(pin "3"
-			(uuid "f3faa739-8825-4a3a-85e1-5829e4bfdbb5")
+			(uuid "45092168-0432-4fa2-bc97-6a3a503f3b9b")
 		)
 		(pin "5"
-			(uuid "895ec33b-efba-41c7-abdb-831317e809a5")
+			(uuid "0e02e9c6-d293-4088-ae3c-68741038159c")
 		)
 		(pin "6"
-			(uuid "ac4706ab-4776-4726-ba78-ab9489fc96b2")
+			(uuid "643731a5-4ee4-4bd5-8ffd-8798a31a48f4")
 		)
 		(pin "7"
-			(uuid "84caf4de-154b-4411-827e-0202db5a4847")
+			(uuid "6ca26dff-a109-4618-96b9-3125c0c77d1d")
 		)
 		(instances
 			(project "instrumento"
@@ -5876,22 +5865,22 @@
 			(uuid "04948612-6a7b-5af3-9d44-12bb465027e4")
 		)
 		(pin "1"
-			(uuid "15ec66a4-6a7b-42e5-8854-24f05fb09f0c")
+			(uuid "6234ffa4-ce6e-4be7-9741-d0fb0ce9744d")
 		)
 		(pin "2"
-			(uuid "81e97a26-bba1-44e7-8d14-e1fe37d4d2a6")
+			(uuid "c72b2b71-7f00-4549-9fd5-54db668c2c28")
 		)
 		(pin "3"
-			(uuid "20097614-edf7-4c39-b60b-28d9dd7bbfed")
+			(uuid "fb1e46a5-5456-44af-bb21-be3d2da66534")
 		)
 		(pin "5"
-			(uuid "c361b08b-d218-4ed6-abfa-2d7c37109c9b")
+			(uuid "f7d5bf5d-4edc-4ba0-a51b-d1810a8c8796")
 		)
 		(pin "6"
-			(uuid "3c6e4c68-1fc6-44a1-ae85-90a576405d7f")
+			(uuid "6d87212b-5b63-4b24-a3ee-733f40785f94")
 		)
 		(pin "7"
-			(uuid "19a943cf-cf7b-41d3-93a8-5558cc5f50a1")
+			(uuid "e35fa2e9-f1c8-4d10-a5b5-e28db4223907")
 		)
 		(instances
 			(project "instrumento"
@@ -7812,19 +7801,19 @@
 			(uuid "9fc060b1-6c3c-5ef1-a283-a65771554766")
 		)
 		(pin "1"
-			(uuid "81109674-55dc-40a2-a2d9-f389190d036e")
+			(uuid "7134f0a7-87df-450b-9a1d-959efb15d8f4")
 		)
 		(pin "2"
-			(uuid "cd4c9787-bed9-4180-9c7e-c151517e8dc5")
+			(uuid "70a1abd4-f936-4cc1-ac65-98ee27266e99")
 		)
 		(pin "3"
-			(uuid "55135f74-48b9-454f-b0fa-d847d89ea94b")
+			(uuid "fd6851bf-1c81-4745-8b58-61ab197dbbaf")
 		)
 		(pin "4"
-			(uuid "7e6dcf13-8879-4fec-b5af-35a604802541")
+			(uuid "8fabf20a-031b-44f5-9187-50a4d048cdab")
 		)
 		(pin "8"
-			(uuid "c6636f8b-694b-48f8-8600-9f60813481bd")
+			(uuid "097e9f56-88c6-49b0-a6c7-966e9b66a3e6")
 		)
 		(instances
 			(project "instrumento"
@@ -8497,19 +8486,19 @@
 			(uuid "331fdc75-a8cc-5377-a913-26b60ecb9f9a")
 		)
 		(pin "1"
-			(uuid "c3bbceaf-cc4c-4b8c-8675-ecd6fa8fc113")
+			(uuid "b724c7c3-d9fd-435c-8fb2-bffb19e979d9")
 		)
 		(pin "2"
-			(uuid "5cd01115-4c5d-4c3c-843b-fe2661b784a9")
+			(uuid "f85e737b-ae98-4f65-8a35-6d3182151d36")
 		)
 		(pin "3"
-			(uuid "a0400018-59b8-48f6-a834-8c60e3bab2bb")
+			(uuid "bb0ef642-2e57-4f98-91fc-a1e78dab5728")
 		)
 		(pin "4"
-			(uuid "276bf280-e187-4cf0-af4e-d2557dff17ce")
+			(uuid "ae2c9656-f440-42f2-baa5-fb3d02da21a5")
 		)
 		(pin "8"
-			(uuid "668437f5-fc1f-4d2f-941d-0e462975d7da")
+			(uuid "6952eae5-d23a-4cbb-be1a-20b9cad5a0e2")
 		)
 		(instances
 			(project "instrumento"
@@ -9428,19 +9417,19 @@
 			(uuid "6ac663c0-bb2c-5c75-9775-aceda642aa93")
 		)
 		(pin "5"
-			(uuid "72796caf-f93a-457e-bf19-30b84f23718b")
+			(uuid "001b5dc3-68a6-44ea-9f49-bfb59a623c7c")
 		)
 		(pin "6"
-			(uuid "62d1870f-1098-49e3-98e5-50f27378cf17")
+			(uuid "e111da2b-79c5-4fd4-947c-00e0ef7656b9")
 		)
 		(pin "7"
-			(uuid "1eb743b7-2c6d-4e44-bf1f-d393500594a8")
+			(uuid "7956ec68-8c91-4b74-ae3a-783f899185cd")
 		)
 		(pin "4"
-			(uuid "56d9c9c7-1de4-4f6b-8c9c-a670cce74fd9")
+			(uuid "c4b66697-63dd-4d29-a88f-d0bdc851f0e9")
 		)
 		(pin "8"
-			(uuid "42314a0d-5f67-4ad1-a31a-c7de0aa24363")
+			(uuid "6e582946-c71e-45b6-add1-73f5f474ca61")
 		)
 		(instances
 			(project "instrumento"

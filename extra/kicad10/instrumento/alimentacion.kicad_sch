@@ -3802,16 +3802,6 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 38.1) (xy 50.8 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4a4abb31-088e-5d49-9ccc-f499e973d741")
-	)
-	(wire
-		(pts
 			(xy 175.26 88.9) (xy 203.2 88.9)
 		)
 		(stroke
@@ -4062,7 +4052,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 38.1) (xy 45.72 38.1)
+			(xy 38.1 38.1) (xy 50.8 38.1)
 		)
 		(stroke
 			(width 0)
@@ -9908,7 +9898,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_0603_1608Metric"
+		(property "Footprint" "Inductor_SMD:L_0805_2012Metric"
 			(at 53.34 38.1 90)
 			(hide yes)
 			(show_name no)
@@ -9941,7 +9931,7 @@
 				)
 			)
 		)
-		(property "MPN" "GZ1608D601TF"
+		(property "MPN" "HCB2012KF-601T20"
 			(at 53.34 38.1 90)
 			(hide yes)
 			(show_name no)
@@ -9952,7 +9942,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Sunlord"
+		(property "Manufacturer" "TAI-TECH"
 			(at 53.34 38.1 90)
 			(hide yes)
 			(show_name no)
@@ -9963,7 +9953,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1002"
+		(property "LCSC" "C304329"
 			(at 53.34 38.1 90)
 			(hide yes)
 			(show_name no)

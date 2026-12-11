@@ -97,13 +97,13 @@ Modo de 2 V, referencia interna: AIN 0–2 V.
 
 DB0 (pin 8) = GPIO32 … DB7 (pin 1) = GPIO39. CLOCK = GPIO40 por 33 Ω. SLEEP (pin 15; activo en alto según la hoja de datos, con pull-down interno) = DAC_SLEEP del expansor, con 10 k a 3V3A: el DAC arranca apagado y W1 queda en 0 V hasta que el firmware lo habilita (despierta en ~3,25 ms con 100 nF en COMP2). REFLO, ACOM, DCOM a GND. Los pines NC (9–14 y 25) también a GND: la hoja de datos del MS9708 lo exige. REFIO 100 nF a GND. FSADJ 1,91 kΩ a GND (20 mA). COMP1 100 nF a AVDD; COMP2 100 nF a GND. AVDD = 3V3A, DVDD = 3V3. IOUTA e IOUTB con 49,9 Ω a GND.
 
-Salida: LMH6643MMX (±5VA) como amplificador diferencial: IOUTA → 1 k → (+), IOUTB → 1 k → (−); 4,53 k ∥ 3,3 pF de (+) a GND y de (−) a la salida. Salida → 49,9 Ω → BNC W1, con BAV199 a ±5VA del lado del conector. La otra mitad del operacional: (+) a GND, seguidor.
+Salida: LMH6643MMX (±5VA) como amplificador diferencial: IOUTA → 1 k → (+), IOUTB → 1 k → (−); 4,53 k ∥ 3,3 pF de (+) a GND y de (−) a la salida. Salida → 49,9 Ω 1 % en 2010 (750 mW, R709) → BNC W1, con BAV199 a ±5VA del lado del conector. La otra mitad del operacional: (+) a GND, seguidor.
 
 ## Alimentación
 
 | Riel | Cómo |
 |---|---|
-| +5V | USB-C → PTC ~0,75 A → ferrite |
+| +5V | USB-C → PTC ~0,75 A → ferrite FB401 (HCB2012KF-601T20, 0805, 600 Ω a 100 MHz) |
 | +3V3 | AP2112K-3.3 desde +5V |
 | +3V3A | segundo AP2112K-3.3 desde +5V |
 | +5VA | ferrite desde +5V |
