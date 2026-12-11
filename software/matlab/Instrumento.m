@@ -3,6 +3,7 @@ classdef Instrumento < handle
     % No necesita toolboxes. Protocolo: firmware/src/proto.h.
     %
     %   d = Instrumento("COM5");
+    %   d.setDivider(1, "x2");          % DIP posición 2 del CH1 en OFF
     %   d.configureScope(20e6, [1 2]);  d.setFrontend(1, 2);  d.setTrigger("ch1", 0.5);
     %   c = d.capture(1);  plot(c.t{1}, c.v{1})
     %   d.awgSine(10e3, 1);
@@ -19,11 +20,13 @@ classdef Instrumento < handle
         offs = [1000 1000]
         laChannels = 16
         interleave = false
+        atten = [20 20]          % factor del divisor de entrada de cada canal (según el DIP)
+        calDiv = struct("x20", [20 20], "x2", [1 1] * 1949.9 / 999.9)  % calibración guardada en el equipo
     end
     properties (Constant)
         PGA = [1 2 4 10]
-        RANGE = [20 10 5 2]
-        ATTEN = 20
+        DIV_X20 = 20            % DIP posición 2 ON (1 MΩ)
+        DIV_X2 = 1949.9 / 999.9 % DIP posición 2 OFF (~1,95 MΩ)
         DAC_LSB = 0.0005
         ADC_FS = 2.0
         AWG_FS = 4.5
@@ -38,6 +41,15 @@ classdef Instrumento < handle
             flush(obj.port);
             id = obj.ident();
             obj.sysHz = id.sysHz; obj.arenaBytes = id.arenaBytes; obj.laGpio = id.laGpio;
+            try                                  % factores calibrados (los guarda la biblioteca de Python)
+                cal = jsondecode(char(obj.cmd(0x50, uint8([]))));
+                if isfield(cal, "divider")
+                    if isfield(cal.divider, "x20"), obj.calDiv.x20 = cal.divider.x20(:)'; end
+                    if isfield(cal.divider, "x2"), obj.calDiv.x2 = cal.divider.x2(:)'; end
+                end
+            catch
+            end
+            obj.atten = obj.calDiv.x20;
         end
 
         function delete(obj)
@@ -89,13 +101,21 @@ classdef Instrumento < handle
             rate = obj.sysHz / (P * div) * (1 + interleave);
         end
 
+        function setDivider(obj, ch, mode, factor)
+            % Posición 2 del DIP del canal: "x20" (ON, ±20 V) o "x2" (OFF, ±2 V). El equipo no la lee.
+            % factor: valor del divisor (por defecto, el calibrado guardado en el equipo).
+            if nargin < 4, factor = obj.calDiv.(mode)(ch); end
+            obj.atten(ch) = factor;
+        end
+
         function setFrontend(obj, ch, rangeV, centerV)
             % Rango ±rangeV (sonda x1) y tensión en el centro de la pantalla.
             if nargin < 4, centerV = 0; end
-            g = find(obj.RANGE >= rangeV, 1, "last") - 1;
+            ranges = obj.atten(ch) ./ obj.PGA;
+            g = find(ranges * 1.03 >= rangeV, 1, "last") - 1;
             if isempty(g), g = 0; end
             obj.gain(ch) = g;
-            vpga = centerV * obj.PGA(g + 1) / obj.ATTEN;
+            vpga = centerV * obj.PGA(g + 1) / obj.atten(ch);
             obj.offs(ch) = min(4095, max(0, round((obj.ADC_FS / 2 + vpga) / 2 / obj.DAC_LSB)));
             obj.cmd(0x12, [uint8(obj.gain) le(uint16(obj.offs))]);
         end
@@ -110,7 +130,7 @@ classdef Instrumento < handle
             if t == 1, ch = levelOrChannel; end
             if t >= 3
                 c = t - 2;
-                vpga = levelOrChannel * obj.PGA(obj.gain(c) + 1) / obj.ATTEN;
+                vpga = levelOrChannel * obj.PGA(obj.gain(c) + 1) / obj.atten(c);
                 vadc = 2 * obj.offs(c) * obj.DAC_LSB - vpga;
                 level = min(255, max(0, floor(vadc / obj.ADC_FS * 256)));
             end
@@ -145,7 +165,7 @@ classdef Instrumento < handle
                 else
                     src = s; if obj.interleave, src = 1; end
                     vadc = (double(raw(:)) + 0.5) * obj.ADC_FS / 256;
-                    c.v{s} = (2 * obj.offs(src) * obj.DAC_LSB - vadc) * obj.ATTEN / obj.PGA(obj.gain(src) + 1);
+                    c.v{s} = (2 * obj.offs(src) * obj.DAC_LSB - vadc) * obj.atten(src) / obj.PGA(obj.gain(src) + 1);
                     c.t{s} = t;
                 end
             end

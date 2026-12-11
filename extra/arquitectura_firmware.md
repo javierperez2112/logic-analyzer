@@ -247,3 +247,14 @@ Decidido el 11/12/2026. Hardware en `boards/instrumento/DISENO.md`, "Medición d
 - Corte por sobrecorriente **por hardware**: ALERT (SOL, enclavado) baja el EN del LDO sin esperar al firmware (~0,2–0,3 ms, estimado).
 - El firmware desactiva la alarma 5 ms al encender V+ (para que la carga inicial de los capacitores no la dispare), lee el nodo EN por P17 (VSUP_EN_RD) cada 20 ms e informa el corte.
 - Límite por defecto 220 mA; la biblioteca usa 200 mA si no se indica otro.
+
+## 16. Divisor de entrada ÷20 / ÷2 por canal (DIP SW101/SW201, posición 2)
+
+El micro no lee el DIP: el usuario indica la posición en el software, por canal (`set_divider(ch, "x20" | "x2")` en Python, `setDivider` en MATLAB). Una posición mal indicada escala la lectura por ~10.
+
+| Divisor | DIP pos. 2 | Zin | Rangos (G1G0 = 00/01/10/11) |
+|---|---|---|---|
+| ÷20 | ON | 1 MΩ | ±20 / ±10 / ±5 / ±2 V |
+| ÷1,950 | OFF | ~1,95 MΩ | ±1,95 / ±0,975 / ±0,49 / ±0,195 V (nominal ±2/±1/±0,5/±0,2) |
+
+El factor de cada modo y canal es calibrable y se guarda en la flash del equipo (bloque de calibración, JSON). El firmware no cambia: trabaja en códigos del ADC.
