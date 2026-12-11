@@ -1,0 +1,58 @@
+; PIO programs of the instrumento firmware.
+; The ADC capture/clock program is generated at run time (capture.c) so that
+; its period and sampling phase can be changed.
+
+.pio_version 1
+
+; Logic capture: one sample per (div) sys cycles. Autopush at 32 bits.
+.program la16
+    in pins, 16
+
+.program la8
+    in pins, 8
+
+; Edge triggers: in_base = the watched GPIO. Run at clkdiv 1.
+.program trig_rise
+    wait 0 pin 0
+    wait 1 pin 0
+    irq set 0
+halt_r:
+    jmp halt_r
+
+.program trig_fall
+    wait 1 pin 0
+    wait 0 pin 0
+    irq set 0
+halt_f:
+    jmp halt_f
+
+; Waveform generator: 8 data bits then a rising edge on the DAC clock
+; (MS9708 latches on the rising edge). One sample every 2 cycles.
+.program awg
+.side_set 1
+.wrap_target
+    out pins, 8     side 0
+    nop             side 1
+.wrap
+
+; UART for the bridge (8N1), clkdiv = sys / (8 * baud).
+.program uart_tx
+.side_set 1 opt
+    pull            side 1 [7]
+    set x, 7        side 0 [7]
+tx_bit:
+    out pins, 1
+    jmp x-- tx_bit         [6]
+
+.program uart_rx
+rx_start:
+    wait 0 pin 0
+    set x, 7               [10]
+rx_bit:
+    in pins, 1
+    jmp x-- rx_bit         [6]
+    jmp pin rx_ok
+    wait 1 pin 0
+    jmp rx_start
+rx_ok:
+    push
