@@ -107,6 +107,20 @@ Prototipo sin diseñar nada: Primer 20K con su placa Dock (~USD 35), que trae un
 
 Antes de diseñar: contar en el esquemático cuántas E/S del módulo son de 3,3 V (algunos bancos trabajan a 1,5 V; hacen falta unas 75) y elegir el zócalo con la altura y la muesca correctas.
 
+#### Otras FPGA
+
+| | iCE40UP5K | iCE40HX4K | GW2A-18 (Primer 20K) | ECP5-25F (Colorlight i5) |
+|---|---|---|---|---|
+| LUT | 5,3K | 7,7K (con herramientas abiertas) | 20,7K | 24K |
+| RAM interna | 143 KB (SPRAM + EBR) | 16 KB | 103 KB | 126 KB |
+| Memoria externa | ninguna en el chip | hay que agregar SDRAM | 128 MB DDR3 en el módulo | 8 MB SDRAM de 32 bit en el módulo |
+| E/S | 39 | 107 (TQFP144) | 103 | ~106 |
+| Precio | 12,6 (sin stock) | 15,7 (sin stock) | módulo ~21 | módulo ~15–35 |
+| Flujo abierto | completo | completo | parcial | completo |
+
+- **iCE40:** bastante peor para este instrumento y no sale más barato. La UP5K es lenta (no llega a 100 MS/s) y tiene pocas patas. La HX4K sirve para una versión reducida (16 ch, ~8.000 muestras). En el fab, HX4K, HX8K y UP5K no tienen stock.
+- **ECP5 con módulo [Colorlight i5](https://github.com/wuxx/Colorlight-FPGA-Projects):** la alternativa si se quieren herramientas abiertas (yosys y nextpnr; LiteX para la SDRAM, LUNA para USB). Usa zócalo SODIMM DDR2 de 200 pines (USD 3,4). Es una placa reaprovechada con pinout relevado por la comunidad; verificar la tensión de las E/S.
+
 ### Descartadas
 
 | Opción | Por qué no |
