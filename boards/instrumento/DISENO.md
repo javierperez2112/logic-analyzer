@@ -7,7 +7,7 @@ RP2350B con ADC, front-end analógico y DAC externos. Se va a pedir al fab con e
 | Función | Objetivo |
 |---|---|
 | Analizador lógico | 16 canales, 100 MS/s (PIO hasta 150; más con overclock), 1,8–5 V; los dos bancos de 8 pueden ser salida |
-| Osciloscopio | 2 canales, 8 bit, 35 MS/s; 1 canal a 70 MS/s entrelazado; ±20 / ±10 / ±5 / ±2 V; 1 MΩ |
+| Osciloscopio | 2 canales, 8 bit, 35 MS/s; 1 canal a 70 MS/s entrelazado; modo ÷20: ±20 / ±10 / ±5 / ±2 V, 1 MΩ; modo ÷2: ±2 / ±1 / ±0,5 / ±0,2 V, ~2 MΩ (DIP por canal) |
 | Generador | 1 salida, 8 bit, ±4,5 V, 50 Ω, hasta unos MHz |
 | Extras | trigger analógico por hardware, fuente V+ 1,8 / 2,5 / 3,3 / 4,0 V, USB-C (12 Mbit) |
 
@@ -32,7 +32,7 @@ Al arrancar sus pines son entradas, así que las resistencias fijan el estado se
 
 | Bit | Señal | Resistencia |
 |---|---|---|
-| P00, P01 | CH1_G0, CH1_G1 | 10 k a GND (00 = ±20 V) |
+| P00, P01 | CH1_G0, CH1_G1 | 10 k a GND (00 = ×1: ±20 V en ÷20, ±2 V en ÷2) |
 | P02, P03 | CH2_G0, CH2_G1 | 10 k a GND |
 | P04 | ILV_SEL (1 = ADC2 mira CH1) | 10 k a GND |
 | P05, P06 | VSUP_S0, VSUP_S1 | 10 k a GND |
@@ -60,8 +60,12 @@ Por cada línea: conector → ESD (TPD4E05U06, junto al conector) → 220 Ω →
 
 ## Canal analógico (igual para CH1 y CH2)
 
-1. BNC KH-BNC50-3511 → jumper AC/DC (100 nF / 100 V en paralelo con un header de 2 pines; con el jumper puesto es DC).
-2. Divisor compensado: R1 = 2 × 475 k en serie (1206; el 953 k casi no tiene stock en el fab) con C1 = 10 pF C0G 100 V en paralelo; R2 = 49,9 k con C2 = 180 pF C0G a GND, más un capacitor DNP en paralelo para ajustar. Atenuación 1/20.
+1. BNC KH-BNC50-3511 → acople AC/DC: 100 nF / 100 V en serie, puenteado por la posición 1 del DIP SWx01 (ON = DC).
+2. Divisor compensado: R1 = 2 × 475 k en serie (1206; el 953 k casi no tiene stock en el fab) con C1 = 10 pF C0G 100 V en paralelo; R2 = 49,9 k con C2 = 180 pF C0G (más un capacitor DNP en paralelo para ajustar) hasta el nodo MID; de MID a GND, R3 = 2 × 475 k (1206) con C3 = 10 pF C0G 100 V en paralelo.
+   - **Atenuación conmutable** con la posición 2 del DIP (cortocircuita MID a GND): ON = ÷20 (Zin 1 MΩ, como antes); OFF = ÷1,95 (Zin 1,95 MΩ). Rangos en ÷2: ±2 / ±1 / ±0,5 / ±0,2 V para ×1 / ×2 / ×4 / ×10. El micro no lee la posición: el usuario elige el modo en el software.
+   - **DIP:** USAKRO DSHP-02-R (C7428604), 2 posiciones SPST, 50 VDC, 100 mA, aislación 100 MΩ, actuador empotrado (se mueve con una punta). Posición 1 = pines 1–4, posición 2 = pines 2–3. Footprint estándar `SW_DIP_SPSTx02_Slide_KingTek_DSHP02TS_W7.62mm_P1.27mm` (mismo land pattern). Va detrás del BNC, con la leyenda "1:AC/DC ON=DC / 2:÷20/÷2 ON=÷20".
+   - **Compensación (valores nominales, sin parásitos):** C1·R1 = 9,5 µs. En ÷20, R2·C2 = 8,98 µs (con C104 de ajuste se llega a 9,5). En ÷2, DC = 0,5128 y alta frecuencia C1/(C1 + C2∥serie C3) = 0,5136: compensado (error 0,2 %).
+   - **Con la capacidad de entrada real** (Cin ≈ 4 pF entre BAV199, AiP8072 y pista, en el nodo atenuado): en ÷20 suma a C2 (184 pF; C104 ≈ 6,8 pF la corrige). En ÷2 queda en paralelo con toda la pata de abajo y la ganancia en alta frecuencia baja a ~0,43 (≈17 % subcompensado: flancos redondeados). C3 solo actúa en ÷2, así que se ajusta aparte: con Cin = 4 pF, C3 ≈ 5,6 pF compensa. Elegir C3 (y C104) midiendo con una cuadrada de 1 kHz.
 3. Protección: BAV199 del nodo a +5VA y −5VA.
 4. **AiP8072SA8** (±5VA; máximo ±6 V; alternativa por stock: LTA6042XS8/R8, C18211641, mismo footprint), mitad A: buffer unitario.
 5. Mitad B: ganancia programable no inversora. Escalera desde la salida a GND: 499 → 249 → 150 → 100 Ω (E96, 1 %).
@@ -71,6 +75,8 @@ Por cada línea: conector → ESD (TPD4E05U06, junto al conector) → 220 Ω →
 9. A ADC2: **SN74LVC1G3157** (3V3A) elige entre salida CH2 (ILV_SEL = 0) y salida CH1 (ILV_SEL = 1) → 33 Ω → AIN, con 22 pF. Verificar el pinout del símbolo contra la hoja de datos.
 
 **Trigger:** un AiP3202SA8 (3V3A). Por canal: entrada − = salida del desplazador, entrada + = THRx, salida → TRIGx. La salida es alta cuando la señal de entrada supera el nivel.
+
+**Protección en ÷2:** el nodo atenuado sigue limitado por la BAV199 a ±5,x V (entrada ~±10 V antes de recortar); arriba de eso la corriente la limita R1 (950 k). El DIP aguanta 50 VDC.
 
 **Autocalibración:** header 1×3: CH1 – W1 – CH2 (jumper a un lado o al otro).
 
@@ -142,3 +148,13 @@ USD ~18 en componentes y ~22 la placa armada (estimado del hilo de BOM; sin setu
 - Test points como pads sin pieza.
 - Ningún pasivo menor que 0603 (pedido del usuario, 2026-12-11). Los que eran 0402 pasaron a 0603: 100 nF de desacople del RP2350B (CC0603KRX7R9BB104, 50 V X7R), 4,7 µF (CL10A475KO8NNNC, 16 V X5R: más capacidad efectiva a 3,3 V que el 0402 de 10 V) y los 33 Ω de los relojes (0603WAF330JT5E).
 - Modelos 3D de las piezas sin modelo en la librería de KiCad (USB-C, pulsadores, RP2350B, BNC, inductor) en `instrumento.3dshapes/`, STEP del catálogo del fab alineados por pads.
+- **Plan de capas y zonas (vale para toda la placa):**
+  - In1.Cu: GND entero, sin cortes, ranuras ni pistas.
+  - In2.Cu: alimentaciones por zonas (+3V3, +3V3A, ±5VA, +5V), ordenadas para poder extenderlas. Mientras tanto, pistas de 0,4 mm o más.
+  - El borde de los BNC es el lado analógico. CH1 y CH2 van detrás de su BNC, en línea. Los ADC quedan entre lo analógico y el RP2350: entradas hacia el front-end, salidas digitales hacia el micro. Analizador lógico y USB/alimentación en otros bordes.
+  - Ninguna pista digital cruza la zona analógica, ni en F.Cu ni en B.Cu.
+  - Señales analógicas en F.Cu sobre el plano GND de In1, cortas. El nodo de 1 MΩ (divisor y entrada + del buffer) lo más corto posible, sin cobre en F.Cu debajo del divisor y sin pistas cerca.
+  - Pour de F.Cu (si lo hay): GND, sin pasar debajo de pasivos, diodos, cristales ni LEDs; cosido a In1 con vías de 0,6/0,3 mm.
+  - Desacoples pegados a cada pin de alimentación, con su vía de masa al lado del pad.
+  - Señales de 0,2 mm, alimentación de 0,4 mm o más, vías de 0,6/0,3 mm.
+  - LM2776 y cualquier fuente conmutada lejos del front-end (para cuando se ubique la alimentación).

@@ -8,7 +8,7 @@
 	(property "Reference" "REF**"
 		(at 0 -1.9 0)
 		(layer "F.SilkS")
-		(uuid "697ba098-2c84-42b9-ac1f-9bf327dd5d09")
+		(uuid "e87321b2-cf38-4bd8-b130-eb3454aafeec")
 		(effects
 			(font
 				(size 1 1)
@@ -19,7 +19,7 @@
 	(property "Value" "AOTA-B201610S3R3-101-T"
 		(at 0 1.9 0)
 		(layer "F.Fab")
-		(uuid "9cd6f0a5-08fa-4c8d-b082-2af461bf958b")
+		(uuid "8a51e9d7-bc1a-4162-8796-5864e45b927c")
 		(effects
 			(font
 				(size 1 1)
@@ -31,7 +31,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "5d3d71f1-4b8d-4bf5-94ba-2e4491c8b588")
+		(uuid "d9066960-6615-4b53-8b29-9e2ca1fb6b36")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -42,7 +42,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "fc7b7a43-ba27-4206-923e-8e6c3ab7c6e4")
+		(uuid "e60b99d6-da65-47aa-8220-e15273f44ac6")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -60,7 +60,7 @@
 		)
 		(fill yes)
 		(layer "F.SilkS")
-		(uuid "554f6659-9b65-42ca-8581-8a38e97bc491")
+		(uuid "e68aab5f-9afa-450d-9336-0a76ed2f8fbb")
 	)
 	(fp_line
 		(start -1.75 -1.05)
@@ -70,7 +70,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "708b46d9-ee29-470f-81de-da933655f773")
+		(uuid "63951cf0-a3f7-4b26-b538-dce84118a017")
 	)
 	(fp_line
 		(start -1.75 1.05)
@@ -80,7 +80,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "4d3d4114-d258-446c-a34f-c8d74fc71aa6")
+		(uuid "7d88a06f-8bb8-4007-8751-88951cf7cf2f")
 	)
 	(fp_line
 		(start 1.75 -1.05)
@@ -90,7 +90,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "041bb74f-69f9-4f46-93cf-638ff0de678c")
+		(uuid "19b8d997-137f-448a-a758-74b6b1f18f84")
 	)
 	(fp_line
 		(start 1.75 1.05)
@@ -100,7 +100,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "303a2d1d-ef4c-4172-97a8-a4843bdbb5ca")
+		(uuid "6c611989-188c-4571-bcef-4a94db5225e2")
 	)
 	(fp_line
 		(start -1 -0.8)
@@ -110,7 +110,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "e8387d65-979d-4894-ba4c-e27ed4b9d965")
+		(uuid "979e9ce8-41a2-46c5-af7b-c9f4683920c4")
 	)
 	(fp_line
 		(start -1 0.8)
@@ -120,7 +120,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "eb29e737-5198-4227-b99f-b3351dfda19e")
+		(uuid "b7545489-7e1a-48dc-8650-ba1b5df73623")
 	)
 	(fp_line
 		(start 1 -0.8)
@@ -130,7 +130,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "7c8c6c44-eab4-41cd-8934-c16ec80951e8")
+		(uuid "f0d29dcc-88f7-4acc-805e-1613f73ea9e7")
 	)
 	(fp_line
 		(start 1 0.8)
@@ -140,19 +140,19 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "412c1986-adb6-436b-8918-fc40d96d86c3")
+		(uuid "bf198009-b95f-4291-be62-0b500a2c725d")
 	)
 	(pad "1" smd rect
 		(at -1 0)
 		(size 1 1.6)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "406dedd9-f750-4c60-9d81-80b36c104a2b")
+		(uuid "57d58c9f-6906-49f7-a274-6f8fad2144cf")
 	)
 	(pad "2" smd rect
 		(at 1 0)
 		(size 1 1.6)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "29d0d5c3-53fd-4918-b7e7-a37c74de806f")
+		(uuid "761622ed-b712-4eff-9725-9188dd400076")
 	)
 	(embedded_fonts no)
 	(model "${KIPRJMOD}/instrumento.3dshapes/L_Abracon_AOTA-B201610.step"
