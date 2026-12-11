@@ -8242,7 +8242,7 @@
 		(layer "F.Cu")
 		(uuid "1d66e562-13d0-4545-8b0b-dcd636684e22")
 		(transform
-			(translate 19.8 16.185)
+			(translate 20.2 16.185)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -8291,6 +8291,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "DSHP-02-R"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3c56531f-adba-4a3e-a30c-7c2dc4245e83")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -61689,6 +61702,30 @@
 		(fill no)
 		(layer "Edge.Cuts")
 		(uuid "a7e19a92-b74a-48f9-b0f0-b9972bca8776")
+	)
+	(gr_text "1:AC/DC ON=DC"
+		(at 15.6 19.45 0)
+		(layer "F.SilkS")
+		(uuid "21efb74c-c047-4b27-9557-c4a8c90fadd2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "2:÷20/÷2 ON=÷20"
+		(at 15.6 20.85 0)
+		(layer "F.SilkS")
+		(uuid "382a60d1-e972-424a-afa4-c9c71ca2cdde")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left)
+		)
 	)
 	(gr_text "Canal CH1"
 		(at -0.4 109.20175 0)
