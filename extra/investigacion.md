@@ -1,0 +1,165 @@
+# Instrumento USB (analizador lógico + osciloscopio + generador): investigación
+
+Fecha: 11/12/2026. Los precios son en USD, sin envío ni impuestos, y cambian.
+Los precios de chips son del stock del fab ese día (1 unidad).
+
+## 1. Conclusión
+
+- **Si solo querés un analizador lógico, no conviene diseñarlo.** El WeAct Logic Analyzer V2 cuesta unos USD 10 (16 canales, 200 MHz, USB 3.0).
+- Lo que falta en el mercado barato es un **instrumento integrado**: analizador bueno + osciloscopio con entrada decente + generador + fuente, con un solo programa. Por debajo de los USD 230 no encontré ninguno que haga bien las cuatro cosas.
+- **Recomendación:** basarlo en el **CH32H417** (WCH), validando antes con la placa de USD 10. Plan B: **RP2350B**.
+
+## 2. Qué existe
+
+### Comerciales
+
+| Equipo | Precio aprox. | Lógico | Analógico | Otros |
+|---|---|---|---|---|
+| Clon FX2 ("Saleae 8") | 5–10 | 8 ch, 24 MHz | – | sigrok |
+| Sipeed SLogic Combo 8 | 12–17 | 8 ch, 80 MHz | – | debugger, UART |
+| WeAct LA V2 | ~10 | 16 ch, 200 MHz (USB3); 20 MHz (USB2) | – | UART, CMSIS-DAP; firmware cerrado |
+| Sipeed SLogic 16U3 | 59–70 | 16 ch, 200 MHz (800 MHz con 4) | – | USB 3.0 |
+| DSLogic Plus | 149 | 16 ch, hasta 400 MHz | – | 256 Mbit de memoria |
+| Saleae Logic 8 | 499 | 8 ch | 8 ch | software muy pulido |
+| EspoTek Labrador | ~29 | 2 ch, 3 MS/s | 2 ch, 750 kS/s | generador 1 MS/s, fuente |
+| Flea-Scope | 18–25 | sí | 18 MS/s | corre en el navegador |
+| PSLab | 60–90 | 4 ch, 4 MHz | 4 ch, 2 MS/s | educativo |
+| Picotronix (crowdfunding) | desde 134 | 8–14 ch | 2 ch | 2× Pico 2, pantalla |
+| ADALM2000 | 230–260 | 16 DIO | 2 ch, 100 MS/s, 12 bit | generador, Scopy |
+| Analog Discovery 3 | 379 (249 académico) | 16 DIO | 2 ch, 125 MS/s, 14 bit, 30 MHz con BNC | generador 12 MHz, fuentes ±5 V |
+
+Para referencia de costo: el AD2 usa una FPGA Spartan-6, ADC AD9648 y DAC AD9717. Con un microcontrolador no se llega a eso.
+
+### Proyectos abiertos que sirven de base
+
+| Proyecto | Chip | Qué hace | Licencia |
+|---|---|---|---|
+| [Analizador Q2H2](https://oshwhub.com/q2h2/project_bszkxrnf) | CH32H417 | 16 ch a 200 MHz + 2 entradas analógicas de 20 MS/s (de a una), umbral 0,8–2,3 V, software basado en PulseView | GPL-3.0 |
+| [Port WEU6](https://github.com/P1nkDog/U3LogicAnalyzer-WEU6) | CH32H417WEU6 | El anterior en el encapsulado QFN68 | no declarada |
+| [U3LogicAnalyzer](https://github.com/vanbwodonk/U3LogicAnalyzer) | PC | PulseView con soporte CH32H417 | GPL-3.0 |
+| [PocketDebugKit](https://github.com/Val1ent/PocketDebugKit) | CH32H417 | GUI en PySide6, 19 decodificadores, patrones; muestreo lento (1 MHz), pre-1.0 | GPL-3.0 |
+| [gusmanb/logicanalyzer](https://github.com/gusmanb/logicanalyzer) | RP2040/RP2350 | 24 ch, 100 MS/s (400 en ráfaga con overclock), entradas 1,65–5,5 V | GPL-3.0 |
+| [sigrok-pico](https://github.com/pico-coder/sigrok-pico) | RP2040/RP2350 | lógico + analógico en PulseView; driver ya integrado a sigrok | – |
+| [PicoLab](https://github.com/CoretechR/PicoLab) | RP2350B | scope 4 ch (~400 kHz), lógico 8 ch 100 MS/s, fuente; interfaz web | GPL-3.0 |
+| [G474 Swiss Knife](https://github.com/Dark2C/STM-G474-Signal-Swiss-Knife) | STM32G474 | scope, lógico 1 ch, FFT, generador; GUI en Python | MIT |
+| [ProbePen](https://github.com/clowrey/probepen-ai) | RP2354B + AD9288 | scope 2 ch de hasta 75–125 MS/s (diseño, **no fabricado ni probado**) | GPL-3.0 |
+
+Si reutilizás código GPL, lo tuyo que lo incluya también tiene que ser GPL.
+
+## 3. Opciones de diseño
+
+El cuello de botella es el **USB**. Full Speed da ~1 MB/s: solo permite capturar a RAM y después enviar. High Speed da ~40 MB/s. USB 3.0 permite enviar en continuo a cientos de MB/s.
+
+### A. RP2350B ("el seguro")
+
+- Chip USD 1,28. QFN80, fácil de soldar con stencil. Documentación y comunidad excelentes. PIO ideal para capturar.
+- Lógico: 16 ch, 100 MS/s (más con overclock). Profundidad limitada a la RAM interna (520 KB). La PSRAM externa es demasiado lenta para esas velocidades.
+- Scope: el ADC interno (500 kS/s, ~9 bits efectivos) no alcanza. Con 2× MS9280 (10 bit, 35 MS/s, USD 1,54 c/u) mejora mucho, pero los 48 pines quedan muy justos.
+- Contra: USB Full Speed.
+- Usar revisión A3 o A4 del chip: las anteriores tienen el error E9 de fuga en las entradas.
+
+### B. STM32G474 ("analógico primero")
+
+- Chip USD 4–5. 5 ADC de 12 bit a 4 MS/s, DAC internos, comparadores (trigger analógico real) y operacionales.
+- El mejor scope/generador de baja frecuencia (audio, control, potencia) con menos componentes.
+- Contra: analizador lógico flojo (del orden de 10–20 MS/s) y USB Full Speed. No encaja con tu prioridad.
+
+### C. CH32H417 ("el que más da por el precio") — recomendado
+
+- Chip USD 3,32 (CH32H417WEU6, QFN68, 196 en stock). RISC-V de doble núcleo a 400 MHz, 896 KB de RAM, USB 3.0 y 2.0 HS.
+- Interfaz paralela rápida (UHSIF), HSADC de 10 bit a 20 MS/s, 2 ADC de 12 bit, 2 DAC de 12 bit, 3 operacionales/comparadores.
+- Lógico: 16 ch en continuo a la PC. Un port recomienda 162,5 MHz como máximo con 16 ch (200 MHz con 8), porque 16 ch × 200 MHz supera lo que sostiene USB 3.0. Es un límite calculado, no una medición.
+- Scope: 20 MS/s, o sea ~5 MHz de ancho de banda útil.
+- Ya hay firmware abierto del analizador.
+- Contras: chip nuevo, manual técnico solo en chino, comunidad chica, y el USB 3.0 exige 4 capas con impedancia controlada y buen ruteo. En QFN68 el bus paralelo es de 16 bits, así que no entran a la vez 16 canales lógicos y un ADC externo.
+
+### Descartadas
+
+| Opción | Por qué no |
+|---|---|
+| FPGA + MCU | Es lo más capaz, pero deja de ser "con un microcontrolador" y suma mucha complejidad |
+| Cypress FX2LP | Viejo y caro en el fab (USD 10,7 el chip) |
+| ESP32-P4 | Atractivo (32 MB de PSRAM, USB HS), pero QFN104 de paso 0,35 mm, sin stock y solo ensamblado estándar |
+| STM32H7 | Caro (USD 11+). H723 solo FS sin PHY externo; H7R3 con HS casi sin stock |
+| AT32F405 / CH32V305 | Baratos y con USB HS, pero poca RAM y capturan bastante más lento |
+
+## 4. Funciones propuestas (opción C)
+
+| Función | Objetivo realista |
+|---|---|
+| Analizador lógico | 16 ch, 1,8–5 V, umbral según VREF, protegido, 100–160 MS/s |
+| Osciloscopio | 2 ch (a verificar si pueden ser simultáneos), 10 bit, 20 MS/s, ~5 MHz, 1 MΩ, sondas ×1/×10, ±20 V |
+| Generador | 1 salida ±5 V desde el DAC interno (velocidad a verificar) + cuadrada/PWM rápida |
+| Fuente | 1 positiva programable 0,8–5 V; −5 V opcional |
+| Casi gratis en firmware | UART-USB, maestro I2C/SPI, programador SWD (CMSIS-DAP), frecuencímetro, generador de patrones |
+| Solo en software | decodificadores de protocolos, FFT, Bode (generador + scope), mediciones |
+
+No tiene aislación: la masa es la de la PC (igual que el Analog Discovery). La punta aislada de `diff-probe` sería un buen accesorio.
+
+```
+sondas digitales ─ R serie + ESD ─ SN74LVC8T245 (VREF ajustable) ─ 16 bit ─┐
+CH1/CH2 ─ atenuador ×1/×10 ─ buffer ─ ganancia y offset ─ HSADC ───────────┤
+W1 ◄─ amplificador ±5 V ◄─ filtro ◄─ DAC ──────────────────────────────────┤ CH32H417 ─ USB ─ PC
+V+ ◄─ regulador programable ───────────────────────────────────────────────┤
+header: UART, I2C, SPI, SWD, PWM ──────────────────────────────────────────┘
+```
+
+## 5. Costo estimado (componentes, 1 unidad)
+
+Estimación, no es un BOM cerrado.
+
+| Bloque | A (RP2350B) | B (G474) | C (CH32H417) |
+|---|---|---|---|
+| Micro + memoria | 3 | 5 | 4 |
+| Entradas digitales | 2 | 1 | 2 |
+| Front-end analógico | 12 | 5 | 8 |
+| Generador | 4 | 2 | 3 |
+| Fuentes | 4 | 3 | 4 |
+| Conectores, pasivos, varios | 5 | 4 | 5 |
+| **Total** | **~30** | **~20** | **~26** |
+
+Además: PCB de 4 capas (5 unidades), stencil, envío e impuestos. La primera tanda, con componentes para 2 placas, queda en el orden de **USD 100–150**.
+
+Precios sueltos verificados: SN74LVC8T245 0,33; OPA2356 2,52; AD9288-80 10,54; MS9280 1,54; 3PD9708E (DAC 125 MS/s) 3,07; TLV3501 1,85; APS6404L (PSRAM 8 MB) 4,28.
+
+**Mejora "Pro" (después):** AD9288 (2 ch, 8 bit, 80–100 MS/s, +USD 11–13) compartiendo el bus con el analizador mediante multiplexado.
+
+## 6. Software en la PC
+
+- **WaveForms (Digilent) no se puede usar:** solo funciona con hardware Digilent.
+- **PulseView/sigrok:** sirve desde el primer día para el analizador (fork CH32H417). Como scope es incómodo, y las versiones oficiales están muy atrasadas (la última es de 2019).
+- **App propia (recomendado):** Python + PySide6 + pyqtgraph, con paneles tipo WaveForms y reutilizando los decodificadores de sigrok.
+- **Web (WebUSB):** sin instalar nada, pero solo Chrome/Edge.
+- **Scopy:** posible si el equipo se presenta como dispositivo IIO (libtinyiiod). Es más rebuscado.
+- **MATLAB:** un protocolo tipo SCPI por puerto serie USB y una clase en MATLAB (`serialport`) permiten controlarlo sin toolboxes extra.
+- **Windows:** usar descriptores WinUSB para no instalar drivers.
+
+## 7. Plan propuesto
+
+0. **Validar (USD ~10 + envío):** comprar un WeAct V2, probarlo, compilar el firmware abierto de Q2H2 y medir la velocidad real. Si el chip resulta un dolor, pasar a la opción A.
+1. **Placa rev. A:** micro, USB, 16 entradas digitales protegidas y todo lo analógico en un bloque separado.
+2. **Osciloscopio y generador:** firmware y calibración. Simular el front-end en MATLAB.
+3. **Programa unificado** y librería para MATLAB.
+
+## 8. Cosas sin verificar
+
+- Que el HSADC permita 2 canales simultáneos y la velocidad real del DAC del CH32H417: leer el manual antes de diseñar.
+- Que el firmware de Q2H2 compile y rinda lo anunciado.
+- El SN74LVC8T245 trabaja desde 1,65 V y pierde velocidad con tensiones bajas: confirmar en la hoja de datos que alcanza, o elegir otro traductor (para 1,2 V hace falta otro).
+
+## 9. Si lo que querés es el instrumento ya
+
+El Analog Discovery 3 con precio académico (USD 249) o el ADALM2000 son mejores que cualquier versión casera. En Argentina, según guías de terceros, el courier tiene franquicia de USD 400 por envío, hasta 5 por año (verificar en ARCA).
+
+## Fuentes
+
+- [Analog Discovery 3](https://digilent.com/blog/whats-different-with-the-analog-discovery-3/), [hoja de datos](https://files.digilent.com/datasheets/Analog-Discovery-3-Datasheet.pdf)
+- [ADALM2000](https://www.analog.com/en/ADALM2000.html)
+- [WeAct LA V2 (CNX)](https://www.cnx-software.com/2026/11/12/weact-logic-analyzer-v2-a-10-usb-3-0-logic-analyzer-board-compatible-with-sigrok-pulseview/), [repo](https://github.com/WeActStudio/WeActStudio.LogicAnalyzerV2)
+- [CH32H417 (CNX)](https://www.cnx-software.com/2026/01/03/wch-ch32h417-dual-core-risc-v-mcu-offers-usb-3-0-500mb-s-uhsif-and-fast-ethernet-interfaces/)
+- [SLogic 16U3](https://www.cnx-software.com/2025/11/12/69-sipeed-slogic16u3-low-cost-logic-analyzer-supports-3-2-gbps-bandwidth-150-protocols/), [SLogic Combo 8](https://www.dfrobot.com/product-2784.html)
+- [DSLogic Plus](https://www.dreamsourcelab.com/shop/logic-analyzer/dslogic-plus/), [Saleae](https://store.saleae.com/products/logic-8)
+- [Labrador](https://espotek.com/), [Flea-Scope](https://hackaday.io/project/192598-flea-scope-usb-oscilloscope-18-18-msps-webusb), [PSLab](https://us.pslab.io/), [Picotronix](https://www.cnx-software.com/2026/10/28/picotronix-modular-oscilloscope-and-logic-analyzer-features-two-raspberry-pi-pico-2-boards/)
+- [RP2350 A4 y error E9](https://www.cnx-software.com/2025/07/29/raspberry-pi-rp2350-a4-stepping-fixes-e9-gpio-erratum-9-glitching-bugs-introduces-2mb-flash-variants/)
+- [Soporte MATLAB para Analog Discovery](https://es.mathworks.com/sp_DADISCOVER), [Scopy](https://github.com/analogdevicesinc/scopy/releases)
+- [Franquicia courier 2026](https://comprarenelexterior.com.ar/guias/impuestos-importacion-guia-completa/)
