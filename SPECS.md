@@ -1,6 +1,6 @@
 # Instrumento USB: especificaciones
 
-Última actualización: 11/12/2026 · Estado: esquemático terminado (rev A, ERC sin errores); falta el layout.
+Última actualización: 11/12/2026 · Estado: esquemático terminado (rev A, ERC sin errores); layout en curso (canal 1 ruteado).
 
 Qué puede hacer el equipo, visto desde afuera. El detalle de diseño (piezas, pines, valores) está en `boards/instrumento/DISENO.md`, y el del firmware en `extra/arquitectura_firmware.md`. Todo sale de hojas de datos y cálculos: todavía no se simuló ni se midió nada.
 
@@ -14,7 +14,7 @@ Qué puede hacer el equipo, visto desde afuera. El detalle de diseño (piezas, p
 | Conexión a la PC | USB-C, 12 Mbit/s (captura a memoria y después envía) |
 | Alimentación | por USB (5 V) |
 | Placa | 4 capas, como máximo 100 × 100 mm |
-| Costo por placa armada | ~USD 23, estimado (objetivo: menos de USD 25, sin setup fee ni compras mínimas) |
+| Costo por placa armada | ~USD 24,60, estimado (objetivo: menos de USD 25, sin setup fee ni compras mínimas) |
 
 ## Analizador lógico
 
@@ -43,7 +43,7 @@ Qué puede hacer el equipo, visto desde afuera. El detalle de diseño (piezas, p
 | Ancho de banda útil | ~6 MHz en ±2 V, más en los otros rangos (limitado también por la velocidad de muestreo) |
 | Rangos | ±20, ±10, ±5 y ±2 V (atenuador ÷20); ±2, ±1, ±0,5 y ±0,2 V (atenuador ÷2) |
 | Impedancia de entrada | 1 MΩ con ÷20 (sirve para puntas ×10); ~2 MΩ con ÷2 (usar punta ×1) |
-| Acople y atenuador | interruptores deslizantes por canal, en el borde de la placa: AC/DC y ÷20/÷2. El micro no los lee: el modo se indica en el software |
+| Acople y atenuador | un DIP switch de 2 posiciones y 50 V por canal, detrás del BNC (se mueve con una punta): 1 = AC/DC (ON = DC), 2 = ÷20/÷2 (ON = ÷20). El micro no lo lee: el modo se indica en el software |
 | Profundidad | ~225.000 muestras por canal con los dos; ~450.000 con uno o entrelazado |
 | Trigger | analógico por hardware (comparador, nivel ajustable) o desde el analizador lógico, con la posición exacta en los datos |
 | Conectores | BNC |
@@ -86,4 +86,4 @@ Qué puede hacer el equipo, visto desde afuera. El detalle de diseño (piezas, p
 - RAM externa y USB de alta velocidad (se evaluaron; se descartaron por costo). La PSRAM queda como footprint sin montar.
 - Aislación (la masa es la de la PC).
 - 4 canales de osciloscopio (se evaluó y se descartó por costo).
-- Acople AC/DC, atenuador y autocalibración controlados por software (son interruptores y un jumper).
+- Acople AC/DC, atenuador y autocalibración controlados por software (son DIP switches y un jumper).
