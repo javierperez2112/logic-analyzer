@@ -224,13 +224,19 @@ for pin, n in (('6', 'OFFS1'), ('7', 'OFFS2')):
     rs = [r for r, p, f, v in neighbours(m) if r.startswith('R')]
     if not (rs and any(short(pinnet[(rs[0], q)]) == n for q in '12')):
         errors.append('MCP %s -> 1k -> %s no verificado' % (pin, n))
-# J_LA connector
-j = [r for r, c in comps.items() if c['lib'] == 'Conn_02x12_Odd_Even'][0]
-for i in range(8):
-    on_net('LA%d_J' % i, j, 1 + i, 'J_LA')
-    on_net('LA%d_J' % (8 + i), j, 11 + i, 'J_LA')
-for p, n in (('9', 'GND'), ('10', 'GND'), ('19', 'GND'), ('20', 'GND'), ('24', 'GND'), ('21', 'VREF'), ('22', 'V+'), ('23', '+5V')):
-    expect(j, p, n, 'J_LA pin ' + p)
+# conectores del analizador: J501 (LA0-7), J502 (LA8-15) 2x05, J503 1x04 de alimentacion
+js = sorted(r for r, c in comps.items() if c['lib'] == 'Conn_02x05_Odd_Even')
+assert len(js) == 2, js
+for jr, n0 in zip(js, (0, 8)):
+    for pin, k in (('1', 0), ('2', 1), ('3', 2), ('4', 3), ('7', 4), ('8', 5), ('9', 6), ('10', 7)):
+        on_net('LA%d_J' % (n0 + k), jr, pin, jr)
+    expect(jr, '5', 'GND', jr + ' pin 5'); expect(jr, '6', 'GND', jr + ' pin 6')
+ja = [r for r, c in comps.items() if c['lib'] == 'Conn_01x04'][0]
+for p, n in (('1', 'VREF'), ('2', 'V+'), ('3', '+5V'), ('4', 'GND')):
+    expect(ja, p, n, 'J_ALIM pin ' + p)
+# LED de direccion: catodo en la red DIR, anodo -> 1k -> +3V3
+for led, dn in (('D501', 'LA_DIR_L'), ('D502', 'LA_DIR_H')):
+    expect(led, '1', dn, led + ' K')
 
 # MPN on every BOM symbol
 for r, c in sorted(comps.items()):

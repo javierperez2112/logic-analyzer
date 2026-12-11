@@ -104,7 +104,7 @@ def main():
     fps = {}
     for a in get(api, doc, 'KOT_PCB_FOOTPRINT'):
         f = FI(); a.Unpack(f); fps[f.reference_field.text.text.text] = f
-    gone = sorted(r for r in fps if r not in comps)
+    gone = sorted(r for r in fps if r not in comps and not (r[0] == 'H' and r[1:].isdigit()))
     new = sorted(r for r in comps if r not in fps)
     # pads whose net changed
     Pad = M('kiapi.board.types.Pad')

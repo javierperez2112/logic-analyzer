@@ -23,7 +23,7 @@ def rn(sh, key, x, y, lefts, rights, lkind='local', rkind='local', rcol=None, lc
     return r
 
 
-def bank(sh, x0, y0, n0, suffix, dirnet, oenet):
+def bank(sh, x0, y0, n0, suffix, dirnet, oenet, led_refs):
     names = list(range(n0, n0 + 8))
     J = ['LA%d_J' % n for n in names]
     A = ['LA%d_A' % n for n in names]
@@ -53,11 +53,20 @@ def bank(sh, x0, y0, n0, suffix, dirnet, oenet):
     sh.label(oenet, (p[0] - 35.56, p[1]), 'L', 'global', 'input')
     # DIR: dropped below the IC so its pull-up does not cross OE#
     p = u['2']
-    yd = p[1] + 10.16
+    yd = p[1] + 17.78
     sh.wire(p, (p[0] - 7.62, p[1]), (p[0] - 7.62, yd), (p[0] - 27.94, yd), color=COL['ctl'])
     r = two(sh, 'R10k', (p[0] - 15.24, yd), 'U', side='R')
     pwr(sh, 'VIO', r[2])
     sh.label(dirnet, (p[0] - 27.94, yd), 'L', 'global', 'input')
+    # LED de direccion: +3V3 -> 1k -> LED -> red DIR. DIR en 0 (B->A, salida hacia el conector) = LED encendido.
+    xl = p[0] - 21.59
+    pwr(sh, '+3V3', (xl, yd - 10.16))
+    rl = two(sh, 'R1k', (xl, yd - 10.16), 'D', side='L', ref=led_refs[0])
+    dl = part(sh, 'LED', 'Device:LED_Small', xl, yd - 2.54, rot=90, prefix='D', value='rojo',
+              refpos=(-1.5, -1.0, 'right'), valpos=(-1.5, 1.2, 'right'))
+    sh.wire(rl[2], dl['2'])
+    sh.wire(dl['1'], (xl, yd))
+    sh.text('LED encendido = DIR en 0 = SALIDA', xl - 6.0, yd + 3.0, color=BOX['note'])
     # supplies
     va, vb = u['1'], u['23']
     e = stub(sh, va, (0, -1), 7.62)
@@ -69,34 +78,32 @@ def bank(sh, x0, y0, n0, suffix, dirnet, oenet):
     sh.wire((vb[0], vb[1] - 2.54), (vb[0] + 7.62, vb[1] - 2.54))
     decap(sh, 'C100n', vb[0] + 7.62, vb[1] - 2.54)
     pin_gnd(sh, u, '11')
-    sh.rect(x0, y0 - 12.7, x0 + 177.8, y0 + 71.12, BOX['la'],
+    sh.rect(x0, y0 - 12.7, x0 + 177.8, y0 + 83.82, BOX['la'],
             'Canales %d-%d: 220R -> 74LVC8T245 (A = VIO, B = 3V3) -> 220R -> GPIO' % (n0, n0 + 7))
 
 
 def build(sh):
-    # connector
+    # conectores: dos tiras 2x5 (una por banco) + 1x4 de alimentacion
     X, Y = 58.42, 55.88
-    j = part(sh, 'H2x12', 'Connector_Generic:Conn_02x12_Odd_Even', X, Y, prefix='J', value='J_LA 2x12',
-             refpos=(1.27, -16.5, None), valpos=(1.27, 19.0, None))
-    pinnet = {}
-    for i in range(8):
-        pinnet[str(1 + i)] = 'LA%d_J' % i
-        pinnet[str(11 + i)] = 'LA%d_J' % (8 + i)
-    for p in ('9', '10', '19', '20', '24'):
-        pinnet[p] = 'GND'
-    for p, net in pinnet.items():
-        if net == 'GND':
-            e = stub(sh, j[p], j.out(p), 5.08 if p == '24' else 22.86)
+    for n0, xc in ((0, X - 24.0), (8, X + 24.0)):
+        j = part(sh, 'H2x05', 'Connector_Generic:Conn_02x05_Odd_Even', xc, Y - 14.0, prefix='J',
+                 value='LA %d-%d' % (n0, n0 + 7), refpos=(0, -10.0, None), valpos=(0, 10.0, None))
+        pn = {'1': n0, '2': n0 + 1, '3': n0 + 2, '4': n0 + 3, '7': n0 + 4, '8': n0 + 5, '9': n0 + 6, '10': n0 + 7}
+        for pin in ('1', '2', '3', '4', '7', '8', '9', '10'):
+            lab(sh, j, pin, 'LA%d_J' % pn[pin], L=5.08, color=COL['la'])
+        for pin in ('5', '6'):
+            e = stub(sh, j[pin], j.out(pin), 15.24)
             gnd(sh, e)
-        else:
-            lab(sh, j, p, net, L=5.08, color=COL['la'])
-    lab(sh, j, '21', 'VREF', L=5.08, kind='global')
-    e = stub(sh, j['22'], j.out('22'), 33.02)
+    j = part(sh, 'H1x04', 'Connector_Generic:Conn_01x04', X, Y + 6.0, prefix='J', value='ALIM',
+             refpos=(2.0, -3.0, 'left'), valpos=(2.0, 11.5, 'left'))
+    lab(sh, j, '1', 'VREF', L=5.08, kind='global')
+    e = stub(sh, j['2'], j.out('2'), 15.24)
     pwr(sh, 'V+', e)
-    e = stub(sh, j['23'], j.out('23'), 30.48)
+    e = stub(sh, j['3'], j.out('3'), 25.4)
     pwr(sh, '+5V', e)
-    sh.rect(X - 40.64, Y - 33.02, X + 43.18, Y + 33.02, BOX['la'], 'Conector J_LA (2x12, 2,54 mm)')
-    sh.text('1-8: LA0-LA7   11-18: LA8-LA15\n9, 10, 19, 20, 24: GND\n21: VREF   22: V+   23: +5V', X - 38.0, Y + 24.0, color=BOX['note'])
+    pin_gnd(sh, j, '4', 5.08)
+    sh.rect(X - 46.0, Y - 33.02, X + 48.0, Y + 33.02, BOX['la'], 'Conectores: LA 0-7, LA 8-15 (2x5, 2,54 mm) y ALIM (1x4)')
+    sh.text('2x5: 1=LA0 2=LA1 3=LA2 4=LA3 5,6=GND 7=LA4 8=LA5 9=LA6 10=LA7\n(banco B igual con LA8-LA15)\nALIM: 1=VREF  2=V+  3=+5V  4=GND', X - 43.0, Y + 22.0, color=BOX['note'])
 
     # ESD
     esd_nets = [['LA%d_J' % (4 * k + i) for i in range(4)] for k in range(4)] + [['VREF', 'V+', None, None]]
@@ -121,8 +128,8 @@ def build(sh):
     sh.rect(106.68, 20.32, 106.68 + 5 * 55.88 - 2.54, 58.42, BOX['la'],
             'ESD TPD4E05U06 (junto al conector)')
 
-    bank(sh, 106.68, 81.28, 0, 'L', 'LA_DIR_L', '~{LA_OE_L}')
-    bank(sh, 106.68, 167.64, 8, 'H', 'LA_DIR_H', '~{LA_OE_H}')
+    bank(sh, 106.68, 81.28, 0, 'L', 'LA_DIR_L', '~{LA_OE_L}', ('R506',))
+    bank(sh, 106.68, 180.34, 8, 'H', 'LA_DIR_H', '~{LA_OE_H}', ('R507',))
 
     # VIO selection
     x0, y0 = 17.78, 104.14
