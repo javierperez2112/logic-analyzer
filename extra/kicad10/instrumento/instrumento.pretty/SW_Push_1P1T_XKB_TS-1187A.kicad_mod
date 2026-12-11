@@ -1,7 +1,7 @@
 (footprint "SW_Push_1P1T_XKB_TS-1187A"
 	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "10.99")
+	(generator_version "10.0")
 	(layer "F.Cu")
 	(descr "SMD Tactile Switch, http://www.helloxkb.com/public/images/pdf/TS-1187A-X-X-X.pdf")
 	(tags "SPST Tactile Switch")

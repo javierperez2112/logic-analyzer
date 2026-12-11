@@ -1,0 +1,14 @@
+#VRML V2.0 utf8
+# Punto de prueba SMD D1.5 mm: disco de 0,05 mm de alto (estano). 1 unidad VRML = 2,54 mm (convencion de KiCad).
+Transform {
+  rotation 1 0 0 1.5707963
+  translation 0 0 0.00984
+  children [
+    Shape {
+      appearance Appearance {
+        material Material { diffuseColor 0.78 0.78 0.80 specularColor 0.9 0.9 0.9 ambientIntensity 0.3 shininess 0.6 }
+      }
+      geometry Cylinder { radius 0.2953 height 0.0197 }
+    }
+  ]
+}
