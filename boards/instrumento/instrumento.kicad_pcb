@@ -8173,7 +8173,7 @@
 		(descr "SMD 2x-dip-switch SPST KingTek_DSHP02TS, Slide, row spacing 7.62 mm (300 mils), body size  (see http://www.kingtek.net.cn/pic/201601201417455112.pdf)")
 		(tags "SMD DIP Switch SPST Slide 7.62mm 300mil")
 		(property "Reference" "SW101"
-			(at -1.7 5.965 0)
+			(at -1.7 6.515 0)
 			(layer "F.SilkS")
 			(uuid "6bdca075-590c-474d-87ca-83e92d367031")
 			(effects
@@ -8214,6 +8214,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "DSHP-02-R"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a771bb46-aa0f-4628-a0a8-a6e8fc647960")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "USAKRO"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9dd56661-a6f2-423d-a169-82a0a702ef25")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -12565,7 +12591,7 @@
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R113"
-			(at 0 -1.905 180)
+			(at 0 -3.2 180)
 			(layer "F.SilkS")
 			(uuid "e84d4a29-786a-4687-bccb-3e51fc793cd2")
 			(effects
@@ -12606,6 +12632,31 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 180)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "e4c9a8a8-c0a1-4627-9f1b-46206b424c79")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "1206W4F4753T5E"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e02b9246-9ed4-42a4-9887-e3ed82805445")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -32607,7 +32658,7 @@
 		(tags "capacitor")
 		(property "Reference" "C111"
 			(at 3.195 0 270)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "03d3ac86-2f80-411f-b419-0359bee49007")
 			(effects
 				(font
@@ -32647,6 +32698,31 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 270)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "f6d19522-e449-459e-8d7b-03a95a2d0528")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "CC0603JRNPO0BN100"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2248d618-335c-4826-8837-bc53d342dd09")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -48331,7 +48407,7 @@
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R114"
-			(at 0 1.905 180)
+			(at 0 -3.2 180)
 			(layer "F.SilkS")
 			(uuid "6a14eb0b-457a-4daf-a5e7-d8f19ebea861")
 			(effects
@@ -48372,6 +48448,31 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 180)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "772a8a21-12db-45c6-a258-b1657c26b025")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "1206W4F4753T5E"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "87199458-cb0c-439b-ac0a-c97e12536def")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -61370,10 +61471,10 @@
 			(justify left)
 		)
 	)
-	(gr_text "R104-R107"
-		(at 56.7 11.25 0)
+	(gr_text "R103 C103 C104 C111"
+		(at 25.6 25 0)
 		(layer "F.SilkS")
-		(uuid "4635c146-d228-45be-9bc4-de934f852836")
+		(uuid "a55bb709-5d5a-42b7-b59b-2df66be1a9cd")
 		(effects
 			(font
 				(size 1 0.8)
@@ -61382,15 +61483,16 @@
 			(justify left)
 		)
 	)
-	(gr_text "R103 C103 C104"
-		(at 36.5 23.65 0)
+	(gr_text "R104-R107"
+		(at 56.7 10 0)
 		(layer "F.SilkS")
-		(uuid "630f2cdd-5a80-47ca-a52d-c4d49018f7d4")
+		(uuid "89823cdb-de88-4de1-b293-81021c338aae")
 		(effects
 			(font
 				(size 1 0.8)
 				(thickness 0.15)
 			)
+			(justify left)
 		)
 	)
 	(gr_text "Canal CH1"
