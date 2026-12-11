@@ -31,7 +31,8 @@ Qué puede hacer el equipo, visto desde afuera. El detalle de diseño (piezas, p
 | Modos de trigger | automático, normal y único; pre-trigger de 0 a 100 % |
 | Protocolos | decodificación sobre la captura (sin trigger por protocolo en vivo) |
 | Como salida | la dirección se elige por banco de 8 (LA0–7 y LA8–15), no por canal. Puente UART (TX = LA0, RX = LA8 del conector) y salidas estáticas; previstos: generador de patrones y maestro SPI. I2C/SWD parciales |
-| Conector | header 2 × 12 de 2,54 mm (16 canales, masas, VREF, V+, +5 V) |
+| Conectores | dos tiras 2 × 5 de 2,54 mm, una por banco (J501 = LA0–7, J502 = LA8–15; masas en los pines 5 y 6), y un conector 1 × 4 aparte para VREF, V+, +5 V y GND (J503) |
+| Indicadores de dirección | un LED rojo por banco (D501, D502): encendido = el banco es salida. Funcionan aunque VIO sea 1,8 V |
 
 ## Osciloscopio
 
