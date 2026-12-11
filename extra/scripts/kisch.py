@@ -64,11 +64,15 @@ class Part:
             if u not in (0, unit):
                 continue
             dx, dy = rot_pt(px, py, rot)
-            if mirror:
+            if mirror == 'x':
+                dy = -dy
+            elif mirror:
                 dx = -dx
             # outward direction: opposite of pin direction (toward body)
             bx, by = rot_pt(math.cos(math.radians(ang)), math.sin(math.radians(ang)), rot)
-            if mirror:
+            if mirror == 'x':
+                by = -by
+            elif mirror:
                 bx = -bx
             self.pinmap.setdefault(num, (P(x + dx, y + dy), (-round(bx), -round(by)), name, typ))
 
@@ -140,7 +144,7 @@ class Sheet:
         props.append(pr('Description', desc, (0, 0), hide=True))
         for k, v in (fields or {}).items():
             props.append(pr(k, v, (0, 0), hide=True))
-        e = [Sym('symbol'), [Sym('lib_id'), libid], [Sym('at'), x, y, rot]] + ([[Sym('mirror'), Sym('y')]] if mirror else []) + [[Sym('unit'), unit],
+        e = [Sym('symbol'), [Sym('lib_id'), libid], [Sym('at'), x, y, rot]] + ([[Sym('mirror'), Sym('x' if mirror == 'x' else 'y')]] if mirror else []) + [[Sym('unit'), unit],
              [Sym('body_style'), 1],
              [Sym('exclude_from_sim'), Sym('no')], [Sym('in_bom'), Sym('yes' if in_bom else 'no')],
              [Sym('on_board'), Sym('yes' if on_board else 'no')], [Sym('in_pos_files'), Sym('yes' if on_board else 'no')],

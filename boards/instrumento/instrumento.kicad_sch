@@ -1,0 +1,786 @@
+(kicad_sch
+	(version 20261025)
+	(generator "eeschema")
+	(generator_version "10.99")
+	(uuid "abe3516f-6c94-5578-a7de-745cfeb572d9")
+	(paper "A3")
+	(title_block
+		(title "Instrumento USB - hoja raiz")
+		(date "2026-12-11")
+		(rev "A")
+		(company "instrumento USB")
+		(comment 1 "RP2350B: analizador logico 16 canales, osciloscopio 2 canales, generador")
+	)
+	(lib_symbols)
+	(wire
+		(pts
+			(xy 215.9 53.34)
+			(xy 228.6 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "acc2e3a7-45d8-55ce-b9e4-434d48fd33ef")
+	)
+	(wire
+		(pts
+			(xy 215.9 55.88)
+			(xy 228.6 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5431a0c-7ec0-5e66-a786-7db7080162ae")
+	)
+	(wire
+		(pts
+			(xy 215.9 58.42)
+			(xy 228.6 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6c35d61-b813-5e51-b031-58ba24ecc4f0")
+	)
+	(wire
+		(pts
+			(xy 215.9 60.96)
+			(xy 228.6 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab949834-42ca-5300-a3d4-7651ce13c0ad")
+	)
+	(wire
+		(pts
+			(xy 215.9 63.5)
+			(xy 228.6 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dfe3e5cb-bb3e-5db7-88d1-aba5b2ea37b3")
+	)
+	(wire
+		(pts
+			(xy 215.9 91.44)
+			(xy 228.6 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8eb40560-71fb-5c9b-b84b-77861328eff0")
+	)
+	(wire
+		(pts
+			(xy 215.9 93.98)
+			(xy 228.6 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "208aaac0-0b25-5adc-a690-4dd41f5dafbb")
+	)
+	(wire
+		(pts
+			(xy 215.9 96.52)
+			(xy 228.6 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f58a814-67cc-5e63-b1c2-88d0214445a4")
+	)
+	(wire
+		(pts
+			(xy 215.9 99.06)
+			(xy 228.6 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b280e03-f812-5b5d-ba77-0d873d271174")
+	)
+	(wire
+		(pts
+			(xy 215.9 101.6)
+			(xy 228.6 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ad625a8-65de-5ff2-9d19-c7c81b95cb84")
+	)
+	(global_label "CH1_IN"
+		(shape bidirectional)
+		(at 228.6 53.34 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2858e337-38dc-5e5b-919d-6c3d019f3c67")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 228.6 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "CH1_G0"
+		(shape input)
+		(at 228.6 55.88 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e089e976-10e5-50c1-8132-1e3c9eead98c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 228.6 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "CH1_G1"
+		(shape input)
+		(at 228.6 58.42 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8d266ff6-ecad-5dac-85c1-8e7bf8257b2a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 228.6 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "OFFS1"
+		(shape input)
+		(at 228.6 60.96 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8a443845-982e-5496-9762-56b78b6da80d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 228.6 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "CH1_OUT"
+		(shape output)
+		(at 228.6 63.5 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1a4c3dfb-6434-5d1a-9c60-5d539c70f21a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 228.6 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "CH2_IN"
+		(shape bidirectional)
+		(at 228.6 91.44 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bbad19d6-c0e1-500e-9a64-2bae0306b4d5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 228.6 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "CH2_G0"
+		(shape input)
+		(at 228.6 93.98 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4bb63970-d322-53ae-ab8c-9bc5c29aa041")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 228.6 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "CH2_G1"
+		(shape input)
+		(at 228.6 96.52 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7c73c630-cbdd-596b-a995-cf0f2fa793c8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 228.6 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "OFFS2"
+		(shape input)
+		(at 228.6 99.06 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5b3e614f-30d9-5fa2-ba52-1af06fbb356b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 228.6 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "CH2_OUT"
+		(shape output)
+		(at 228.6 101.6 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "88c56ee1-12cb-564b-92b8-c369ab76baee")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 228.6 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(text "Instrumento USB con RP2350B"
+		(exclude_from_sim no)
+		(at 50.8 25.4 0)
+		(effects
+			(font
+				(size 3 3)
+				(thickness 0.6)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "97c10b13-d341-5adc-93f9-7fc9c6952fd5")
+	)
+	(text "Hojas: MCU y USB (GPIO segun DISENO.md), alimentacion, analizador logico,
+dos instancias de la misma hoja de canal analogico, ADC/disparo y generador.
+Las redes entre hojas son etiquetas globales; los canales usan pines jerarquicos.
+Referencias por hoja: CH1 1xx, CH2 2xx, MCU 3xx, alimentacion 4xx,
+analizador 5xx, ADC 6xx, generador 7xx."
+		(exclude_from_sim no)
+		(at 50.8 205.74 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "cf8ef9df-a01c-581c-b58c-4b9dfa59245c")
+	)
+	(sheet
+		(at 50.8 50.8)
+		(size 50.8 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 255 225 1)
+		)
+		(uuid "d947cb65-da5c-51bb-87ec-008fa5a0d590")
+		(property "Sheetname" "MCU y USB"
+			(at 50.8 50.1 0)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "mcu.kicad_sch"
+			(at 50.8 61.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "instrumento"
+				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 50.8 81.28)
+		(size 50.8 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 255 225 1)
+		)
+		(uuid "85d848c5-f351-5204-bb02-1fd62b3a6713")
+		(property "Sheetname" "Alimentacion"
+			(at 50.8 80.58 0)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "alimentacion.kicad_sch"
+			(at 50.8 92.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "instrumento"
+				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 50.8 111.76)
+		(size 50.8 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 255 225 1)
+		)
+		(uuid "0be53162-64f6-519f-a94b-d6062bbb9a09")
+		(property "Sheetname" "Analizador logico"
+			(at 50.8 111.06 0)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "analizador.kicad_sch"
+			(at 50.8 122.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "instrumento"
+				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 177.8 50.8)
+		(size 38.1 15.24)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 255 225 1)
+		)
+		(uuid "ccdb357e-46ab-5002-b0f1-d3dc11ac5e2d")
+		(property "Sheetname" "Canal CH1"
+			(at 177.8 50.1 0)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "canal.kicad_sch"
+			(at 177.8 66.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "IN" bidirectional
+			(at 215.9 53.34 0)
+			(uuid "16ba68ef-20c5-539a-9dbb-973884adb8d7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "G0" input
+			(at 215.9 55.88 0)
+			(uuid "496e8e4d-91da-5dfe-8596-5a8246517919")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "G1" input
+			(at 215.9 58.42 0)
+			(uuid "63dd1dc6-d430-559d-a351-e8517e9e758b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "OFFS" input
+			(at 215.9 60.96 0)
+			(uuid "c8ce58a4-55ab-5461-9bae-0efe0bfc9e98")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "OUT" output
+			(at 215.9 63.5 0)
+			(uuid "23635935-bc37-5985-8873-c6aafcedaead")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "instrumento"
+				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 177.8 88.9)
+		(size 38.1 15.24)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 255 225 1)
+		)
+		(uuid "97181dc1-77e9-5482-9b6a-4a4d229a3f2d")
+		(property "Sheetname" "Canal CH2"
+			(at 177.8 88.2 0)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "canal.kicad_sch"
+			(at 177.8 104.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "IN" bidirectional
+			(at 215.9 91.44 0)
+			(uuid "7408fc29-ac6a-5f25-ae87-1f4dade4a384")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "G0" input
+			(at 215.9 93.98 0)
+			(uuid "73060376-4bd2-5c50-8823-b196618bfaec")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "G1" input
+			(at 215.9 96.52 0)
+			(uuid "5c59fbb7-04d0-57f0-a8f5-75803f29218e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "OFFS" input
+			(at 215.9 99.06 0)
+			(uuid "5e6f022a-8e6a-578a-a72b-9a033d640627")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "OUT" output
+			(at 215.9 101.6 0)
+			(uuid "865da2cf-3e9e-5c00-886c-21739d5bdc80")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "instrumento"
+				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 50.8 142.24)
+		(size 50.8 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 255 225 1)
+		)
+		(uuid "91bd4d71-ed0c-5b7c-9651-0b7ba9abcff8")
+		(property "Sheetname" "ADC y disparo"
+			(at 50.8 141.54 0)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "adc.kicad_sch"
+			(at 50.8 153 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "instrumento"
+				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 50.8 172.72)
+		(size 50.8 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 255 225 1)
+		)
+		(uuid "00d21bc0-1d0a-5b76-8915-eee11b812987")
+		(property "Sheetname" "Generador"
+			(at 50.8 172.02 0)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "generador.kicad_sch"
+			(at 50.8 183.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "instrumento"
+				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

@@ -70,35 +70,34 @@ def ms9280():
     pins = [
         (27, 'AIN', 'input', L, 22.86), (15, 'CLK', 'input', L, 17.78),
         (26, 'VREF', 'passive', L, 12.7), (21, 'REFTS', 'passive', L, 10.16),
-        (18, 'REFSENSE', 'passive', L, 7.62), (25, 'REFBS', 'passive', L, 5.08),
         (22, 'REFTF', 'passive', L, 0), (24, 'REFBF', 'passive', L, -5.08),
-        (23, 'MODE', 'input', L, -10.16), (19, 'CLAMP', 'input', L, -15.24),
-        (20, 'CLAMPIN', 'input', L, -17.78), (17, 'STBY', 'input', L, -20.32),
-        (16, 'THREE-STATE', 'input', L, -22.86),
+        (18, 'REFSENSE', 'passive', L, -12.7), (25, 'REFBS', 'passive', L, -15.24),
+        (19, 'CLAMP', 'input', L, -17.78), (20, 'CLAMPIN', 'input', L, -20.32),
+        (17, 'STBY', 'input', L, -22.86), (16, 'THREE-STATE', 'input', L, -25.4),
         (12, 'D9', 'output', R, 15.24), (11, 'D8', 'output', R, 12.7), (10, 'D7', 'output', R, 10.16),
         (9, 'D6', 'output', R, 7.62), (8, 'D5', 'output', R, 5.08), (7, 'D4', 'output', R, 2.54),
         (6, 'D3', 'output', R, 0), (5, 'D2', 'output', R, -2.54), (4, 'D1', 'output', R, -5.08),
         (3, 'D0', 'output', R, -7.62), (13, 'OTR', 'output', R, -12.7),
-        (28, 'AVDD', 'power_in', T, -5.08), (2, 'DRVDD', 'power_in', T, 5.08),
+        (23, 'MODE', 'input', T, 0), (28, 'AVDD', 'power_in', T, -5.08), (2, 'DRVDD', 'power_in', T, 5.08),
         (1, 'AVSS', 'power_in', B, -5.08), (14, 'DRVSS', 'power_in', B, 5.08)]
     return make_ic('MS9280', 'U', 'MS9280', 'Package_SO:SSOP-28_5.3x10.2mm_P0.65mm',
-                   'ADC 10 bit 35 MS/s (equivalente AD9280), SSOP-28 208 mil', (-12.7, -25.4, 12.7, 25.4), pins)
+                   'ADC 10 bit 35 MS/s (equivalente AD9280), SSOP-28 208 mil', (-12.7, -27.94, 12.7, 25.4), pins)
 
 
 def ms9708():
     L, R, T, B = 'L', 'R', 'T', 'B'
-    pins = [(i + 1, 'DB%d' % (7 - i), 'input', L, 15.24 - 2.54 * i) for i in range(8)]
-    pins += [(28, 'CLOCK', 'input', L, -7.62), (15, 'SLEEP', 'input', L, -12.7),
-             (22, 'IOUTA', 'output', R, 12.7), (21, 'IOUTB', 'output', R, 7.62),
-             (18, 'FSADJ', 'passive', R, 0), (17, 'REFIO', 'passive', R, -2.54), (16, 'REFLO', 'passive', R, -5.08),
-             (19, 'COMP1', 'passive', R, -10.16), (23, 'COMP2', 'passive', R, -12.7),
+    pins = [(i + 1, 'DB%d' % (7 - i), 'input', L, 20.32 - 2.54 * i) for i in range(8)]
+    pins += [(28, 'CLOCK', 'input', L, -2.54), (15, 'SLEEP', 'input', L, -7.62),
+             (22, 'IOUTA', 'output', R, 20.32), (21, 'IOUTB', 'output', R, 15.24),
+             (17, 'REFIO', 'passive', R, 7.62), (18, 'FSADJ', 'passive', R, 0),
+             (19, 'COMP1', 'passive', R, -7.62), (23, 'COMP2', 'passive', R, -15.24), (16, 'REFLO', 'passive', R, -20.32),
              (24, 'AVDD', 'power_in', T, -2.54), (27, 'DVDD', 'power_in', T, 2.54),
              (20, 'ACOM', 'power_in', B, -10.16), (26, 'DCOM', 'power_in', B, -7.62)]
     for i, n in enumerate([9, 10, 11, 12, 13, 14, 25]):
-        pins.append((n, 'NC', 'passive', B, -5.08 + 2.54 * i + 2.54))
+        pins.append((n, 'NC', 'passive', B, -5.08 + 2.54 * i))
     return make_ic('MS9708', 'U', 'MS9708', 'Package_SO:TSSOP-28_4.4x9.7mm_P0.65mm',
                    'DAC 8 bit 125 MS/s, salida en corriente (equivalente AD9708), TSSOP-28. NC (9-14, 25) a GND segun hoja de datos',
-                   (-12.7, -17.78, 12.7, 17.78), pins)
+                   (-12.7, -22.86, 12.7, 22.86), pins)
 
 
 def build(projdir):

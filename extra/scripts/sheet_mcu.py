@@ -237,7 +237,6 @@ def buttons_block(sh, x0, y0):
     lab(sh, j, '1', 'SWCLK', L=7.62, color=COL['swd'])
     e = stub(sh, j['2'], j.out('2'), 2.54)
     sh.wire(e, (e[0], e[1] + 2.54 + 2.54))
-    sh.wire(j['3'], (e[0] - 0.0, j['3'][1])) if False else None
     lab(sh, j, '3', 'SWDIO', L=7.62, color=COL['swd'])
     gnd(sh, (e[0], e[1] + 5.08))
     sh.rect(x0, y0, x0 + 115, y0 + 45.72, BOX['mcu'], 'Botones y SWD')

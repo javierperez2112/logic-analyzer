@@ -37,7 +37,7 @@ Qué puede hacer el equipo, visto desde afuera. El detalle de diseño (piezas, p
 | | |
 |---|---|
 | Canales | 2 simultáneos, o 1 entrelazado |
-| Velocidad de muestreo | 30 MS/s por canal (60 entrelazado); 33,3 MS/s (66,7) con overclock |
+| Velocidad de muestreo | 30 MS/s por canal (50 entrelazado); 33,3 MS/s (66,7 entrelazado) con overclock |
 | Resolución | 8 bit |
 | Ancho de banda útil | ~6 MHz en ±2 V, más en los otros rangos (limitado también por la velocidad de muestreo) |
 | Rangos | ±20, ±10, ±5 y ±2 V |
