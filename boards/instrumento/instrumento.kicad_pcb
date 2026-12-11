@@ -12648,7 +12648,7 @@
 		(layer "F.Cu")
 		(uuid "2fd28b80-f8cb-4035-9bff-9ce3d7daf980")
 		(transform
-			(translate 33.85 20.4)
+			(translate 34.85 20.4)
 			(rotate 180)
 			(scale 1 1)
 		)
@@ -12697,6 +12697,31 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 180)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "226fab5b-bb4d-413c-a7d3-47a1a8c47747")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fea71b92-f558-49f2-8dc5-fa18b0a56f07")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -32772,7 +32797,7 @@
 		(layer "F.Cu")
 		(uuid "867afe3c-2516-4a41-8d1f-cd75063d85f8")
 		(transform
-			(translate 36.95 20.4)
+			(translate 38.05 20.4)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -32821,6 +32846,31 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 270)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "23512cd0-8221-4d84-9734-482fdb9e7c37")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cb41d7b5-f7fe-4054-948c-db1ae813fa0c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -48589,7 +48639,7 @@
 		(layer "F.Cu")
 		(uuid "c73d49f8-fbe7-4505-b017-310457a9335a")
 		(transform
-			(translate 29.25 20.4)
+			(translate 30.25 20.4)
 			(rotate 180)
 			(scale 1 1)
 		)
@@ -48638,6 +48688,31 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 180)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "8046367b-faaa-4601-bc6a-cf2b1d620bb6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "192016d3-c716-45fa-9334-dd02b69adaa8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -62016,14 +62091,6 @@
 		(uuid "0dd6406e-cab5-4805-a3d8-b72a726bffe3")
 	)
 	(segment
-		(start 27.7875 20.4)
-		(end 27.7875 21.75)
-		(width 0.4)
-		(layer "F.Cu")
-		(net "GND")
-		(uuid "20f47ac1-53a7-45fc-8319-da337d1da01a")
-	)
-	(segment
 		(start 50.4 19.205)
 		(end 50.4 19.75)
 		(width 0.3)
@@ -62080,14 +62147,6 @@
 		(uuid "60094dbb-cee4-445a-834d-ce3025be3cfa")
 	)
 	(segment
-		(start 36.95 21.175)
-		(end 36.95 22.3)
-		(width 0.4)
-		(layer "F.Cu")
-		(net "GND")
-		(uuid "6c568de6-3e3f-40f6-9c73-af41666c9c25")
-	)
-	(segment
 		(start 69.1125 16.525)
 		(end 70.3 16.525)
 		(width 0.3)
@@ -62126,6 +62185,22 @@
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "95ed542e-01ab-40f2-be35-5170de3807b7")
+	)
+	(segment
+		(start 38.05 21.175)
+		(end 38.05 22.3)
+		(width 0.4)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "9efcf8c9-10e8-406e-afe3-485679d32a33")
+	)
+	(segment
+		(start 28.7875 20.4)
+		(end 28.7875 21.75)
+		(width 0.4)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "b1236336-61de-4358-a7e6-3af0324daa9d")
 	)
 	(segment
 		(start 49.1375 17.505)
@@ -62208,14 +62283,6 @@
 		(uuid "30f68664-3c44-400d-9d90-8b9c794a78d8")
 	)
 	(via
-		(at 27.7875 21.75)
-		(size 0.6)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "GND")
-		(uuid "52bbe2d8-5003-4050-9c5f-b33713731dad")
-	)
-	(via
 		(at 47.3 16.855)
 		(size 0.6)
 		(drill 0.3)
@@ -62230,6 +62297,14 @@
 		(layers "F.Cu" "B.Cu")
 		(net "GND")
 		(uuid "5aa5326d-13d0-4493-8b2d-d8c05948ccbb")
+	)
+	(via
+		(at 38.05 22.3)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "GND")
+		(uuid "61f5f575-90f3-40bc-99d0-b1de4f28a88b")
 	)
 	(via
 		(at 56.3 12.95)
@@ -62304,12 +62379,12 @@
 		(uuid "c5e937fe-6e83-4c65-8820-c5db2f93222d")
 	)
 	(via
-		(at 36.95 22.3)
+		(at 28.7875 21.75)
 		(size 0.6)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
 		(net "GND")
-		(uuid "dea8af83-7734-4cb8-ab12-b70326c577a5")
+		(uuid "fc44eb17-6a17-4ad0-b0fd-0285e1548008")
 	)
 	(segment
 		(start 14.4 13.8)
@@ -63152,12 +63227,12 @@
 		(uuid "7cd6962f-2113-4c2c-821f-265de62c78d0")
 	)
 	(segment
-		(start 36.5 19.175)
-		(end 36.5 18.105)
+		(start 25.5 22.5)
+		(end 36.3125 22.5)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "/Canal CH1/MID")
-		(uuid "483962fa-432a-4123-8100-e37b4dbdce0d")
+		(uuid "48f062af-93f4-47b4-aa22-d88aea48b0e0")
 	)
 	(segment
 		(start 36.45 18.155)
@@ -63176,12 +63251,12 @@
 		(uuid "6646dc30-d31f-4c20-9729-c9c975230506")
 	)
 	(segment
-		(start 36.95 19.625)
-		(end 36.5 19.175)
+		(start 36.3125 22.5)
+		(end 36.3125 20.4)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "/Canal CH1/MID")
-		(uuid "89c685fe-00e3-4ed4-8667-39fb45e7e911")
+		(uuid "69eead8f-9814-4ccc-af26-251b67f04632")
 	)
 	(segment
 		(start 36.5 18.105)
@@ -63192,14 +63267,6 @@
 		(uuid "8c213c8a-4e3c-4c0c-bf5f-8eaf74d477c0")
 	)
 	(segment
-		(start 36.175 20.4)
-		(end 35.3125 20.4)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "/Canal CH1/MID")
-		(uuid "92c7d084-8401-4808-b1c7-c003be6c429b")
-	)
-	(segment
 		(start 24.9 21.9)
 		(end 25.5 22.5)
 		(width 0.2)
@@ -63208,20 +63275,12 @@
 		(uuid "9b4428f5-3aa5-4c3e-81b1-18453e8a565b")
 	)
 	(segment
-		(start 25.5 22.5)
-		(end 35.3125 22.5)
+		(start 38.05 18.105)
+		(end 38.05 19.625)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "/Canal CH1/MID")
-		(uuid "9e634508-8b62-459e-8269-49bff634b81a")
-	)
-	(segment
-		(start 35.3125 22.5)
-		(end 35.3125 20.4)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "/Canal CH1/MID")
-		(uuid "a3582b0e-f17f-4c97-b9c3-041de7ae4f8e")
+		(uuid "a3130646-4ea6-42b9-b9e4-2f05e08cdaab")
 	)
 	(segment
 		(start 24.9 16.82)
@@ -63240,20 +63299,20 @@
 		(uuid "d43fc6df-ea1a-40d9-a379-e80bb7984014")
 	)
 	(segment
-		(start 36.95 19.625)
-		(end 36.175 20.4)
+		(start 36.5 18.105)
+		(end 36.5 20.4)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "/Canal CH1/MID")
-		(uuid "d73440dd-16da-4212-9728-b042381fc10e")
+		(uuid "f246cbf5-1e05-4684-9fce-2011564a47e3")
 	)
 	(segment
-		(start 32.3875 20.4)
-		(end 30.7125 20.4)
+		(start 33.3875 20.4)
+		(end 31.7125 20.4)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "Net-(R113-Pad2)")
-		(uuid "1d4433eb-9120-44f8-9f6c-5b12bbf4bc3c")
+		(uuid "80ff42f8-5d1d-4bd4-9a57-d25f39eb0e03")
 	)
 	(segment
 		(start 25.7375 15.55)
