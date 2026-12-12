@@ -156,15 +156,17 @@ Todo SMD en la cara superior (F.Cu); el ruteo está avanzado pero **no terminado
 - **Serigrafía:** referencias a 1,0 mm / 0,15 mm en F.SilkS donde caben dentro de la placa sin pisar pads ni otros rótulos; el resto en F.Fab (`place_refs.py`). Rótulos: "LA 0-7", "LA 8-15", números de pin, "ALIM / VREF / V+ / +5V / GND", "OUT" junto a cada LED de dirección.
 - **USB-C:** modelo 3D alineado con los pads; el conector sobresale 1,0 mm del borde (suposición; comprobar con el STEP del fab).
 - **Modelos 3D:** todas las huellas con modelo salvo los 4 agujeros.
-- **DRC con paridad:** 0 violaciones eléctricas (sin cortos, sin distancias, sin pistas colgadas) y 0 diferencias de paridad. Quedan **~130 conexiones sin rutear** (los "unconnected" de abajo) y advertencias de serigrafía y 199 `lib_footprint_mismatch` (huellas del proyecto distintas a la librería de KiCad, sin efecto).
+- **DRC con paridad:** 0 violaciones eléctricas (sin cortos, sin distancias, sin pistas colgadas) y 0 diferencias de paridad. Quedan **58 conexiones sin rutear** (los "unconnected" de abajo) y advertencias de serigrafía y 199 `lib_footprint_mismatch` (huellas del proyecto distintas a la librería de KiCad, sin efecto).
 - **Stackup:** pendiente de seleccionar a mano JLC04161H-7628 en Configuración de la placa (la API de KiCad no permite fijarlo).
 - **Imágenes:** `boards/instrumento/render/` (F.Cu, B.Cu, In1.Cu, In2.Cu, `3d_top.png`, `3d_iso.png`).
 
-### Pendiente de ruteo
+### Pendiente de ruteo (58 conexiones)
 
-- Rieles sin cerrar: +5VA (11 conexiones), −5VA (15), +3V3A (30), VIO (9), VREF (2), V+ (1), +5V (1), DVDD (4: pines 10 y 51 del MCU, C315/TP405), GND (20) y +3V3 (11) en pads sin lugar para su vía.
-- Señales: I2C SDA/SCL (4 + 4), TRIG1, TRIG2, GPIO47 (2), CH1_OUT (3), CH2_OUT (1), OFFS2 (2), VBUS (1), VSUP_EN_RD (1), últimos saltos de LA0_J, LA5_J, LA6_J, LA7_J, LA12_J y LA14_A.
-- Causa: el lado oeste del MCU (pines 49–60) no tiene salida con las R309–R311 y C310 donde están. Mover esas piezas o reasignar GPIO47/TRIG1/TRIG2/I2C a otros pines libera las salidas. Los rieles que no son +3V3 necesitan zonas propias en In2 (hoy el pour de +3V3 las bloquea para el enrutador): se recomienda dividirla en zonas +3V3A / ±5VA / +5V en las regiones correspondientes.
+- **Rieles analógicos y +5V:** cerrados. Los pads de +5VA, -5VA, +3V3A, VIO, VREF y +5V se unen con vías a In2 y pistas de 0,3 a 0,4 mm en In2 (la zona `3V3_In2` se recorta alrededor); la zona se quitó un momento para rutear y se restauró.
+- **Rieles que faltan:** V+ en U505.2 (el pin queda tapado por la pista de VREF del pin 1 y las de GND), DVDD (pines 10 y 51 del MCU, C315 y TP405), GND (20 pads sin lugar para su vía) y +3V3 (11 pads).
+- **Señales:** I2C SDA (2 pads) y SCL (4), TRIG1, TRIG2, GPIO47 (2), CH1_OUT (3), CH2_OUT (1), VBUS (1), VSUP_EN_RD (1) y los últimos saltos de LA0_J, LA5_J, LA6_J, LA7_J, LA12_J y LA14_A.
+- **Causa:** el lado oeste del MCU (pines 49 a 60, paso de 0,4 mm) no tiene salida con R309–R311 y C310 donde están: con pistas de 0,2 mm y vías de 0,6 mm no entra el abanico. Hay que mover esas cuatro piezas (por ejemplo al norte o sur del MCU) o reasignar GPIO47, TRIG1, TRIG2 e I2C, lo que cambia `board.h`.
+- **Rutas largas por In2:** los enlaces de +3V3A y +5VA rodean obstáculos y llegan a 25 mm; funcionan pero conviene acortarlos moviendo las vías de los desacoples.
 
 ## Restricciones de layout
 
