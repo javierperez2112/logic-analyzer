@@ -2742,7 +2742,7 @@
 		(layer "F.Cu")
 		(uuid "10ad2408-bb73-4a6e-8372-5d3f11b034c1")
 		(transform
-			(translate 52.4 50.3)
+			(translate 65.65 50.3)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -2790,6 +2790,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MS9280"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7a24e3d7-8931-4cb4-b2ad-6d9a27af6521")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -5392,7 +5405,7 @@
 		(layer "F.Cu")
 		(uuid "153da526-01a5-4455-9c48-af72b9945bcd")
 		(transform
-			(translate 45.15 42.8)
+			(translate 58.4 42.8)
 			(rotate 180)
 			(scale 1 1)
 		)
@@ -5440,6 +5453,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bc576d01-7b8b-4fa0-9724-62b8476142e6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -8283,7 +8309,7 @@
 		(layer "F.Cu")
 		(uuid "1c1e6122-84ad-4b18-834a-3a4934a13537")
 		(transform
-			(translate 58.15 43.55)
+			(translate 71.4 43.55)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -8331,6 +8357,18 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 270)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "3382c6b9-4421-4ba3-87ac-741aba61999f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -9678,7 +9716,7 @@
 		(layer "F.Cu")
 		(uuid "1e7559c9-41a1-444a-a342-3a6311717058")
 		(transform
-			(translate 45.65 50.8)
+			(translate 58.9 50.8)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -15734,7 +15772,7 @@
 		(layer "F.Cu")
 		(uuid "32b22d3c-6eb1-46e7-981c-8bb02e2bdf3f")
 		(transform
-			(translate 53.4 44.55)
+			(translate 66.65 44.55)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -15782,6 +15820,18 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "4932d097-7e52-4b4b-a9cf-13e872c7d427")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -17127,7 +17177,7 @@
 		(layer "F.Cu")
 		(uuid "39110305-e2bc-4186-a86a-105faef9f8bc")
 		(transform
-			(translate 55.9 43.8)
+			(translate 69.15 43.8)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -17175,6 +17225,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "63d1fa84-9a61-4f2f-a27c-03ae40d3480c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -17982,7 +18045,7 @@
 		(layer "F.Cu")
 		(uuid "3a229906-2ac1-4600-a9a5-309277c80692")
 		(transform
-			(translate 45.4 48.55)
+			(translate 58.65 48.55)
 			(rotate 180)
 			(scale 1 1)
 		)
@@ -18030,6 +18093,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10C220JB8NNNC"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "48bc6701-8e94-4a57-bd97-44e657982c18")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -21693,7 +21769,7 @@
 		(layer "F.Cu")
 		(uuid "49455b24-0f98-4314-8f80-d8a863a7693e")
 		(transform
-			(translate 48.15 56.05)
+			(translate 61.4 56.05)
 			(rotate 180)
 			(scale 1 1)
 		)
@@ -21741,6 +21817,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9120d85f-5e21-4e61-8ae5-9003204bc593")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -21894,7 +21983,7 @@
 		(layer "F.Cu")
 		(uuid "4a5e9e8c-a3f2-42c8-bfdd-8f627f4762df")
 		(transform
-			(translate 45.4 46.8)
+			(translate 58.65 46.8)
 			(rotate 180)
 			(scale 1 1)
 		)
@@ -21942,6 +22031,18 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 180)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "75150fc2-da8e-40d0-93db-a121d0080f09")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -23648,7 +23749,7 @@
 		(layer "F.Cu")
 		(uuid "5134aadc-d543-43c8-bb41-f3e7575b3fbb")
 		(transform
-			(translate 50.15 44.55)
+			(translate 63.4 44.55)
 			(rotate 180)
 			(scale 1 1)
 		)
@@ -23696,6 +23797,18 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 180)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "6ec16513-925f-4c1b-ab17-71e4bfd53ff2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -29484,7 +29597,7 @@
 		(layer "F.Cu")
 		(uuid "6fc9cfdb-b8a0-4366-81fa-530f94fa8332")
 		(transform
-			(translate 58.15 56.8)
+			(translate 71.4 56.8)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -29532,6 +29645,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF330JT5E"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2b4800a1-5c23-4586-b6e3-b56281ab689d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -34758,7 +34884,7 @@
 		(layer "F.Cu")
 		(uuid "84cc12c8-6876-47d3-b152-1ffe90e15061")
 		(transform
-			(translate 55.65 56.05)
+			(translate 68.9 56.05)
 			(rotate 180)
 			(scale 1 1)
 		)
@@ -34806,6 +34932,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1002T5E"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3b191cf4-07a9-4a77-a624-4432d9f58f06")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -35160,7 +35299,7 @@
 		(layer "F.Cu")
 		(uuid "85043309-ff27-4b5b-8bd4-54a9411898e9")
 		(transform
-			(translate 45.4 53.05)
+			(translate 58.65 53.05)
 			(rotate 180)
 			(scale 1 1)
 		)
@@ -35208,6 +35347,18 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 180)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "1c750c1b-4565-4833-81fd-6ce84da68411")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -46971,14 +47122,14 @@
 		(layer "F.Cu")
 		(uuid "ad6a8507-d440-4764-a872-a4c0bb947471")
 		(transform
-			(translate 68.65 53.45)
-			(rotate 180)
+			(translate 67.2 58.5)
+			(rotate 90)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C305"
-			(at 0 0 180)
+			(at 5.05 1.45 90)
 			(layer "F.Fab")
 			(uuid "4e9ddf77-348b-4d04-b8a8-1750cadf7f3c")
 			(effects
@@ -46989,7 +47140,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 0 0 180)
+			(at 5.05 1.45 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "e7cdb5b8-7720-4124-81e5-c17f196b1556")
@@ -47001,7 +47152,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 9.65 -30.55 180)
+			(at -25.5 -8.2 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "231495fa-3db1-4780-8dd0-b32fba5efd15")
@@ -47012,7 +47163,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 9.65 -30.55 180)
+			(at -25.5 -8.2 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "2e990a94-59d3-45f2-9f71-7b786193b105")
@@ -47023,11 +47174,11 @@
 			)
 		)
 		(property "MPN" "CC0603KRX7R9BB104"
-			(at 0 0 180)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3f0b733e-b576-48fe-8780-e5c201909e43")
+			(uuid "cc9d5b69-81cc-4a3c-9de1-aee7f9b41188")
 			(effects
 				(font
 					(size 1 1)
@@ -47036,10 +47187,10 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 180)
+			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "c5422aca-ae10-491a-8dd5-199c2b72fab6")
+			(uuid "6eb526ff-7737-43f4-a35c-9870d7c83573")
 			(effects
 				(font
 					(size 1 1)
@@ -47048,11 +47199,11 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 0 0 180)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "19793de6-e5f0-431b-9508-52e9db21a649")
+			(uuid "bc808f38-e95d-4bb9-8b7e-cafafcff2a5c")
 			(effects
 				(font
 					(size 1 1)
@@ -47061,11 +47212,11 @@
 			)
 		)
 		(property "LCSC" "C14663"
-			(at 0 0 180)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e1f540fb-a545-4a87-9d33-a0e9da6e52fd")
+			(uuid "a85c1d06-f4d7-49ec-9d41-cea57817071a")
 			(effects
 				(font
 					(size 1 1)
@@ -47127,7 +47278,7 @@
 			(uuid "e041c09a-fac1-433a-9a58-bef01ede82bc")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 180)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "dc16c37b-6eda-4fd2-9b9f-ba4251c99469")
 			(effects
@@ -47138,7 +47289,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.775 0 180)
+			(at -0.775 0 90)
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -47147,7 +47298,7 @@
 			(uuid "c02c309a-9f89-423a-91d3-ffc1b863e363")
 		)
 		(pad "2" smd roundrect
-			(at 0.775 0 180)
+			(at 0.775 0 90)
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -51032,7 +51183,7 @@
 		(layer "F.Cu")
 		(uuid "bfb9a8cf-0e88-42c5-8684-fad9a5fad903")
 		(transform
-			(translate 47.65 43.8)
+			(translate 60.9 43.8)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -51080,6 +51231,18 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 270)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "8ab887aa-a495-4eae-a3cd-f48371afe7d0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -53583,14 +53746,14 @@
 		(layer "F.Cu")
 		(uuid "cdcfbf97-732d-4adf-b5f0-463fd4b9c20d")
 		(transform
-			(translate 59.65 53.45)
-			(rotate 180)
+			(translate 66 58.5)
+			(rotate 90)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C316"
-			(at 0 0 180)
+			(at 5.05 -6.35 90)
 			(layer "F.Fab")
 			(uuid "96148e8e-cd05-4421-bce2-0325e9aa792c")
 			(effects
@@ -53601,7 +53764,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 0 0 180)
+			(at 5.05 -6.35 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "670457b1-6aaa-42d9-9fa9-7cd18c7222d7")
@@ -53613,7 +53776,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at -6.6 -28.8 180)
+			(at -23.75 0.25 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "97a9f197-34be-4456-a644-195991df7e0a")
@@ -53624,7 +53787,7 @@
 			)
 		)
 		(property "Description" ""
-			(at -6.6 -28.8 180)
+			(at -23.75 0.25 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "50474d5c-b73f-43ab-9989-e8e60e3d6699")
@@ -53635,10 +53798,10 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 180)
+			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "bb6035cd-5ea0-4dd2-99c2-1086bd9fc146")
+			(uuid "299ac27e-0659-4194-90db-60d2d2b4d2a2")
 			(effects
 				(font
 					(size 1 1)
@@ -53647,11 +53810,11 @@
 			)
 		)
 		(property "MPN" "CC0603KRX7R9BB104"
-			(at 0 0 180)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "47d950c6-d9fb-49d3-8886-4505851e52c7")
+			(uuid "09e86723-b999-4011-8d65-3e2b5f5abc80")
 			(effects
 				(font
 					(size 1 1)
@@ -53660,11 +53823,11 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 0 0 180)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "05f092a1-c279-440c-b76e-8e380e0b5c74")
+			(uuid "dbb1a3a2-5625-48cc-983b-b12c90f42896")
 			(effects
 				(font
 					(size 1 1)
@@ -53673,11 +53836,11 @@
 			)
 		)
 		(property "LCSC" "C14663"
-			(at 0 0 180)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3f56e85f-59fe-4d31-96ef-d7270da698d6")
+			(uuid "d1f893b2-2758-4a8e-a7eb-2cd99d473e54")
 			(effects
 				(font
 					(size 1 1)
@@ -53739,7 +53902,7 @@
 			(uuid "1993d7dd-2133-4dab-bde2-777a5fb0e774")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 180)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "21088d00-1ea1-4c33-a725-a54b6b97374e")
 			(effects
@@ -53750,7 +53913,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.775 0 180)
+			(at -0.775 0 90)
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -53759,7 +53922,7 @@
 			(uuid "3f54f2e2-6b0b-489f-9500-e8b2065b2ce9")
 		)
 		(pad "2" smd roundrect
-			(at 0.775 0 180)
+			(at 0.775 0 90)
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -54914,7 +55077,7 @@
 		(layer "F.Cu")
 		(uuid "d304beca-ff9e-421d-8537-c121eec77123")
 		(transform
-			(translate 45.15 45.05)
+			(translate 58.4 45.05)
 			(rotate 180)
 			(scale 1 1)
 		)
@@ -54962,6 +55125,18 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 180)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "dc2daf29-4473-435b-90c5-b69e22a299d1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -56263,7 +56438,7 @@
 		(layer "F.Cu")
 		(uuid "da972f33-c3df-4869-8885-c686f1746ec9")
 		(transform
-			(translate 53.4 42.8)
+			(translate 66.65 42.8)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -56311,6 +56486,18 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "a001bbfe-7d0a-4e0a-8dc4-d250332009d5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -59397,7 +59584,7 @@
 		(layer "F.Cu")
 		(uuid "e4c46eca-b903-4059-bc55-7cd9c73aff1e")
 		(transform
-			(translate 50.15 42.8)
+			(translate 63.4 42.8)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -59445,6 +59632,18 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "40fb4d8b-1156-4c8a-86fe-a364fd163b30")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
