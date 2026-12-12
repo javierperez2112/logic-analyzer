@@ -346,8 +346,8 @@ if __name__ == '__main__':
     cols = {'CH1': (200, 60, 60), 'CH2': (200, 60, 60), 'ADC1': (0, 140, 0), 'ADC2': (0, 140, 0), 'TRG': (0, 170, 100), 'GEN': (200, 120, 0),
             'LA': (0, 90, 200), 'MCU': (90, 90, 200), 'PWR': (160, 40, 160), 'USB': (0, 150, 150), 'EXP': (150, 100, 0)}
     for b, rg in REGION.items():
-        dr.rectangle([rg[0] * S_, rg[1] * S_, rg[2] * S_, rg[3] * S_], outline=cols[b], width=1)
-        dr.text((rg[0] * S_ + 3, rg[1] * S_ + 2), b, fill=cols[b])
+        dr.rectangle([rg[0] * S_, rg[1] * S_, rg[2] * S_, rg[3] * S_], outline=cols.get(b, (0,0,0)), width=1)
+        dr.text((rg[0] * S_ + 3, rg[1] * S_ + 2), b, fill=cols.get(b, (0,0,0)))
     for r, (x, y, rot) in plan.items():
         cb = rcb(r)
         col = cols.get(BLOCK_OF.get(r), (0, 0, 0))

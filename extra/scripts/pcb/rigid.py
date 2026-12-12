@@ -19,6 +19,8 @@ _la = {} if os.environ.get('NOLA') == '1' else la_gen.build(cur)
 for _r, _f in _la.items(): cur[_r] = _f
 # ---------------------------------------------------------------- bloques
 B = {k: list(v) for k, v in blocks0.items()}
+if 'LA' not in B:
+    B['LA'] = [r for k in ('LAB', 'LAA', 'LAX') for r in B.pop(k, [])]
 def mv(refs, a, b):
     for r in refs:
         for k in B:
