@@ -35,8 +35,10 @@ mv(['SW301', 'R307'], 'MCU', 'BOOT'); mv(['SW302', 'R308'], 'MCU', 'RST'); mv(['
 mv(['U506', 'RN503', 'RN506', 'RN502', 'RN505', 'RN501', 'RN504', 'U501', 'U502', 'J501', 'C501', 'C502'], 'LA', 'LA1')
 mv(['U507', 'RN509', 'RN512', 'RN508', 'RN511', 'RN507', 'RN510', 'U503', 'U504', 'J502', 'C503', 'C504'], 'LA', 'LA2')
 B['LAX'] = B.pop('LA')
+B['LAL'] = ['D501', 'D502', 'R501', 'R502', 'R503', 'R504', 'R506', 'R507']
+for r in B['LAL']: B['LAX'].remove(r)
 ANCHOR = {'CH1': 'J101', 'CH2': 'J201', 'ADC1': 'U601', 'ADC2': 'U602', 'TRG': 'U604', 'GEN_OUT': 'J701', 'GEN_DAC': 'U701', 'MCU': 'U301', 'FLASH': 'U303', 'BOOT': 'SW301',
-          'RST': 'SW302', 'SWD': 'J302', 'EXP': 'U305', 'USB': 'J301', 'PWR': 'U403', 'LA1': 'U506', 'LA2': 'U507', 'LAX': 'J503'}
+          'RST': 'SW302', 'SWD': 'J302', 'EXP': 'U305', 'USB': 'J301', 'PWR': 'U403', 'LA1': 'U506', 'LA2': 'U507', 'LAX': 'J503', 'LAL': 'D501'}
 for k, v in B.items(): assert k in ANCHOR and ANCHOR[k] in v, k
 BLK = {r: k for k, v in B.items() for r in v}
 assert len(BLK) == len(cur), (len(BLK), len(cur), set(cur) - set(BLK))
@@ -77,18 +79,48 @@ def adc_bus(n, rev=True):
 BUS['ADC1'] = adc_bus(1)
 BUS['ADC2'] = adc_bus(2)
 BUS['DAC'] = sum([seg_net('DAC_DB%d' % i) for i in range(8)], [])
-BUS['QSPI'] = sum([seg_net(n) for n in ['QSPI_SCLK', 'QSPI_SD0', 'QSPI_SD1', 'QSPI_SD2', 'QSPI_SD3']], []) + [(('U301', '75'), ('U303', '1'))]
+def qspi_chain(n):
+    ps = {p[0]: p for p in net_pads[n]}
+    out = [(ps['U301'], ps['U303'])] if 'U303' in ps else []
+    if 'U304' in ps and 'U303' in ps: out.append((ps['U303'], ps['U304']))
+    return out
+BUS['QSPI'] = sum([qspi_chain(n) for n in ['QSPI_SCLK', 'QSPI_SD0', 'QSPI_SD1', 'QSPI_SD2', 'QSPI_SD3']], []) + [(('U301', '75'), ('U303', '1'))]
 BUS['LA'] = sum([seg_net('LA%d' % i) for i in range(16)], []) + sum([seg_net('LA%d_B' % i, None) for i in range(16)], []) + sum([seg_net('LA%d_A' % i, None) for i in range(16)], []) + sum([seg_net('LA%d_J' % i, None) for i in range(16)], [])
-BUS['I2C'] = seg_net('I2C_SDA') + seg_net('I2C_SCL')
+BUS['I2C'] = []   # cadena dinamica (ver segs)
+def ana(n):
+    ps = net_pads.get(n, [])
+    for pr in ('CH1', 'CH2', 'GEN_OUT', 'GEN_DAC', 'TRG'):
+        root = [p for p in ps if BLK.get(p[0]) == pr]
+        if root: break
+    return [(root[0], q) for q in ps if q != root[0] and BLK.get(q[0]) != BLK.get(root[0])]
+BUS['ANA'] = sum([ana(n) for n in ['CH1_OUT', 'CH2_OUT', 'Net-(U601-AIN)', 'Net-(U702A-+)', 'Net-(U702A--)', 'OFFS1', 'OFFS2']], [])
+BUS['CLK'] = sum([seg_net(n) for n in ['ADC1_CLK', 'ADC2_CLK', 'DAC_CLK', 'TRIG1', 'TRIG2']], [])
 BUS['USB'] = seg_net('USB_DP') + seg_net('USB_DM') + [(('R305', '1'), ('U302', '1'))] if False else []
 OTHER = ['CH1_OUT', 'CH2_OUT', 'TRIG1', 'TRIG2', 'ADC1_CLK', 'ADC2_CLK', 'DAC_CLK', 'SWCLK', 'SWDIO', 'XIN', 'XOUT', 'USB_DP', 'USB_DM']
-def segs(P, names=None):
+def i2c_chain(P):
+    """cadena vecino-mas-cercano desde el micro sobre la red SDA; la misma cadena para SDA y SCL"""
+    ps = {}
+    for n in ('I2C_SDA', 'I2C_SCL'):
+        for r, p in net_pads[n]:
+            if r[0] in 'UJ' or r == 'R313': ps.setdefault(r, {})[n] = p
+    order = ['U301']; left = set(ps) - {'U301'}
+    while left:
+        a = P['U301'] if not order else P[order[-1]]
+        nxt = min(left, key=lambda r: math.hypot(P[r]['x'] - a['x'], P[r]['y'] - a['y'])); order.append(nxt); left.remove(nxt)
     S = []
+    for n in ('I2C_SDA', 'I2C_SCL'):
+        for a, b in zip(order, order[1:]):
+            if n in ps[a] and n in ps[b]:
+                pa, pb = pad(P, a, ps[a][n]), pad(P, b, ps[b][n])
+                if pa and pb: S.append(('I2C', (a, ps[a][n]), (b, ps[b][n]), pa[0], pb[0]))
+    return S
+def segs(P, names=None):
+    S = i2c_chain(P) if (not names or 'I2C' in names) else []
     for bn, lst in BUS.items():
         if names and bn not in names: continue
         for a, b in lst:
             pa, pb = pad(P, *a), pad(P, *b)
-            if pa and pb: S.append((bn, a, b, pa[0], pb[0]))
+            if pa and pb and BLK[a[0]] != BLK[b[0]]: S.append((bn, a, b, pa[0], pb[0]))   # lo interno de un bloque rigido no cambia al ubicarlo
     return S
 def ccw(a, b, c): return (b[0] - a[0]) * (c[1] - a[1]) - (b[1] - a[1]) * (c[0] - a[0])
 def cross(s, t):

@@ -28,6 +28,9 @@ def build(cur, bx=(40.0, 56.0), by=80.0):
         for i, r in enumerate(d['esd']): out[r] = (X + (-1.9, 2.1)[i], Y + 9.4, -90)
         out[d['strip']] = (X - 6.35, Y + 13.2, 0) if False else (X - 5.08, Y + 16.4, 90)
         out[d['c3']] = (X - 6.0, Y - 3.3, 90); out[d['cv']] = (X - 6.0, Y + 1.6, 90)
+    # J503 (+5V/VREF/V+) con JP501, U505 y R505: fila horizontal para el borde inferior (ancla J503 en (0,0))
+    X, Y = 0.0, 0.0
+    out['J503'] = (X, Y, 90); out['JP501'] = (X + 13.0, Y, 90); out['U505'] = (X + 3.6, Y - 3.4, 0); out['R505'] = (X + 8.0, Y - 3.2, 90)
     res = {}
     for r, (x, y, rot) in out.items(): res[r] = reorient(cur[r], rot, x, y)
     return res
