@@ -15,7 +15,7 @@ def rotcb(cb, k):
     x0, y0, x1, y1 = cb; k %= 4
     return [[x0, y0, x1, y1], [y0, -x1, y1, -x0], [-x1, -y1, -x0, -y0], [-y1, x0, -y0, x1]][k]
 import la_gen
-_la = la_gen.build(cur)
+_la = {} if os.environ.get('NOLA') == '1' else la_gen.build(cur)
 for _r, _f in _la.items(): cur[_r] = _f
 # ---------------------------------------------------------------- bloques
 B = {k: list(v) for k, v in blocks0.items()}
