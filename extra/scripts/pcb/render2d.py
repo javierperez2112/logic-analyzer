@@ -5,7 +5,7 @@ import sys, subprocess, os, tempfile
 from PIL import Image
 import numpy as np
 def calibrate(im):
-    # la placa mide 100 x 90 mm: su contorno (Edge.Cuts) y el cobre son los unicos pixeles con color, asi que su caja da la escala
+    # la placa mide 100 x 100 mm: su contorno (Edge.Cuts) y el cobre son los unicos pixeles con color, asi que su caja da la escala
     a = np.array(im.convert('RGB')).astype(int); m = (a.max(2) - a.min(2)) > 40
     ys, xs = np.where(m); x0, x1, y0, y1 = xs.min(), xs.max(), ys.min(), ys.max()
     return (x1 - x0) / 100.0, x0, y0
