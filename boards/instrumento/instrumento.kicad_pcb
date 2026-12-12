@@ -68384,6 +68384,14 @@
 		(uuid "ad5f4251-1f9a-4ccf-96ea-ff99c6682fd7")
 	)
 	(segment
+		(start 77.3125 35.375)
+		(end 77.3125 34.725)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(U202B--)")
+		(uuid "b5dbd07b-90d6-4e08-8f92-53eb04b5cfbe")
+	)
+	(segment
 		(start 68.313 39.928)
 		(end 67.025 38.64)
 		(width 0.2)
@@ -72214,6 +72222,14 @@
 		(layer "B.Cu")
 		(net "DAC_CLK")
 		(uuid "8925f240-36be-4d17-9804-3ab64c30c6e9")
+	)
+	(segment
+		(start 77.3125 15.875)
+		(end 77.3125 15.225)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(U102B--)")
+		(uuid "0fa83e82-2a82-4b9b-97de-2afe14e7e515")
 	)
 	(segment
 		(start 81.825 10.05)
