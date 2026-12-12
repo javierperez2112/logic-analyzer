@@ -6994,20 +6994,6 @@
 		)
 		(uuid "be2bf446-734c-5669-833a-a96ed873f02a")
 	)
-	(text "Relojes: 33R en serie y cristal 12 MHz"
-		(exclude_from_sim no)
-		(at 21.82 219.94 0)
-		(effects
-			(font
-				(size 2 2)
-				(thickness 0.4)
-				(bold yes)
-				(color 60 60 180 1)
-			)
-			(justify left top)
-		)
-		(uuid "c7a0d34d-9079-5c1b-88e2-051bc52e4ed7")
-	)
 	(text "USB_OTP\n68"
 		(exclude_from_sim no)
 		(at 262.66 207.66 0)
@@ -16076,6 +16062,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 121.92 237.49 0)
@@ -16104,18 +16095,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
 			(at 121.92 237.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "LCSC" "C23140"
 			(at 121.92 237.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "97c63463-d025-49c6-b0e0-fca2a264fe8b")
