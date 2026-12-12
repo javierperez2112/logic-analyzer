@@ -7340,6 +7340,31 @@
 				)
 			)
 		)
+		(property "MPN" "ABM8-272-T3"
+			(at 0.4 -1.4 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2416c6ef-b418-482f-a5b7-f1895bfaa349")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiLib_Generator" "crystal_resonator_oscillator"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "6fc1d81c-667c-43bd-8ba2-4fa09d4dbdbf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "MPN" "OT7EL89CJI-111YLC-12M"
 			(at 0.4 -1.4 0)
 			(unlocked yes)
