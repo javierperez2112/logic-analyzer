@@ -67872,22 +67872,6 @@
 		(uuid "ed242680-188b-4dd9-876f-b272dff98a12")
 	)
 	(segment
-		(start 59.175 42.8)
-		(end 60.4 42.8)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "OFFS2")
-		(uuid "31d0547b-491e-489a-bb4c-34cb965a5c3f")
-	)
-	(via
-		(at 60.4 42.8)
-		(size 0.6)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "OFFS2")
-		(uuid "4eb2f246-77e4-4f18-8226-111888efd855")
-	)
-	(segment
 		(start 36.904013 76.979013)
 		(end 40.604013 76.979013)
 		(width 0.2)
