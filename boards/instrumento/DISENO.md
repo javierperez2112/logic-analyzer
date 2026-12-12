@@ -16,8 +16,8 @@ RP2350B con ADC, front-end analógico y DAC externos. Se va a pedir al fab con e
 | GPIO | Señal |
 |---|---|
 | 0–15 | LA0–LA15 (se puede permutar solo dentro de cada banco, 0–7 y 8–15, nunca entre bancos) |
-| 16–23 | ADC1 D2–D9 (en orden) |
-| 24–31 | ADC2 D2–D9 (en orden) |
+| 16–23 | ADC1 D9…D2 (GPIO16 = D9 = MSB; los buses salen derechos en la placa; el firmware invierte los bits, `ADC_BITS_REVERSED`) |
+| 24–31 | ADC2 D9…D2 (GPIO24 = D9) |
 | 32–39 | DAC DB0–DB7 (en orden) |
 | 40 | reloj del DAC |
 | 41 | TRIG1 (comparador CH1) |
@@ -143,38 +143,32 @@ Acople AC/DC por software, aislación, USB de alta velocidad, layout (después d
 
 USD ~18 en componentes y ~22 la placa armada (estimado del hilo de BOM; sin setup fee ni compras mínimas). Objetivo: menos de USD 25.
 
-## Ubicación por bloques funcionales (placa de 100 × 90 mm)
+## Ubicación y ruteo por bloques funcionales (placa de 100 × 100 mm)
 
-Todo en la cara superior; sin ruteo todavía. Origen arriba a la izquierda, x a la derecha, y hacia abajo. Script: `extra/scripts/pcb/blocklay.py` (calcula; `layout_blocks.json`, `blocks.json`), aplicado por IPC; grupos reales de KiCad con `make_groups.py`.
+Todo SMD en la cara superior (F.Cu); el ruteo está avanzado pero **no terminado** (ver "Pendiente de ruteo"). Origen arriba a la izquierda, x a la derecha, y hacia abajo. Scripts en `extra/scripts/pcb/` (`blocklay.py`, `apply_layout.py`, `place_refs.py`, `drcsum.sh`, `render2d.py`), aplicados por IPC.
 
-- **Contorno:** 100 × 90 mm con esquinas redondeadas de 5 mm (la dejó el usuario; el pedido era ~3 mm) y **4 agujeros no metalizados M3 de 3,2 mm** (H1–H4) en (4, 4), (96, 4), (4, 86), (96, 86) para separadores/patitas de plástico M3 (estándar: separadores hexagonales o patitas de goma con tornillo M3; hay en todos lados). Libre de piezas y de cobre en un radio de 4,6 mm alrededor (3 mm de arandela). No pisan BNC ni tiras. Marcados "no en esquemático" y fuera de BOM y de posiciones (no cuentan en la paridad). Hasta ver un modelo mecánico, el agujero se puede pasar a 2,2 mm si se prefiere M2.
-- **Flujo:** analógico a la izquierda (BNC y filas CH1, CH2, W1), digital en el centro (micro), PC a la derecha (USB-C), alimentación abajo a la derecha; ADC y disparo entre lo analógico y el micro (columna derecha). Márgenes de ~2 mm entre bloques.
-- **Bloques (cada uno es un Group de KiCad con nombre) y su rectángulo (x0, y0, x1, y1 en mm):**
+- **Contorno:** 100 × 100 mm con esquinas redondeadas de 5 mm y **4 agujeros no metalizados M3 de 3,2 mm** (H1–H4) en (4, 4), (96, 4), (4, 96), (96, 96). Libres de piezas y de cobre en un radio de 4,6 mm. Marcados "no en esquemático" y fuera de BOM y de posiciones.
+- **Flujo:** analógico a la izquierda y arriba (BNC J101, J201, J701 sobre el borde izquierdo; filas CH1 y CH2 detrás de cada BNC), ADC y disparo en el lado derecho de esas filas, MCU en el centro-derecha (U301 en 66,9; 66,2), USB-C J301 en el borde derecho (97,3; 47,3), generador abajo a la izquierda, alimentación abajo a la izquierda y centro, analizador lógico en el borde inferior (tiras J501/J502 y J503 a lo largo del borde, JP501 y J302 SWD en la misma línea).
+- **Bloques (nombres de los grupos de diseño; sin Groups de KiCad):** CH1, CH2, ADC1, ADC2, Trigger, Generador, MCU, Expansor, USB-C, Alimentación, Analizador.
+- **Capas (4):** F.Cu = piezas, señales analógicas y señales rápidas; In1 = GND entero sin cortes; In2 = pour de +3V3 en toda la placa (zona `3V3_In2`; el resto de las alimentaciones va por pista); B.Cu = señales digitales lentas y buses largos.
+- **Reglas aplicadas:** señales de 0,2 mm (pares USB con ancho 0,2 y separación 0,15 mm), alimentación de 0,4 mm donde cupo (0,2–0,4 donde la geometría lo obligó), vías 0,6/0,3 mm, vías de masa y de +3V3 al lado de cada pad de desacople (254 vías; ~49 pads sin lugar para la vía), buses LA/ADC/DAC en paralelo, sin cruces y sin vías cuando se pudo, ninguna pista digital por la zona analógica.
+- **Excepciones y decisiones:** ADC1 va en B.Cu (sus 8 bits y el reloj), por falta de lugar en F.Cu entre el front-end y el MCU. Cristal reemplazado por oscilador activo de 12 MHz YXC OT7EL89CJI en XIN (XOUT sin conectar). C305 a 3,6 mm de su pin. Pares USB: D+ ≈ 55,0 mm y D− ≈ 60,8 mm (desfasaje ≈ 5,8 mm; a 12 Mbit/s no importa). Flash QSPI: SCLK 29,1; SS 23,8; SD0 29,8; SD1 28,2; SD2 26,4; SD3 33,2 mm. Líneas largas: reloj ADC1 54 mm, ILV_SEL 68 mm, LA_DIR 66 mm, G0/G1 del PGA 72–79 mm.
+- **Serigrafía:** referencias a 1,0 mm / 0,15 mm en F.SilkS donde caben dentro de la placa sin pisar pads ni otros rótulos; el resto en F.Fab (`place_refs.py`). Rótulos: "LA 0-7", "LA 8-15", números de pin, "ALIM / VREF / V+ / +5V / GND", "OUT" junto a cada LED de dirección.
+- **USB-C:** modelo 3D alineado con los pads; el conector sobresale 1,0 mm del borde (suposición; comprobar con el STEP del fab).
+- **Modelos 3D:** todas las huellas con modelo salvo los 4 agujeros.
+- **DRC con paridad:** 0 violaciones eléctricas (sin cortos, sin distancias, sin pistas colgadas) y 0 diferencias de paridad. Quedan **~130 conexiones sin rutear** (los "unconnected" de abajo) y advertencias de serigrafía y 199 `lib_footprint_mismatch` (huellas del proyecto distintas a la librería de KiCad, sin efecto).
+- **Stackup:** pendiente de seleccionar a mano JLC04161H-7628 en Configuración de la placa (la API de KiCad no permite fijarlo).
+- **Imágenes:** `boards/instrumento/render/` (F.Cu, B.Cu, In1.Cu, In2.Cu, `3d_top.png`, `3d_iso.png`).
 
-| Grupo | Rectángulo | Contenido |
-|---|---|---|
-| CH1 | 15,5, 6,5, 81, 25,5 (+ BNC J101 afuera) | DIP, ÷2/AC-DC cerca del nodo de 1 MΩ, buffer, escalera, salida; no se tocó (ya aprobado) |
-| CH2 | 15,5, 28,5, 81, 47,5 (+ BNC J201) | igual que CH1, 22 mm más abajo |
-| ADC1 / ADC2 | 83, 9,5, 99,5, 26 / 83, 28, 99,5, 44,5 | MS9280, selector de nivel, desacoples en cada pin, referencias, filtros |
-| Trigger | 83, 46,5, 99,5, 56 | AiP3202 (comparadores), MCP4728 |
-| Generador | 15,5, 50, 45, 67,7 (+ BNC J701) | MS9708, LMH6643, protección, filtro, autocalibración |
-| MCU | 47, 49,5, 81, 70,5 | RP2350B, flash, PSRAM, cristal 12 MHz y sus caps, desacoples por pin, inductor del regulador interno, SWD, BOOTSEL y RUN, pull-ups |
-| Expansor | 83, 58, 99,5, 67,5 | XL9535, LEDs de estado |
-| USB-C | 83, 69,5, 100, 80,5 | J301 sobresaliendo 1 mm, USBLC6, 27 Ω, 5,1 kΩ, PTC y ferrite de +5V |
-| Alimentación | 48, 72,5, 81, 89,5 | +5V/+3V3, LM2776, +3V3A y ferritas, LDO de V+, INA226 y shunt, selección de tensión, puntos de prueba |
-| Analizador | 7, 69,7, 46, 89,5 | 74LVC8T245 ×2, ESD, 220 Ω, 100 kΩ, JP501, LEDs de dirección, tiras J501/J502 y alimentación J503 sobre el borde |
+### Pendiente de ruteo
 
-- **Disposición interna:** los pasivos van pegados al pad del integrado con el que comparten red, con el giro que deja ese pad del lado del pin; en los desacoples el pad de masa queda del lado opuesto al integrado (para poner la vía a In1 al lado cuando se rutee). Los pines de cada tira y de J503 caen sobre el borde inferior / izquierdo para tener los cables fuera de la placa. Courtyards: sin solapes.
-- **Serigrafía:** referencias en F.SilkS a 1,0 mm / 0,15 mm (mínimo del fab) donde caben dentro de la placa sin pisar pads ni otros rótulos; las que no, en F.Fab (112 de 264: los pasivos entre courtyards pegados, ICs con pad térmico y las de los agujeros). Rótulos nuevos: "LA 0-7", "LA 8-15", números de pin, "ALIM / VREF / V+ / +5V / GND", "OUT" al lado de cada LED.
-- **USB-C:** modelo 3D alineado con los pads (offset en y de −1,05 mm) y el conector sobresale 1,0 mm del borde (suposición: la caja del plug sobresale ~1 mm; comprobar con el STEP del fab).
-- **Modelos 3D:** todas las huellas con modelo (KiCad, STEP del fab o `instrumento.3dshapes/`), incluso DIP (SW101/SW201), LEDs, tiras de pines y los puntos de prueba (disco de 1,5 mm, `TestPoint_Pad_D1.5mm.wrl`). Sin modelo: solo los 4 agujeros (no hay cuerpo).
-- DRC con paridad contra el esquemático: **0 errores y 0 diferencias de paridad**; los 499 "sin conectar" son esperados (no hay ruteo). Advertencias: 199 `lib_footprint_mismatch` (huellas del proyecto distintas a la librería de KiCad, sin efecto) y ~28 de serigrafía (la de los BNC y J301 contra el borde son de la huella; solapes de 0,1 mm de rótulos con el contorno de las tiras).
-- Stackup: pendiente de seleccionar a mano JLC04161H-7628 en Configuración de la placa (la API de KiCad no permite fijarlo).
-- Imágenes: `extra/renders/bloques/` (una por bloque y la placa completa, F.Cu + serigrafía).
+- Rieles sin cerrar: +5VA (11 conexiones), −5VA (15), +3V3A (30), VIO (9), VREF (2), V+ (1), +5V (1), DVDD (4: pines 10 y 51 del MCU, C315/TP405), GND (20) y +3V3 (11) en pads sin lugar para su vía.
+- Señales: I2C SDA/SCL (4 + 4), TRIG1, TRIG2, GPIO47 (2), CH1_OUT (3), CH2_OUT (1), OFFS2 (2), VBUS (1), VSUP_EN_RD (1), últimos saltos de LA0_J, LA5_J, LA6_J, LA7_J, LA12_J y LA14_A.
+- Causa: el lado oeste del MCU (pines 49–60) no tiene salida con las R309–R311 y C310 donde están. Mover esas piezas o reasignar GPIO47/TRIG1/TRIG2/I2C a otros pines libera las salidas. Los rieles que no son +3V3 necesitan zonas propias en In2 (hoy el pour de +3V3 las bloquea para el enrutador): se recomienda dividirla en zonas +3V3A / ±5VA / +5V en las regiones correspondientes.
 
 ## Restricciones de layout
 
-- 4 capas, como máximo 100 × 100 mm (por encima, el PCB cuesta varias veces más). Contorno actual: 100 × 90 mm.
+- 4 capas, como máximo 100 × 100 mm (por encima, el PCB cuesta varias veces más). Contorno actual: 100 × 100 mm.
 - Todos los componentes SMD de un solo lado (ensamblado economic del fab). Los BNC y headers pasantes se sueldan a mano o se aceptan como THT del fab.
 - Test points como pads sin pieza.
 - Ningún pasivo menor que 0603 (pedido del usuario, 2026-12-11). Los que eran 0402 pasaron a 0603: 100 nF de desacople del RP2350B (CC0603KRX7R9BB104, 50 V X7R), 4,7 µF (CL10A475KO8NNNC, 16 V X5R: más capacidad efectiva a 3,3 V que el 0402 de 10 V) y los 33 Ω de los relojes (0603WAF330JT5E).

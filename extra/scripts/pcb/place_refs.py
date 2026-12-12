@@ -13,7 +13,7 @@ from fpmove import shift
 NM = 1_000_000
 H, LW = 1.0, 0.15
 CW = 0.85          # advance per character of KiCad's stroke font at 1 mm (measured on the saved board, plus margin)
-BW, BH, BM = 100.0, 90.0, 0.6   # board size and margin kept free of references (edge clearance of the silkscreen)
+BW, BH, BM = 100.0, 100.0, 0.6   # board size and margin kept free of references (edge clearance of the silkscreen)
 CLR = 0.15         # clearance from text box to courtyards, pads and other texts
 
 
