@@ -36,6 +36,23 @@ def edge_ok(x, y, m=0.85):
     return True
 vias = []        # (x, y, net)
 tracks = []
+# cobre ya existente: pistas (todas las capas) y vias, para no pisarlas
+exist_t = []; exist_v = []
+def _get(k):
+    g = M('kiapi.common.commands.GetItems')(); g.header.document.CopyFrom(doc); g.types.append(enum('kiapi.common.types.KiCadObjectType', k))
+    return api.call(g, 'kiapi.common.commands.GetItemsResponse').items
+for a in _get('KOT_PCB_TRACE'):
+    t = M('kiapi.board.types.Track')(); a.Unpack(t)
+    exist_t.append((t.start.x_nm / NM, t.start.y_nm / NM, t.end.x_nm / NM, t.end.y_nm / NM, t.width.value_nm / NM, t.net.name))
+for a in _get('KOT_PCB_VIA'):
+    t = M('kiapi.board.types.Via')(); a.Unpack(t)
+    exist_v.append((t.position.x_nm / NM, t.position.y_nm / NM, t.net.name))
+def pt_seg(px, py, x1, y1, x2, y2):
+    dx, dy = x2 - x1, y2 - y1; L = dx * dx + dy * dy
+    u = 0 if L == 0 else max(0, min(1, ((px - x1) * dx + (py - y1) * dy) / L))
+    return math.hypot(px - x1 - u * dx, py - y1 - u * dy)
+def seg_seg(a, b, t):
+    return min(pt_seg(a[0] + (b[0] - a[0]) * k / 8, a[1] + (b[1] - a[1]) * k / 8, t[0], t[1], t[2], t[3]) for k in range(9))
 done = collections.Counter(); fail = []
 grid = collections.defaultdict(list)
 for q in pads: grid[(int(q['cx'] // 5), int(q['cy'] // 5))].append(q)
@@ -50,18 +67,33 @@ def ok_via(x, y, net, own):
         if q is own: continue
         if q['net'] == net and not q['tht']: continue
         if rect_dist(x, y, q) < VR + CL + (0.3 if q['tht'] else 0): return False
-    for vx, vy, vn in vias:
+    for vx, vy, vn in vias + exist_v:
         if math.hypot(vx - x, vy - y) < 0.85: return False
+    for t in exist_t:
+        if t[5] == net: continue
+        if pt_seg(x, y, t[0], t[1], t[2], t[3]) < VR + CL + t[4] / 2: return False
     return True
 def ok_track(a, b, net, own):
     for q in near((a[0] + b[0]) / 2, (a[1] + b[1]) / 2):
         if q is own or q['net'] == net: continue
         if seg_rect_dist(a, b, q) < 0.1 + CL: return False
+    for t in exist_t:
+        if t[5] == net: continue
+        if seg_seg(a, b, t) < 0.1 + CL + t[4] / 2: return False
     return True
 targets = [q for q in pads if q['net'] in args]
+if '--only' in sys.argv:       # solo pads sin conectar segun el ultimo drc.json
+    import re
+    d = json.load(open('C:/Users/jbplo/AppData/Local/Temp/xt/drc.json')); want = set()
+    for u in d['unconnected_items']:
+        for it in u['items']:
+            m = re.search(r'Pad (\S+) \[([^\]]+)\] of (\S+)', it['description'])
+            if m and m.group(2) in args: want.add((m.group(3), m.group(1)))
+    targets = [q for q in targets if (q['ref'], q['num']) in want]
+    print('objetivo', len(targets))
 targets.sort(key=lambda q: (q['cx'], q['cy']))
 for q in targets:
-    if any(v[2] == q['net'] and math.hypot(v[0] - q['cx'], v[1] - q['cy']) < 0.01 for v in vias): continue
+    if any(v[2] == q['net'] and math.hypot(v[0] - q['cx'], v[1] - q['cy']) < 0.01 for v in vias + exist_v): continue
     big = q['hx'] > 1.0 and q['hy'] > 1.0 and not q['tht']          # pad de potencia / EP: vias dentro
     if q['tht']:
         continue                                                      # los pines pasantes ya atraviesan los planos
