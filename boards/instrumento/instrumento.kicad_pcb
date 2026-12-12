@@ -66183,22 +66183,6 @@
 		(net "ADC2_D6")
 		(uuid "bf6a2f03-cedb-4a33-b038-50250d7e44ba")
 	)
-	(via
-		(at 53.479176 55.004176)
-		(size 0.6)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "ADC2_D6")
-		(uuid "764ae76a-0f15-4fef-a950-fc2362806c3b")
-	)
-	(via
-		(at 61.754176 60.904176)
-		(size 0.6)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "ADC2_D6")
-		(uuid "b12fbe84-47ae-4b27-ac54-c8f32afa53dc")
-	)
 	(segment
 		(start 53.479176 55.004176)
 		(end 59.379176 60.904176)
