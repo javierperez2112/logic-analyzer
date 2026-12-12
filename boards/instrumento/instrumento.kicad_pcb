@@ -15168,14 +15168,14 @@
 		(layer "F.Cu")
 		(uuid "3252661b-0a09-4b1b-8aa5-f3d6e0f99b39")
 		(transform
-			(translate 34 48)
-			(rotate 90)
+			(translate 59.818 69.162)
+			(rotate 180)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C310"
-			(at -17.2 22.65 90)
+			(at 3.168 3.962 180)
 			(layer "F.Fab")
 			(uuid "7503fdf5-dff7-40f0-bad2-876c33595a3b")
 			(effects
@@ -15186,7 +15186,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at -17.2 22.65 90)
+			(at 3.168 3.962 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "5499b821-9643-4ae0-9ba0-c7e2d4d49de8")
@@ -15198,7 +15198,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0.25 49.5 90)
+			(at -23.682 21.412 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b3a44cc4-e86e-4f37-bcd0-80b79598f6e1")
@@ -15209,7 +15209,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0.25 49.5 90)
+			(at -23.682 21.412 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b457ff28-758a-4d2b-83c1-ff74fc749537")
@@ -15220,11 +15220,11 @@
 			)
 		)
 		(property "MPN" "CC0603KRX7R9BB104"
-			(at 0 0 90)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "26499e1c-4f95-4cbc-b211-1e2d1f7952b6")
+			(uuid "e96f1c94-1938-4ef3-941a-88134ef07d84")
 			(effects
 				(font
 					(size 1 1)
@@ -15233,10 +15233,10 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
+			(at 0 0 180)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "3612783e-48be-4bcd-b9b3-781463919716")
+			(uuid "e9326701-9202-4c92-8ac9-81cb3daeefa4")
 			(effects
 				(font
 					(size 1 1)
@@ -15245,11 +15245,11 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 0 0 90)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "352b0606-6b96-487b-af8d-f0c4ecba36a3")
+			(uuid "cb210430-3515-4b5d-ab93-79c37d7868e8")
 			(effects
 				(font
 					(size 1 1)
@@ -15258,11 +15258,11 @@
 			)
 		)
 		(property "LCSC" "C14663"
-			(at 0 0 90)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2aa7e1b1-84b2-4b2c-a23d-a4b54ad655e5")
+			(uuid "45b7a714-33e0-4984-b683-42096dd57191")
 			(effects
 				(font
 					(size 1 1)
@@ -15324,7 +15324,7 @@
 			(uuid "afbc545d-05c0-4fd1-9098-24324ba851d0")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 90)
+			(at 0 0 180)
 			(layer "F.Fab")
 			(uuid "a116d3a9-401f-4512-b7cf-63b935597a44")
 			(effects
@@ -15335,7 +15335,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.775 0 90)
+			(at -0.775 0 180)
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -15344,7 +15344,7 @@
 			(uuid "7be0c1c3-ac14-437b-83b0-e42eec1403e2")
 		)
 		(pad "2" smd roundrect
-			(at 0.775 0 90)
+			(at 0.775 0 180)
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -43477,14 +43477,14 @@
 		(layer "F.Cu")
 		(uuid "9cbb3bb8-ac4c-4940-a1ff-5882bbb0f1de")
 		(transform
-			(translate 38 48)
-			(rotate 90)
+			(translate 59.818 65.9265)
+			(rotate 180)
 			(scale 1 1)
 		)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R309"
-			(at -17.7 21.4 90)
+			(at 0.418 0.2265 180)
 			(layer "F.Fab")
 			(uuid "27c06236-72af-46fe-b7e1-d12008bbb3b8")
 			(effects
@@ -43495,7 +43495,7 @@
 			)
 		)
 		(property "Value" "33R"
-			(at -17.7 21.4 90)
+			(at 0.418 0.2265 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "14f694bb-61da-4b46-8833-cb1199b49ed3")
@@ -43507,7 +43507,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at -21 42.5 90)
+			(at -20.682 -3.0735 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f5b9e64b-927f-4643-8944-45a2391eb9ef")
@@ -43518,7 +43518,7 @@
 			)
 		)
 		(property "Description" ""
-			(at -21 42.5 90)
+			(at -20.682 -3.0735 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "56bda9b2-da6b-41e8-9603-9a5fa7b1bbbb")
@@ -43529,11 +43529,11 @@
 			)
 		)
 		(property "MPN" "0603WAF330JT5E"
-			(at 0 0 90)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "cc85de0f-139f-4623-85c5-ad87f25e8dba")
+			(uuid "1eaff232-2954-4404-95dd-e44ddde2a737")
 			(effects
 				(font
 					(size 1 1)
@@ -43542,10 +43542,10 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
+			(at 0 0 180)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "5cea5180-e2d1-48d6-b55e-1883d27a6a3a")
+			(uuid "06f9f9ed-4d76-42d3-98e1-c2cc16a663d0")
 			(effects
 				(font
 					(size 1 1)
@@ -43554,11 +43554,11 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 90)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8f34dff1-66b4-46e1-b1bf-8625b9684f7a")
+			(uuid "8cc85a63-830e-4293-a183-114f13303072")
 			(effects
 				(font
 					(size 1 1)
@@ -43567,11 +43567,11 @@
 			)
 		)
 		(property "LCSC" "C23140"
-			(at 0 0 90)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1003ff85-1346-42a7-b5f0-7b81d3a47faf")
+			(uuid "9a8301d9-0dac-4240-af11-a9d2b86cd035")
 			(effects
 				(font
 					(size 1 1)
@@ -43633,7 +43633,7 @@
 			(uuid "d384c2f3-1ac4-4f5b-81bb-4a95478c8dfe")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 90)
+			(at 0 0 180)
 			(layer "F.Fab")
 			(uuid "34886d1e-c36f-4682-88b0-fd6b4e72c923")
 			(effects
@@ -43644,7 +43644,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.825 0 90)
+			(at -0.825 0 180)
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -43653,7 +43653,7 @@
 			(uuid "31d4247b-063d-4453-adfd-411c290420f4")
 		)
 		(pad "2" smd roundrect
-			(at 0.825 0 90)
+			(at 0.825 0 180)
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
