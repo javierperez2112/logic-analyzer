@@ -41,3 +41,13 @@
 	(constraint hole_size (min 0.3mm))
 	(constraint via_diameter (min 0.6mm))
 )
+
+(rule "pad a pad paso fino"
+	(condition "A.Type == 'Pad' && B.Type == 'Pad'")
+	(constraint clearance (min 0.127mm))
+)
+
+(rule "Power 0.15 (no 0.2 junto a paso fino)"
+	(condition "A.NetClass == 'Power'")
+	(constraint clearance (min 0.15mm))
+)
