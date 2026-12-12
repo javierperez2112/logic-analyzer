@@ -650,7 +650,7 @@
         "wire_width": 6
       },
       {
-        "clearance": 0.2,
+        "clearance": 0.15,
         "name": "Power",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 0,
@@ -913,7 +913,7 @@
   "sheets": [
     [
       "abe3516f-6c94-5578-a7de-745cfeb572d9",
-      "Root"
+      "instrumento"
     ],
     [
       "d947cb65-da5c-51bb-87ec-008fa5a0d590",
