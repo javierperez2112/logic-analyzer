@@ -33,7 +33,7 @@ for n0, r, title in ((0, 'J501', ''), (8, 'J502', '')):
 # conector de alimentacion J503 (1x4 horizontal en el borde inferior, pin 1 = VREF a la izquierda): rotulos verticales sobre cada pin
 xj, yj = pos('J503')
 for i, s_ in enumerate(('VREF', 'V+', '+5V', 'GND')):
-    items.append(text(s_, xj + 2.54 * i, yj - 4.1, 1.0, 0.85, 'HA_CENTER', 90))
+    items.append(text(s_, xj + 2.54 * i, yj - (3.4 if i % 2 == 0 else 4.9), 1.0, 0.85, 'HA_CENTER'))
 items.append(text('ALIM', xj - 2.2, yj, 1.0, 0.85, 'HA_RIGHT'))
 # LED de direccion: "OUT" (encendido = SALIDA) en el primer lugar libre junto a cada LED
 boxes = []
