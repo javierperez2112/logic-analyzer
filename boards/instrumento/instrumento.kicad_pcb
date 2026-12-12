@@ -1005,14 +1005,14 @@
 		(layer "F.Cu")
 		(uuid "080cc50d-29ba-4048-a78d-07f11ff4418c")
 		(transform
-			(translate 82.4 61.5)
+			(translate 82.6 61.5)
 			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C315"
-			(at -2.75 -2.755 0)
+			(at -2.95 -2.755 0)
 			(layer "F.SilkS")
 			(uuid "25464cec-821c-4648-bd9d-750b5a1ecec2")
 			(effects
@@ -1023,7 +1023,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at -2.75 0.7 0)
+			(at -2.95 0.7 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "5e039371-3f8c-488e-87f6-ef9ba9ed753e")
@@ -1035,7 +1035,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at -20.9 20.5 0)
+			(at -21.1 20.5 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "036b1800-7817-4d43-95ea-b66134ef0d19")
@@ -1046,7 +1046,7 @@
 			)
 		)
 		(property "Description" ""
-			(at -20.9 20.5 0)
+			(at -21.1 20.5 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a06ef290-f929-42d0-b602-f80a30a51710")
@@ -1061,7 +1061,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f978ebef-8a3c-4f93-8102-4a7c66291470")
+			(uuid "89f6e1f1-36eb-4288-ae98-7d122f74dc31")
 			(effects
 				(font
 					(size 1 1)
@@ -1073,7 +1073,7 @@
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "426c9294-322b-4836-97ba-5a24a037db9a")
+			(uuid "a3d57780-5037-4b6a-ab61-4d1d717c1c46")
 			(effects
 				(font
 					(size 1 1)
@@ -1086,7 +1086,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "35ff7970-4730-4b6e-b7d9-62e3e9f69c1d")
+			(uuid "f10c9a52-2c49-4ce4-81cf-b6aa6df13c69")
 			(effects
 				(font
 					(size 1 1)
@@ -1099,7 +1099,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5f24c616-c14c-4950-ac97-f6a5e4d94aed")
+			(uuid "32347586-d93a-495e-b8a2-86992b47f4c9")
 			(effects
 				(font
 					(size 1 1)
@@ -12694,14 +12694,14 @@
 		(layer "F.Cu")
 		(uuid "2c939025-710e-450a-b23b-b7677bd8da9d")
 		(transform
-			(translate 79.5 59.6)
+			(translate 79.2 59.6)
 			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C304"
-			(at -4.805 3.345 0)
+			(at -4.505 3.345 0)
 			(layer "F.SilkS")
 			(uuid "5cc0a9cd-77ef-4a62-ac82-6f62e1eb52ba")
 			(effects
@@ -12712,7 +12712,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at -5.1 4.85 0)
+			(at -4.8 4.85 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "8a590176-b4d8-4655-887a-f391a2d567e0")
@@ -12724,7 +12724,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 3.9 18.65 0)
+			(at 4.2 18.65 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5c94945b-0402-456b-9414-aff86a881713")
@@ -12735,7 +12735,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 3.9 18.65 0)
+			(at 4.2 18.65 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "769a198a-0dfb-40c5-9b51-1c683bb11f0b")
@@ -12749,7 +12749,7 @@
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "80d535f7-5b8d-4500-a3db-e399e16e1c35")
+			(uuid "33de34b0-02fe-43f7-a5c3-ddd43cf22ea6")
 			(effects
 				(font
 					(size 1 1)
@@ -12762,7 +12762,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8584da7f-cfae-4986-b4a8-6ecf38802301")
+			(uuid "da45909d-55b1-4932-b8b3-53fcd2e69296")
 			(effects
 				(font
 					(size 1 1)
@@ -12775,7 +12775,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b21aef6b-3d1c-47d4-9692-d1af104f9ad0")
+			(uuid "aac34a53-e6b7-426b-ac30-3ef16e3ed1a4")
 			(effects
 				(font
 					(size 1 1)
@@ -12788,7 +12788,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3ec9b354-d9b5-42a0-87fd-037d09200947")
+			(uuid "af096901-9dab-4b08-a981-ce4823e0d646")
 			(effects
 				(font
 					(size 1 1)
@@ -45886,14 +45886,14 @@
 		(layer "F.Cu")
 		(uuid "a50c3de9-347d-4f70-9eb6-72e8172dddb4")
 		(transform
-			(translate 79.5 61.5)
+			(translate 79.2 61.5)
 			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C309"
-			(at -1.85 -2.755 0)
+			(at -1.55 -2.755 0)
 			(layer "F.SilkS")
 			(uuid "42ec2585-af49-46cf-a6eb-835453ab25bc")
 			(effects
@@ -45904,7 +45904,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at -1.85 0.7 0)
+			(at -1.55 0.7 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "a85cabff-1956-41d7-bbe6-d4e003906689")
@@ -45916,7 +45916,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at -3.25 22.25 0)
+			(at -2.95 22.25 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e28a6d99-ea65-4589-8ad4-90888d8758d3")
@@ -45927,7 +45927,7 @@
 			)
 		)
 		(property "Description" ""
-			(at -3.25 22.25 0)
+			(at -2.95 22.25 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ca6826b6-4830-4f0c-a6cd-1ecb80270420")
@@ -45941,7 +45941,7 @@
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "3f4d69c0-7b80-407e-8f80-f9ed8bfebfae")
+			(uuid "e466b553-b907-490b-a0c4-9817064bbc40")
 			(effects
 				(font
 					(size 1 1)
@@ -45954,7 +45954,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9cb8b1e3-a57c-42ec-ab43-9679210db5b5")
+			(uuid "7d745c49-f5f2-4877-87f8-f2669ed4c158")
 			(effects
 				(font
 					(size 1 1)
@@ -45967,7 +45967,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "eb4488db-466e-4123-a862-b1333324b8be")
+			(uuid "2d15cf3b-0204-4c58-b25b-b69a60b40cb2")
 			(effects
 				(font
 					(size 1 1)
@@ -45980,7 +45980,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2b92928a-6087-49bf-b50e-bc40f75553e0")
+			(uuid "08baf297-0343-41be-b2cd-86e8e9631b25")
 			(effects
 				(font
 					(size 1 1)
@@ -50119,14 +50119,14 @@
 		(layer "F.Cu")
 		(uuid "bb40538e-6a62-4f8c-a370-d5937e7e62eb")
 		(transform
-			(translate 82.4 59.6)
+			(translate 82.6 59.6)
 			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C307"
-			(at -4.205 6.855 0)
+			(at -4.405 6.855 0)
 			(layer "F.SilkS")
 			(uuid "2be46b75-80e5-49f9-b783-08258a0ecb50")
 			(effects
@@ -50137,7 +50137,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at -4.5 5.35 0)
+			(at -4.7 5.35 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "cfbdaa82-28a9-4bb7-a04a-84f0a3872373")
@@ -50149,7 +50149,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at -2.313417 -9.219398 0)
+			(at -2.513417 -9.219398 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8044102b-0d93-4146-bcc8-cff80039b014")
@@ -50160,7 +50160,7 @@
 			)
 		)
 		(property "Description" ""
-			(at -2.313417 -9.219398 0)
+			(at -2.513417 -9.219398 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ff27c805-d8ed-4deb-93a8-7afda16d8a2e")
@@ -50174,7 +50174,7 @@
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "1f3b1be3-ad05-4dd2-a478-2d8bc553cebe")
+			(uuid "77da8963-c880-4ae5-b4bd-0d2331ecfbb2")
 			(effects
 				(font
 					(size 1 1)
@@ -50187,7 +50187,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b3f344b8-bff7-496c-a200-f8005f89e77d")
+			(uuid "a161b2e0-6fc0-4f92-a08d-5eba41f001ad")
 			(effects
 				(font
 					(size 1 1)
@@ -50200,7 +50200,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9d982522-5181-4a97-873e-1e6a46d9bfde")
+			(uuid "e8bfdb84-9507-4e0d-9dbc-09c217c7e35d")
 			(effects
 				(font
 					(size 1 1)
@@ -50213,7 +50213,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "14b8df51-9a84-453e-b05a-a5d9ce0bd686")
+			(uuid "8d24f6f8-d83c-4493-b4e2-33de1843eec0")
 			(effects
 				(font
 					(size 1 1)
