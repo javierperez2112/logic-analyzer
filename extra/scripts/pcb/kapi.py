@@ -21,7 +21,7 @@ def enum(name, value):
 
 class Api:
     def __init__(self, sock):
-        self.c = KiCadClient('ipc://' + sock, 'instrumento-pcb', os.environ.get('KICAD_API_TOKEN', ''), 20000)
+        self.c = KiCadClient('ipc://' + sock, 'instrumento-pcb-%d' % os.getpid(), os.environ.get('KICAD_API_TOKEN', ''), 20000)
 
     def call(self, cmd, resp):
         import time
