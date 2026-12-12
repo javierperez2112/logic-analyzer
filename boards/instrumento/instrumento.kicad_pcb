@@ -2235,14 +2235,14 @@
 		(layer "F.Cu")
 		(uuid "0f3a8043-3398-473b-bd64-b40380051b64")
 		(transform
-			(translate 27.7 95.5)
+			(translate 10 96.9)
 			(rotate 90)
 			(scale 1 1)
 		)
 		(descr "Through hole straight pin header, 1x04, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x04 2.54mm single row")
 		(property "Reference" "J503"
-			(at 0 3.81 90)
+			(at 1.4 21.51 90)
 			(layer "F.Fab")
 			(uuid "d7cd9577-fc1f-474c-935e-8552656c204f")
 			(effects
@@ -2253,7 +2253,7 @@
 			)
 		)
 		(property "Value" "ALIM"
-			(at 0 3.81 90)
+			(at 1.4 21.51 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "855d9de2-40c2-4fdf-b14c-e4fd32ba793d")
@@ -2265,7 +2265,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 7 28 90)
+			(at 8.4 45.7 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e7982fa8-ac2e-401a-af7f-4de5b95da28c")
@@ -2276,7 +2276,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 7 28 90)
+			(at 8.4 45.7 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "0b60e0e6-c51e-4b8e-86e3-976e6b4d084a")
@@ -2290,7 +2290,7 @@
 			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "9cd6b870-d712-4e53-8271-4545101a70c5")
+			(uuid "e39cd343-1b1f-4d88-ad35-e156b6a48bc6")
 			(effects
 				(font
 					(size 1 1)
@@ -2303,7 +2303,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7b3a13e7-ae12-4298-acd3-634cf653c007")
+			(uuid "4a2d8c09-0d6b-49e6-8837-158a885f191b")
 			(effects
 				(font
 					(size 1 1)
@@ -2316,7 +2316,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "43d10117-6bb7-4359-acc0-cafd189f5580")
+			(uuid "2c313be5-cfa2-43a0-a118-28d800164201")
 			(effects
 				(font
 					(size 1 1)
@@ -2329,7 +2329,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e2d6c3aa-19b4-44f8-9ae8-20fc7f53cc56")
+			(uuid "65592182-a613-4b7b-867e-b6a4ec87ccf3")
 			(effects
 				(font
 					(size 1 1)
@@ -11868,14 +11868,14 @@
 		(layer "F.Cu")
 		(uuid "2b2dabeb-c97b-4198-bd18-7230913bbe71")
 		(transform
-			(translate 79.22 93.4)
+			(translate 79.5 96.9)
 			(rotate 90)
 			(scale 1 1)
 		)
 		(descr "Through hole straight pin header, 2x05, 2.54mm pitch, double rows")
 		(tags "Through hole pin header THT 2x05 2.54mm double row")
 		(property "Reference" "J502"
-			(at 1.275 5.08 90)
+			(at 4.775 4.8 90)
 			(layer "F.Fab")
 			(uuid "a8196ee7-0ded-4977-b9bb-681b3ade2a84")
 			(effects
@@ -11886,7 +11886,7 @@
 			)
 		)
 		(property "Value" "LA 8-15"
-			(at 1.275 5.08 90)
+			(at 4.775 4.8 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "59aa96db-54d2-4e55-afe3-c11461d63010")
@@ -11898,7 +11898,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0.35 -35.02 90)
+			(at 3.85 -35.3 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "bd424d16-c595-4a03-b3ee-0231b8fcbced")
@@ -11909,7 +11909,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0.35 -35.02 90)
+			(at 3.85 -35.3 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "4d487bd3-5cab-475d-8fe7-90092ab7713b")
@@ -11923,7 +11923,7 @@
 			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "867805b6-407e-47d3-b220-b1e5a30a5ec6")
+			(uuid "26dfa8eb-a77e-4f0a-af93-db3f47fd6f23")
 			(effects
 				(font
 					(size 1 1)
@@ -11936,7 +11936,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d72f7f7f-1419-4353-8075-ee15e49f54ab")
+			(uuid "c2ee9956-3859-4d94-a488-dac035561062")
 			(effects
 				(font
 					(size 1 1)
@@ -11949,7 +11949,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a3e326c3-1a97-4cce-98ec-a125c3c88715")
+			(uuid "984f6ae0-7d00-4385-82ad-4ea339c3cc47")
 			(effects
 				(font
 					(size 1 1)
@@ -11962,7 +11962,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ce9d70d2-e4e5-4288-aae1-e6c70099f4bb")
+			(uuid "de590857-5b88-4298-84d8-2b2742a30687")
 			(effects
 				(font
 					(size 1 1)
@@ -18545,14 +18545,14 @@
 		(layer "F.Cu")
 		(uuid "3b873317-6fbd-4383-b658-3ce979fd650f")
 		(transform
-			(translate 65.22 96.9)
+			(translate 59 96.9)
 			(rotate 90)
 			(scale 1 1)
 		)
 		(descr "Through hole straight pin header, 2x05, 2.54mm pitch, double rows")
 		(tags "Through hole pin header THT 2x05 2.54mm double row")
 		(property "Reference" "J501"
-			(at 1.275 5.08 90)
+			(at 1.275 11.3 90)
 			(layer "F.Fab")
 			(uuid "0d2e28b5-73f8-444a-9bdf-810f4e196de2")
 			(effects
@@ -18563,7 +18563,7 @@
 			)
 		)
 		(property "Value" "LA 0-7"
-			(at 1.275 5.08 90)
+			(at 1.275 11.3 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "89d00043-e421-42d9-ab00-91e20e73b016")
@@ -18575,7 +18575,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 3.85 -44.02 90)
+			(at 3.85 -37.8 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "53c19ad6-7dd9-4ada-b0c5-147af7fe72e7")
@@ -18586,7 +18586,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 3.85 -44.02 90)
+			(at 3.85 -37.8 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7ca22408-a17c-47a1-925c-51b9dfdab233")
@@ -18600,7 +18600,7 @@
 			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "ee37c0ea-5610-482f-b245-8897d096a473")
+			(uuid "b0aa14f9-c452-4f7a-9039-0d3fe5955591")
 			(effects
 				(font
 					(size 1 1)
@@ -18613,7 +18613,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d5762060-e2db-47f9-9cfa-e11beda89877")
+			(uuid "18ca9258-f67d-4dd6-aa3b-6655e69508f8")
 			(effects
 				(font
 					(size 1 1)
@@ -18626,7 +18626,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "44f52cfe-2f01-405b-836b-a758dc71619f")
+			(uuid "96b10160-938f-4e30-a77b-154f82cb36bf")
 			(effects
 				(font
 					(size 1 1)
@@ -18639,7 +18639,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "44e87ac9-0036-4b66-8dbf-1ffec745d435")
+			(uuid "7063bd0f-a8e6-4497-895d-2b7a27ddec72")
 			(effects
 				(font
 					(size 1 1)
@@ -19690,14 +19690,14 @@
 		(layer "F.Cu")
 		(uuid "416a5819-d109-4d77-aec6-ce00d07a7a9a")
 		(transform
-			(translate 86.5 52.6)
-			(rotate 0)
+			(translate 43.5 96.9)
+			(rotate 90)
 			(scale 1 1)
 		)
 		(descr "Through hole straight pin header, 1x03, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x03 2.54mm single row")
 		(property "Reference" "J302"
-			(at 0 -2.545 0)
+			(at 46.845 43 90)
 			(layer "F.SilkS")
 			(uuid "a978a397-cb3c-41f0-9183-ce8c5fa01d26")
 			(effects
@@ -19708,7 +19708,7 @@
 			)
 		)
 		(property "Value" "SWD"
-			(at 0 2.54 0)
+			(at 41.76 43 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "511e65a7-f9a9-40f4-9639-39a021970e26")
@@ -19720,7 +19720,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at -14.55 12.65 0)
+			(at 31.65 28.45 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "fb2bb51f-84a0-46f0-96c8-e450903334fd")
@@ -19731,7 +19731,7 @@
 			)
 		)
 		(property "Description" ""
-			(at -14.55 12.65 0)
+			(at 31.65 28.45 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "74feb992-583d-48d6-be34-474a23fd3077")
@@ -19742,10 +19742,10 @@
 			)
 		)
 		(property "KiLib_Generator" "connector/pin_header_socket"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "e42c887a-7114-4570-b728-8888bff85343")
+			(uuid "8c16654d-0418-41fd-bb71-a8b878255a8a")
 			(effects
 				(font
 					(size 1 1)
@@ -19754,11 +19754,11 @@
 			)
 		)
 		(property "MPN" "PZ254V-11-03P"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d07bcc8a-e5c8-40ff-b562-1d0f52b973b6")
+			(uuid "73e46d64-a841-437e-b973-049249cee46a")
 			(effects
 				(font
 					(size 1 1)
@@ -19767,11 +19767,11 @@
 			)
 		)
 		(property "Manufacturer" "XFCN"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "292c0ede-120e-461a-8833-ae3b63feee34")
+			(uuid "15219cd9-83ef-40d0-bab8-2b6e21d6d530")
 			(effects
 				(font
 					(size 1 1)
@@ -19780,11 +19780,11 @@
 			)
 		)
 		(property "LCSC" "C2937625"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ae7f7c28-f403-4b58-bb23-cb775fefe8b6")
+			(uuid "271ed5ed-200e-4f7f-9648-22d7c004c853")
 			(effects
 				(font
 					(size 1 1)
@@ -19925,7 +19925,7 @@
 			(uuid "fbf9478e-f794-447e-8a43-92ec05052e78")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 2.54 0)
+			(at 0 2.54 90)
 			(layer "F.Fab")
 			(uuid "29ca7f4d-270b-4d5d-b78c-07b68e46dfba")
 			(effects
@@ -19936,7 +19936,7 @@
 			)
 		)
 		(pad "1" thru_hole rect
-			(at 0 0)
+			(at 0 0 90)
 			(size 1.7 1.7)
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
@@ -19947,7 +19947,7 @@
 			(uuid "504ad4b7-c370-4164-af55-8587318a91f0")
 		)
 		(pad "2" thru_hole circle
-			(at 0 2.54)
+			(at 0 2.54 90)
 			(size 1.7 1.7)
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
@@ -19958,7 +19958,7 @@
 			(uuid "e4995672-c452-4310-bcbf-7fcbed2bbd22")
 		)
 		(pad "3" thru_hole circle
-			(at 0 5.08)
+			(at 0 5.08 90)
 			(size 1.7 1.7)
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
@@ -64409,14 +64409,14 @@
 		(layer "F.Cu")
 		(uuid "fae426d8-74e1-419a-81db-4f1f84f0cbac")
 		(transform
-			(translate 40.7 95.5)
+			(translate 28 96.9)
 			(rotate 90)
 			(scale 1 1)
 		)
 		(descr "Through hole straight pin header, 1x03, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x03 2.54mm single row")
 		(property "Reference" "JP501"
-			(at 0 2.54 90)
+			(at 1.4 15.24 90)
 			(layer "F.Fab")
 			(uuid "e776936a-5303-41b3-b1a0-00835ea9fbb9")
 			(effects
@@ -64427,7 +64427,7 @@
 			)
 		)
 		(property "Value" "VIO (1-2: 3V3)"
-			(at 0 2.54 90)
+			(at 1.4 15.24 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "acb3683a-1f77-4410-af89-31291a59ac06")
@@ -64439,7 +64439,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 2.5 14.05 90)
+			(at 3.9 26.75 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8dc3db63-f1da-4176-8117-7ba833cf2243")
@@ -64450,7 +64450,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 2.5 14.05 90)
+			(at 3.9 26.75 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "9179ea9a-94bf-4746-912a-8b51bf17ab76")
@@ -64465,7 +64465,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f4c06e48-ada6-4990-aca8-e4ad6fce2d85")
+			(uuid "1a84c8f2-8878-4717-840a-98f70c7226ee")
 			(effects
 				(font
 					(size 1 1)
@@ -64477,7 +64477,7 @@
 			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "34149b3d-d5c9-40fc-acfc-5bfea5f2419a")
+			(uuid "cfa185a4-6f36-4bd1-846a-34500bfea10f")
 			(effects
 				(font
 					(size 1 1)
@@ -64490,7 +64490,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "105fcd27-e158-487a-9e74-e13109ed6b6f")
+			(uuid "04614a4b-c656-40a9-87f9-8428e3d53e4c")
 			(effects
 				(font
 					(size 1 1)
@@ -64503,7 +64503,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "38909daf-02df-4bb1-a246-4c078e9b9b2f")
+			(uuid "9074034a-9490-4fc4-bef1-79cbf7d1cdd0")
 			(effects
 				(font
 					(size 1 1)
@@ -68827,30 +68827,6 @@
 				(xy 4.222949 0.568293) (xy 4.603568 0.518184) (xy 4.612144 0.517434) (xy 4.997847 0.500593) (xy 5.002165 0.5005)
 				(xy 5.065892 0.5005) (xy 94.934108 0.5005) (xy 94.997835 0.5005)
 			)
-		)
-	)
-	(group "MCU"
-		(uuid "47c0d132-2dfd-4fab-a14b-a53585492b4c")
-		(members "066a0838-4feb-4090-99d2-5ed5e05b7b77" "080cc50d-29ba-4048-a78d-07f11ff4418c"
-			"0cf0c2c4-240e-4312-b978-c1673eeb5b5c" "0ed9dc2a-ffec-46f8-8578-89e2e2b3f855"
-			"1047da6f-0b71-42ce-b09f-bf3e2fba56bd" "14f4a26d-6765-4e96-993a-ffe893866937"
-			"17c4ecf1-cfc5-40d3-8981-fb44e6e61e33" "1a245cd1-c4bb-4a37-bd1e-42c98e7da2cf"
-			"1d365af2-bc5a-468e-a63d-cfe31c97a2b0" "2c939025-710e-450a-b23b-b7677bd8da9d"
-			"3252661b-0a09-4b1b-8aa5-f3d6e0f99b39" "3db693f0-39b4-4b16-85ce-1a6349b27e93"
-			"416a5819-d109-4d77-aec6-ce00d07a7a9a" "465a70b6-bc88-416e-bb33-598965c7b24f"
-			"47db0e3f-7e08-4512-bc04-5a3f701cbd4c" "5d5c5cc9-8a1c-4c4c-bb7d-270df375da8c"
-			"6448dd49-266b-4c06-b13b-596c79c9a57f" "69017d82-7785-4f6e-b5ab-17d72361cdc9"
-			"815318ae-882c-4419-8fe3-0ec3814a6c57" "86ede8ff-7cd5-43d4-8cc7-33725ca51944"
-			"8c01babe-4eab-4493-b0df-5258e1e4eee1" "94a4ccad-b010-4b37-9389-01fc54571e66"
-			"96149ae5-5ce3-418f-9d15-f189e935d9ec" "981b985e-26a1-4eb6-b9e9-f85823eb1e8e"
-			"9cbb3bb8-ac4c-4940-a1ff-5882bbb0f1de" "a1519a3d-8f3a-4d53-884e-cdd8547434ce"
-			"a50c3de9-347d-4f70-9eb6-72e8172dddb4" "a5363a42-f6d2-47b1-9816-649dea80b4ec"
-			"ad6a8507-d440-4764-a872-a4c0bb947471" "bac2f427-d2d7-4444-9316-14e7f6f9355d"
-			"bb40538e-6a62-4f8c-a370-d5937e7e62eb" "c6205cc3-4770-4e13-b5b5-d74464e122ef"
-			"cdcfbf97-732d-4adf-b5f0-463fd4b9c20d" "ceaf318c-ff14-4ada-b2ee-f1af31bbeaa9"
-			"d8d29538-9562-4624-bc2c-d0cd31bf8072" "dc01be91-d95f-49d5-ad51-e459153ee33a"
-			"e25c6b09-651f-4bab-a854-a183364e260e" "e5c0f41b-e457-479b-a6c2-76dcc4fa6010"
-			"f959e578-075d-4f0a-8672-7211d7283d06" "fcca12f3-b0ca-44d5-8706-e47757beb61e"
 		)
 	)
 	(embedded_fonts no)
