@@ -6,8 +6,9 @@ GPIO_MAP = {}
 for i in range(16):
     GPIO_MAP[i] = ('LA%d' % i, 'la', 'bidirectional')
 for i in range(8):
-    GPIO_MAP[16 + i] = ('ADC1_D%d' % (i + 2), 'adc1', 'input')
-    GPIO_MAP[24 + i] = ('ADC2_D%d' % (i + 2), 'adc2', 'input')
+    # orden de bits invertido (GPIO16+i = ADC1_D(9-i)) para que el bus salga sin cruces
+    GPIO_MAP[16 + i] = ('ADC1_D%d' % (9 - i), 'adc1', 'input')
+    GPIO_MAP[24 + i] = ('ADC2_D%d' % (9 - i), 'adc2', 'input')
     GPIO_MAP[32 + i] = ('DAC_DB%d' % i, 'dac', 'output')
 
 

@@ -87,8 +87,8 @@ exp = {}
 for i in range(16):
     exp[i] = 'LA%d' % i
 for i in range(8):
-    exp[16 + i] = 'ADC1_D%d' % (i + 2)
-    exp[24 + i] = 'ADC2_D%d' % (i + 2)
+    exp[16 + i] = 'ADC1_D%d' % (9 - i)
+    exp[24 + i] = 'ADC2_D%d' % (9 - i)
     exp[32 + i] = 'DAC_DB%d' % i
 exp.update({40: 'DAC_CLK_MCU', 41: 'TRIG1', 42: 'ADC1_CLK_MCU', 43: 'ADC2_CLK_MCU', 44: 'I2C_SDA', 45: 'I2C_SCL',
             46: 'TRIG2', 47: 'GPIO47'})
