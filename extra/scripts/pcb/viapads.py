@@ -81,7 +81,10 @@ def ok_track(a, b, net, own):
         if t[5] == net: continue
         if seg_seg(a, b, t) < 0.1 + CL + t[4] / 2: return False
     return True
-targets = [q for q in pads if q['net'] in args]
+import os
+EXTRAS = [float(x) for x in os.environ.get('VP_EXTRAS', '0.15,0.45,0.8,1.2,1.7').split(',')]
+ONLY = set(os.environ.get('VP_ONLY', '').split(',')) - {''}
+targets = [q for q in pads if q['net'] in args and (not ONLY or q['ref'] + '.' + q['num'] in ONLY)]
 if '--only' in sys.argv:       # solo pads sin conectar segun el ultimo drc.json
     import re
     d = json.load(open('C:/Users/jbplo/AppData/Local/Temp/xt/drc.json')); want = set()
@@ -109,7 +112,7 @@ for q in targets:
     for ang in range(0, 360, 45):
         c, s = math.cos(math.radians(ang)), math.sin(math.radians(ang))
         ext = min(q['hx'] / abs(c) if abs(c) > 1e-6 else 1e9, q['hy'] / abs(s) if abs(s) > 1e-6 else 1e9)
-        for extra in (0.15, 0.45, 0.8, 1.2, 1.7):
+        for extra in EXTRAS:
             r = ext + extra
             cands.append((r, ang, q['cx'] + c * r, q['cy'] + s * r, extra))
     cands.sort()
