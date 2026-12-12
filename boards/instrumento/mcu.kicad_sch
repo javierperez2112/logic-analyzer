@@ -7587,6 +7587,16 @@
 	)
 	(wire
 		(pts
+			(xy 121.92 240.03) (xy 127 240.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19ef8e38-1e6e-472d-bf56-8b74dcd9ef0e")
+	)
+	(wire
+		(pts
 			(xy 228.6 83.82) (xy 233.68 83.82)
 		)
 		(stroke
@@ -7882,6 +7892,16 @@
 			(color 0 90 200 1)
 		)
 		(uuid "3c71324e-f27f-5418-9597-7b2108710db0")
+	)
+	(wire
+		(pts
+			(xy 116.84 234.95) (xy 121.92 234.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d007626-0b30-48f5-96ed-fbd827e596fb")
 	)
 	(wire
 		(pts
@@ -8648,16 +8668,6 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 234.95) (xy 127 234.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "90cc3ca2-081d-4e60-88cc-409fe6eb3b8b")
-	)
-	(wire
-		(pts
 			(xy 43.18 134.62) (xy 35.56 134.62)
 		)
 		(stroke
@@ -8688,16 +8698,6 @@
 			(color 0 132 132 1)
 		)
 		(uuid "966794f0-a5d7-5608-87d6-b5141a296dc2")
-	)
-	(wire
-		(pts
-			(xy 116.84 234.95) (xy 119.38 234.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "969aee2a-1c14-4181-8ade-05e7c7bdea76")
 	)
 	(wire
 		(pts
@@ -9698,6 +9698,16 @@
 		)
 		(uuid "0f7c34d7-dbaa-507f-b263-c0ca92efa831")
 	)
+	(label "XIN"
+		(at 127 240.03 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "10425c70-c75c-4cb4-82f3-97dac20abbaa")
+	)
 	(label "SWDIO"
 		(at 172.72 139.7 180)
 		(effects
@@ -9837,16 +9847,6 @@
 			(justify right bottom)
 		)
 		(uuid "39fd41ad-8467-55ae-b5de-0c0abee84dd6")
-	)
-	(label "XIN"
-		(at 127 234.95 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "45011d36-7351-4383-9017-5c7e69aebaea")
 	)
 	(label "QSPI_SD0"
 		(at 35.56 132.08 180)
@@ -12272,6 +12272,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 93.98 231.14 0)
@@ -12300,18 +12305,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 93.98 231.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "LCSC" "C15849"
 			(at 93.98 231.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "caa70c91-180b-45ef-9209-381aee4896d6")
@@ -15829,121 +15849,6 @@
 		)
 	)
 	(symbol
-		(lib_name "R_Small_US_1")
-		(lib_id "Device:R_Small_US")
-		(at 121.92 234.95 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7ca5001f-04f8-4078-986b-f7e57904f762")
-		(property "Reference" "R312"
-			(at 122.682 234.442 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "33R"
-			(at 122.682 235.966 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 121.92 234.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 121.92 234.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small US symbol"
-			(at 121.92 234.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "0603WAF330JT5E"
-			(at 121.92 234.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 121.92 234.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C23140"
-			(at 121.92 234.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "27ae1873-7c65-4f67-833e-3a87629becf4")
-		)
-		(pin "2"
-			(uuid "738aaec8-1cae-4788-8f05-28b92655dfd6")
-		)
-		(instances
-			(project "instrumento"
-				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/d947cb65-da5c-51bb-87ec-008fa5a0d590"
-					(reference "R312")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R_Small_US")
 		(at 76.2 50.8 90)
 		(unit 1)
@@ -16127,6 +16032,101 @@
 			(project "instrumento"
 				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/d947cb65-da5c-51bb-87ec-008fa5a0d590"
 					(reference "#PWR3035")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "R_Small_US_1")
+		(lib_id "Device:R_Small_US")
+		(at 121.92 237.49 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "844bbf54-8048-4c01-940b-65c2dcf4657a")
+		(property "Reference" "R312"
+			(at 122.682 236.982 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "33R"
+			(at 122.682 238.506 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 121.92 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(property "Datasheet" ""
+			(at 121.92 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 121.92 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF330JT5E"
+			(at 121.92 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 121.92 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(property "LCSC" "C23140"
+			(at 121.92 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(pin "1"
+			(uuid "97c63463-d025-49c6-b0e0-fca2a264fe8b")
+		)
+		(pin "2"
+			(uuid "03004fa8-63ae-44d8-8acc-a743b9bda357")
+		)
+		(instances
+			(project "instrumento"
+				(path "/abe3516f-6c94-5578-a7de-745cfeb572d9/d947cb65-da5c-51bb-87ec-008fa5a0d590"
+					(reference "R312")
 					(unit 1)
 				)
 			)
@@ -19545,6 +19545,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 83.82 231.14 0)
@@ -19573,18 +19578,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "YAGEO"
 			(at 83.82 231.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "LCSC" "C14663"
 			(at 83.82 231.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "32e00510-c7f9-408f-a8a3-483d517ce0e6")
