@@ -15168,14 +15168,14 @@
 		(layer "F.Cu")
 		(uuid "3252661b-0a09-4b1b-8aa5-f3d6e0f99b39")
 		(transform
-			(translate 59.818 69.162)
+			(translate 59.818 69.2)
 			(rotate 180)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C310"
-			(at 3.168 3.962 180)
+			(at 3.168 4 180)
 			(layer "F.Fab")
 			(uuid "7503fdf5-dff7-40f0-bad2-876c33595a3b")
 			(effects
@@ -15186,7 +15186,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 3.168 3.962 180)
+			(at 3.168 4 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "5499b821-9643-4ae0-9ba0-c7e2d4d49de8")
@@ -15198,7 +15198,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at -23.682 21.412 180)
+			(at -23.682 21.45 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b3a44cc4-e86e-4f37-bcd0-80b79598f6e1")
@@ -15209,7 +15209,7 @@
 			)
 		)
 		(property "Description" ""
-			(at -23.682 21.412 180)
+			(at -23.682 21.45 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b457ff28-758a-4d2b-83c1-ff74fc749537")
@@ -15224,7 +15224,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e96f1c94-1938-4ef3-941a-88134ef07d84")
+			(uuid "d3c0547e-a52c-4df5-a10e-c34b58d21672")
 			(effects
 				(font
 					(size 1 1)
@@ -15236,7 +15236,7 @@
 			(at 0 0 180)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "e9326701-9202-4c92-8ac9-81cb3daeefa4")
+			(uuid "69b940ce-14d5-4995-a27f-90183a7bd95c")
 			(effects
 				(font
 					(size 1 1)
@@ -15249,7 +15249,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "cb210430-3515-4b5d-ab93-79c37d7868e8")
+			(uuid "0b47e813-1360-4a75-81c4-e6619ef85866")
 			(effects
 				(font
 					(size 1 1)
@@ -15262,7 +15262,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "45b7a714-33e0-4984-b683-42096dd57191")
+			(uuid "08fa0218-4c46-49d8-9e9e-78e4429b5692")
 			(effects
 				(font
 					(size 1 1)
