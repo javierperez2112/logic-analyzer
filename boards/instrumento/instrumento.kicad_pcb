@@ -402,14 +402,14 @@
 		(layer "F.Cu")
 		(uuid "066a0838-4feb-4090-99d2-5ed5e05b7b77")
 		(transform
-			(translate 56.6 68)
+			(translate 59.4 67.7)
 			(rotate 180)
 			(scale 1 1)
 		)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R310"
-			(at -2.8 0.3 180)
+			(at 0 0 180)
 			(layer "F.Fab")
 			(uuid "6d7521c4-cad1-4aa7-871e-85290dfa89c7")
 			(effects
@@ -420,7 +420,7 @@
 			)
 		)
 		(property "Value" "33R"
-			(at -2.8 0.3 180)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "96d4f286-b4e8-47d2-81a8-a3a3c3d62668")
@@ -432,7 +432,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at -23.9 1 180)
+			(at -21.1 0.7 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "6f587b57-eedb-43c0-90cf-97201971eab5")
@@ -443,7 +443,7 @@
 			)
 		)
 		(property "Description" ""
-			(at -23.9 1 180)
+			(at -21.1 0.7 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e6cfd2e3-19d3-43ed-b4f7-558ffb1318e7")
@@ -457,7 +457,7 @@
 			(at 0 0 180)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "eda672b4-0a6d-437f-8578-5ec43070c504")
+			(uuid "2ee30088-3c65-4b02-be4e-a39bb6011b41")
 			(effects
 				(font
 					(size 1 1)
@@ -470,7 +470,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "81aad876-4a70-4f90-84b0-98f1f4165781")
+			(uuid "ac1783f6-1575-42cc-af4a-b9f177c6e2f4")
 			(effects
 				(font
 					(size 1 1)
@@ -483,7 +483,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "da8fafe9-ade6-4b2a-8b61-28ebb1b7a51c")
+			(uuid "63eacd4a-419f-4f18-9515-fcb53bc7bf6c")
 			(effects
 				(font
 					(size 1 1)
@@ -496,7 +496,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8e62b821-326b-4b19-be10-9ebdad01c4e6")
+			(uuid "7d8c7d76-b89a-4e46-af54-272fca546a70")
 			(effects
 				(font
 					(size 1 1)
