@@ -52244,7 +52244,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "dad65696-32af-4ea5-b5b4-182ea252b2f7")
+			(uuid "b5b188a5-b627-49ca-a2fc-c57b63bd8980")
 			(effects
 				(font
 					(size 1 1)
@@ -52256,7 +52256,7 @@
 			(at 15.9 -24.75 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "f2116a77-f38f-46e6-9a5a-73636bad9e1c")
+			(uuid "04fc5627-8485-49c4-b50b-9a6d07a90b31")
 			(effects
 				(font
 					(size 1 1)
@@ -52269,7 +52269,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "56d0eb8c-c141-46e0-99e1-cc7335ce4621")
+			(uuid "debeadae-36dc-4b28-9025-4347133e229a")
 			(effects
 				(font
 					(size 1 1)
@@ -52282,7 +52282,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ec9751c7-3623-48bc-9f59-87bf86e9b6b0")
+			(uuid "5a846258-744b-424f-a40c-cc81f6466561")
 			(effects
 				(font
 					(size 1 1)
@@ -52295,7 +52295,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3ae62a7e-265f-46e0-a7f4-659acf80f08f")
+			(uuid "e2794561-e1b1-499a-836f-15ca1c7e63ee")
 			(effects
 				(font
 					(size 1 1)
@@ -65585,7 +65585,7 @@
 			(at -31.05 30.55 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "d742bac4-5fa1-4464-8af5-e07c559d2691")
+			(uuid "f4c80e17-4d8d-4192-b80d-cc505d07d6d6")
 			(effects
 				(font
 					(size 1 1)
@@ -65598,7 +65598,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "cd97798a-e94f-4889-9b96-b28ac6cf4724")
+			(uuid "3a8cd239-35e8-45fa-bca2-d2803789a30f")
 			(effects
 				(font
 					(size 1 1)
@@ -65610,7 +65610,7 @@
 			(at -31.05 30.55 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "bd6a23a6-5319-47f3-9eb5-f580d53c89b3")
+			(uuid "9b35ee68-aa47-4ad0-9b5f-0e903fc4880e")
 			(effects
 				(font
 					(size 1 1)
@@ -65623,7 +65623,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "708b9ad5-647f-4cf8-a7bd-48d52edf4576")
+			(uuid "61b0d404-43c6-4965-94f8-5643e4a08697")
 			(effects
 				(font
 					(size 1 1)
@@ -65636,7 +65636,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "57737991-62f1-4223-88a3-da7d30c05f9b")
+			(uuid "f9083f92-4e48-4e7e-8eb5-56b59914a543")
 			(effects
 				(font
 					(size 1 1)
