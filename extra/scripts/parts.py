@@ -61,7 +61,8 @@ P = {
     'PTC':   ('0.75A', 'Fuse:Fuse_1206_3216Metric', 'SMD1206B075TF/16', 'Brightking', 'C269118'),
     'L3u3':  ('3.3uH', 'instrumento:L_Abracon_AOTA-B201610', 'AOTA-B201610S3R3-101-T', 'Abracon LLC', 'C42411119'),
     'LED':   ('rojo', 'LED_SMD:LED_0603_1608Metric', 'KT-0603R', 'Hubei KENTO Elec', 'C2286'),
-    'XTAL':  ('12MHz', 'Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm', 'ABM8-272-T3', 'Abracon LLC', 'C20625731'),
+    # oscilador activo CMOS 1.8-3.3 V, +-10 ppm / +-20 ppm (hoja YXC YSO110TR); reemplaza al cristal ABM8-272-T3
+    'OSC':   ('12MHz', 'instrumento:Oscillator_SMD_YXC_YSO110TR_2.0x1.6mm', 'OT7EL89CJI-111YLC-12M', 'YXC Crystal Oscillators', 'C7425461'),
     'SW':    ('TS-1187A', 'instrumento:SW_Push_1P1T_XKB_TS-1187A', 'TS-1187A-B-A-B', 'XKB Connection', 'C318884'),
     'Q':     ('2N7002', 'Package_TO_SOT_SMD:SOT-23', '2N7002', 'Jiangsu Changjing Electronics Technology Co., Ltd.', 'C8545'),
     'BAV199': ('BAV199', 'Package_TO_SOT_SMD:SOT-23', 'BAV199', 'Jiangsu Changjing Electronics Technology Co., Ltd.', 'C68971'),

@@ -38,7 +38,7 @@ def build(sh):
 
     # ---------------- crystal: drawn in the clocks block, joined by local labels
     lab(sh, u, pn('XIN'), 'XIN', L=5.08, color=COL['clk'])
-    lab(sh, u, pn('XOUT'), 'XOUT', L=5.08, color=COL['clk'])
+    nc(sh, u, pn('XOUT'))  # oscilador activo por XIN: XOUT sin conectar
 
     # ---------------- top power pins
     top = {n: u[pn(n)] for n in ('VREG_AVDD', 'USB_OTP_VDD', 'ADC_AVDD', 'QSPI_IOVDD', 'IOVDD', 'VREG_VIN',
@@ -238,22 +238,23 @@ def clocks_block(sh, x0, y0):
         sh.label(a, (x0 + 20.32, y), 'L')
         r = two(sh, 'R33', (x0 + 20.32, y), 'R', side='U')
         labat(sh, r[2], 'R', b, L=7.62, kind='global', shape='output', color=COL['clk'])
-    # crystal 12 MHz: 15 pF to GND on each pin, 1k in series with XOUT (RP2350 hardware guide)
-    yI, yO = y0 + 10.16, y0 + 22.86
+    # reloj de 12 MHz: oscilador activo CMOS (YXC OT7EL89CJI) por XIN, XOUT sin conectar.
+    # EN a +3V3 (activo en alto o flotante), 33R de amortiguacion en la salida, 100nF + 1uF en Vdd.
     xc = x0 + 88.9
-    y1 = part(sh, 'XTAL', 'Device:Crystal_GND24_Small', xc, (yI + yO) / 2, rot=90, prefix='Y',
-              refpos=(-3.0, -1.0, 'right'), valpos=(-3.0, 1.2, 'right'))
-    pt, pb = sorted((y1['1'], y1['3']), key=lambda p: p[1])
-    sh.label('XIN', (x0 + 66.04, yI), 'L')
-    sh.wire((x0 + 66.04, yI), (xc, yI), pt, color=COL['clk'])
-    decap(sh, 'C15p', x0 + 76.2, yI, side='L')
-    sh.wire(pb, (xc, yO), (x0 + 76.2, yO), color=COL['clk'])
-    decap(sh, 'C15p', x0 + 76.2, yO, side='L')
-    r = two(sh, 'R1k', (xc + 5.08, yO), 'R', side='D')
-    sh.wire((xc, yO), r[1], color=COL['clk'])
-    labat(sh, r[2], 'R', 'XOUT', L=2.54, color=COL['clk'])
-    gnd(sh, stub(sh, y1['2'], y1.out('2'), 2.54))
-    sh.rect(x0, y0, x0 + 115.0, y0 + 35.56, BOX['mcu'], 'Relojes: 33R en serie y cristal 12 MHz')
+    yc = y0 + 16.51
+    y1 = part(sh, 'OSC', 'Oscillator:ASE-xxxMHz', xc, yc, prefix='Y')
+    pin_gnd(sh, y1, '2', 0)
+    sh.wire(y1['4'], (xc, yc - 10.16), color=COL['clk'])
+    rail = (xc, yc - 10.16)
+    pwr(sh, '+3V3', rail)
+    sh.wire(rail, (xc - 25.4, yc - 10.16), color=COL['clk'])
+    sh.wire(y1['1'], (y1['1'][0], yc - 10.16), color=COL['clk'])
+    decap(sh, 'C100n', xc - 25.4, yc - 6.35, side='R')
+    decap(sh, 'C1u', xc - 15.24, yc - 6.35, side='R')
+    r = two(sh, 'R33', (xc + 12.7, yc), 'D', side='R')
+    sh.wire(y1['3'], (xc + 12.7, yc), color=COL['clk'])
+    labat(sh, r[2], 'R', 'XIN', L=5.08, color=COL['clk'])
+    sh.rect(x0, y0, x0 + 115.0, y0 + 35.56, BOX['mcu'], 'Relojes: 33R en serie y oscilador activo 12 MHz (XIN)')
 
 
 def exp_block(sh, x0, y0):
