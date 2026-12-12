@@ -632,10 +632,10 @@
     "classes": [
       {
         "bus_width": 12,
-        "clearance": 0.127,
-        "diff_pair_gap": 0.25,
+        "clearance": 0.15,
+        "diff_pair_gap": 0.2,
         "diff_pair_via_gap": 0.25,
-        "diff_pair_width": 0.2,
+        "diff_pair_width": 0.3,
         "line_style": 0,
         "microvia_diameter": 0.3,
         "microvia_drill": 0.1,
@@ -643,11 +643,35 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.127,
+        "track_width": 0.2,
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
+      },
+      {
+        "clearance": 0.15,
+        "name": "Power",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.4,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3
+      },
+      {
+        "clearance": 0.15,
+        "diff_pair_gap": 0.2,
+        "diff_pair_width": 0.3,
+        "name": "USB",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.2,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3
       }
     ],
     "meta": {
@@ -657,7 +681,68 @@
     "net_chain_netclasses": {},
     "net_colors": {},
     "netclass_assignments": {},
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "Power",
+        "pattern": "+3V3"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "+3V3A"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "+5V"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "+5VA"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "-5VA"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "DVDD"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "VIO"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "V+"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "VBUS"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "VREF"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "/Alimentaci*/V_LDO"
+      },
+      {
+        "netclass": "USB",
+        "pattern": "/MCU y USB/USB_DP"
+      },
+      {
+        "netclass": "USB",
+        "pattern": "/MCU y USB/USB_DM"
+      },
+      {
+        "netclass": "USB",
+        "pattern": "Net-(J301-D+-PadA6)"
+      },
+      {
+        "netclass": "USB",
+        "pattern": "Net-(J301-D--PadA7)"
+      }
+    ]
   },
   "pcbnew": {
     "find_by_properties": {
@@ -665,7 +750,7 @@
     },
     "last_paths": {
       "idf": "",
-      "netlist": "",
+      "netlist": "C:/Users/jbplo/AppData/Local/Temp/new.net",
       "plot": "",
       "specctra_dsn": "",
       "step": "",
@@ -828,7 +913,7 @@
   "sheets": [
     [
       "abe3516f-6c94-5578-a7de-745cfeb572d9",
-      "Root"
+      "instrumento"
     ],
     [
       "d947cb65-da5c-51bb-87ec-008fa5a0d590",

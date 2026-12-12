@@ -3615,7 +3615,7 @@
 		(effects
 			(font
 				(size 2 2)
-				(thickness 0.64)
+				(thickness 0.4)
 				(bold yes)
 				(color 180 40 40 1)
 			)
@@ -3629,7 +3629,7 @@
 		(effects
 			(font
 				(size 2 2)
-				(thickness 0.64)
+				(thickness 0.4)
 				(bold yes)
 				(color 180 40 40 1)
 			)
@@ -3643,7 +3643,7 @@
 		(effects
 			(font
 				(size 2 2)
-				(thickness 0.64)
+				(thickness 0.4)
 				(bold yes)
 				(color 180 40 40 1)
 			)
@@ -3669,7 +3669,7 @@
 		(effects
 			(font
 				(size 2 2)
-				(thickness 0.64)
+				(thickness 0.4)
 				(bold yes)
 				(color 180 40 40 1)
 			)
@@ -3683,7 +3683,7 @@
 		(effects
 			(font
 				(size 2 2)
-				(thickness 0.64)
+				(thickness 0.4)
 				(bold yes)
 				(color 180 40 40 1)
 			)
@@ -3721,7 +3721,7 @@
 		(effects
 			(font
 				(size 2 2)
-				(thickness 0.64)
+				(thickness 0.4)
 				(bold yes)
 				(color 180 40 40 1)
 			)
@@ -3747,7 +3747,7 @@
 		(effects
 			(font
 				(size 2 2)
-				(thickness 0.64)
+				(thickness 0.4)
 				(bold yes)
 				(color 180 40 40 1)
 			)
@@ -3761,7 +3761,7 @@
 		(effects
 			(font
 				(size 2 2)
-				(thickness 0.64)
+				(thickness 0.4)
 				(bold yes)
 				(color 180 40 40 1)
 			)
@@ -4212,16 +4212,6 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 38.1) (xy 50.8 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4a4abb31-088e-5d49-9ccc-f499e973d741")
-	)
-	(wire
-		(pts
 			(xy 124.46 40.64) (xy 121.92 40.64)
 		)
 		(stroke
@@ -4528,7 +4518,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 38.1) (xy 45.72 38.1)
+			(xy 38.1 38.1) (xy 50.8 38.1)
 		)
 		(stroke
 			(width 0)
