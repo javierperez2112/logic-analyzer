@@ -1,7 +1,7 @@
 import sys
 sys.argv=['x']
 exec(open('rigid.py').read().replace("if __name__ == '__main__':", 'if False:'))
-ns={}; exec(open(sys.argv[0] and 'opt9_79.py').read(), ns); P=place(ns['PLAN']); report(P,'rigid.png')
+ns={}; exec(open(sys.argv[0] and 'plan_final2.py').read(), ns); P=place(ns['PLAN']); report(P,'rigid.png')
 S=segs(P)
 cnt=collections.Counter()
 for i in range(len(S)):

@@ -9,7 +9,7 @@ REG = {  # k permitidos, x0,x1, y0,y1 (ancla)
  'MCU': ([2], 56, 82, 58, 70), 'ADC2': ([3], 52, 86, 49, 54), 'ADC1': ([1, 3], 84, 94, 22, 34),
  'TRG': ([0, 2], 84, 94, 8, 14), 'GEN_DAC': ([2], 40, 68, 50, 75), 'FLASH': ([0, 1, 2, 3], 55, 90, 70, 95),
  'LA1': ([0], 40, 92, 77, 80.5), 'LA2': ([0], 40, 92, 77, 80.5), 'LAX': ([0], 12, 60, 95, 96.5), 'LAL': ([0, 1, 2, 3], 30, 95, 45, 80),
- 'USB': ([1], 96, 98, 40, 56), 'EXP': ([0, 1, 2, 3], 25, 70, 64, 92), 'PWR': ([0, 1, 2, 3], 12, 45, 70, 92),
+ 'USB': ([0], 96, 98, 40, 56), 'EXP': ([0, 1, 2, 3], 25, 70, 64, 92), 'PWR': ([0, 1, 2, 3], 12, 45, 70, 92),
  'BOOT': ([0, 1, 2, 3], 86, 97, 57, 68), 'RST': ([0, 1, 2, 3], 86, 97, 57, 68), 'SWD': ([0, 1, 2, 3], 30, 90, 45, 95)}
 FREE = [b for b in REG]
 if os.environ.get('WIDE'):
@@ -22,7 +22,7 @@ W = dict(cr=3.0, th=6.0, ov=40.0, out=30.0, den=1.2, ln=0.04)
 def score(PLN, full=False):
     P = place(PLN)
     cr, S = crossings(P); th = through(P, S)
-    ov = len(overlaps(P)); out = len([r for r, f in P.items() if r not in ('J101', 'J201', 'J701') and outside(rect(f))])
+    ov = len(overlaps(P)); out = len([r for r, f in P.items() if r not in ('J101', 'J201', 'J701', 'J301') and outside(rect(f))])
     D = density(P); dn = [D[j][i] for j in range(4) for i in range(4) if not (i == 0 and j < 2)]; m = sum(dn) / len(dn); sd = (sum((v - m) ** 2 for v in dn) / len(dn)) ** .5 + 0.8 * max(0, max(dn) - 42)
     ln = lengths(P)
     crw = sum(v * (0.3 if (a in ('ANA', 'CLK') or b in ('ANA', 'CLK')) else 1 if (a[0] == 'I' or b[0] == 'I') else 3) for (a, b), v in cr.items())
@@ -53,4 +53,4 @@ for it in range(iters):
     if it % 200 == 0: print(it, round(cur_s, 1), round(best[0], 1), round(time.time() - t0), flush=True)
 s, d = score(best[1], True)
 print('FINAL', round(best[0], 1), d, flush=True)
-open('opt10_%d.py' % seed, 'w').write('PLAN = ' + json.dumps({k: list(v) for k, v in best[1].items()}).replace('], ', '],\n ') + '\n')
+open('opt11_%d.py' % seed, 'w').write('PLAN = ' + json.dumps({k: list(v) for k, v in best[1].items()}).replace('], ', '],\n ') + '\n')
