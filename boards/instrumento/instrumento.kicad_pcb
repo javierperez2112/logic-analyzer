@@ -74432,6 +74432,14 @@
 		(uuid "93f4c1c9-5406-43ce-9f69-4aab77396bba")
 	)
 	(segment
+		(start 56.475 20.085)
+		(end 57.1 20.085)
+		(width 0.3)
+		(layer "F.Cu")
+		(net "-5VA")
+		(uuid "950db4ff-8935-47cc-863f-8a413230f3e7")
+	)
+	(segment
 		(start 20.305191 55.920633)
 		(end 21.24425 54.981575)
 		(width 0.3)
