@@ -53485,7 +53485,7 @@
 			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "1d8cd817-d876-431f-956d-def56f89e454")
+			(uuid "66033aea-6f3a-4c8d-9fa3-e4e03c4cd561")
 			(effects
 				(font
 					(size 1 1)
@@ -53498,7 +53498,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "961fa515-8e63-42d3-bf03-a241e005fbfa")
+			(uuid "163b3322-3d0c-4310-af06-9534b5415120")
 			(effects
 				(font
 					(size 1 1)
@@ -53511,7 +53511,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "bf31ae26-a7b2-4485-9b38-cbb3ed45e850")
+			(uuid "5056c9e9-a492-40d2-8d48-59e856ee3c9c")
 			(effects
 				(font
 					(size 1 1)
@@ -53524,7 +53524,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3bff0ffd-6d4b-443b-a94c-f63daf64cc7e")
+			(uuid "7a6ce041-cdb6-4d7a-a8fc-6186b9ecfc8d")
 			(effects
 				(font
 					(size 1 1)
@@ -66576,44 +66576,12 @@
 		(uuid "1aa828a5-4083-4055-8308-dc833aef18ec")
 	)
 	(segment
-		(start 63.004013 62.029013)
-		(end 66.779013 62.029013)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "/MCU y USB/XIN")
-		(uuid "3c1f3f86-415e-4b6a-99bb-7da2612a3471")
-	)
-	(segment
-		(start 60.025 58.55)
-		(end 60.025 59.05)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "/MCU y USB/XIN")
-		(uuid "66353c0d-9e92-40d2-822a-5615c0bb4d64")
-	)
-	(segment
 		(start 67.1 61.708026)
 		(end 67.1 61.25)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "/MCU y USB/XIN")
 		(uuid "94edba6c-ecd6-4a4d-b09e-29133dac344e")
-	)
-	(segment
-		(start 66.779013 62.029013)
-		(end 67.1 61.708026)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "/MCU y USB/XIN")
-		(uuid "98e2ea08-0a17-4883-bdc3-6664f2373fca")
-	)
-	(segment
-		(start 60.025 59.05)
-		(end 63.004013 62.029013)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "/MCU y USB/XIN")
-		(uuid "c312401d-e383-40ca-bda5-0c53a1d7ea0c")
 	)
 	(via
 		(at 67.1 62.95)
