@@ -14,7 +14,7 @@ Qué puede hacer el equipo, visto desde afuera. El detalle de diseño (piezas, p
 | Conexión a la PC | USB-C, 12 Mbit/s (captura a memoria y después envía) |
 | Alimentación | por USB (5 V) |
 | Placa | 4 capas, 100 × 90 mm |
-| Costo por placa armada | ~USD 24,63, estimado (objetivo: menos de USD 25, sin setup fee ni compras mínimas) |
+| Costo por placa armada | ~USD 24,81, estimado (objetivo: menos de USD 25, sin setup fee ni compras mínimas) |
 
 ## Analizador lógico
 
