@@ -49721,14 +49721,14 @@
 		(layer "F.Cu")
 		(uuid "bac2f427-d2d7-4444-9316-14e7f6f9355d")
 		(transform
-			(translate 36 48)
+			(translate 62.1523 59.118)
 			(rotate 90)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C308"
-			(at -12.945 21.4 90)
+			(at -1.827 -4.7523 90)
 			(layer "F.SilkS")
 			(uuid "c9258583-e423-40e8-b9b3-4eddfa04f18b")
 			(effects
@@ -49739,7 +49739,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at -14.45 21.4 90)
+			(at -3.332 -4.7523 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "796e78ac-8076-44ad-9e57-603d69ad63ae")
@@ -49751,7 +49751,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at -26.25 48 90)
+			(at -15.132 21.8477 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "aaba6610-3257-4d34-a754-a12528348cba")
@@ -49762,7 +49762,7 @@
 			)
 		)
 		(property "Description" ""
-			(at -26.25 48 90)
+			(at -15.132 21.8477 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ceb468be-149e-4e45-b8d3-60490c10a5fd")
@@ -49776,7 +49776,7 @@
 			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "e5bd9d39-8cf6-47e2-867c-137d222f81d8")
+			(uuid "31472de7-95ed-4028-956b-baeaec1d9c94")
 			(effects
 				(font
 					(size 1 1)
@@ -49789,7 +49789,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "931bc433-f4fc-4c74-b5a5-440175935eb4")
+			(uuid "ad7b4f3e-eaf6-485a-b93c-19b001fa4a3f")
 			(effects
 				(font
 					(size 1 1)
@@ -49802,7 +49802,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "976e4a83-1f04-465d-8fad-bdb88af0c158")
+			(uuid "cbaf8e8b-6087-4557-b631-df29265d94d0")
 			(effects
 				(font
 					(size 1 1)
@@ -49815,7 +49815,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c4741b99-882e-4b74-a026-d24980493e0a")
+			(uuid "ea2495dc-eef0-4765-be36-1de2284b3342")
 			(effects
 				(font
 					(size 1 1)
