@@ -47,6 +47,8 @@
 #define ST_HW_ERROR          7
 
 // ---- streams ---------------------------------------------------------------
+// ADC streams (CH1, CH2) are always delivered as ordinary 8-bit codes (D9 = MSB), whatever the
+// GPIO order on the board.
 #define STREAM_LA            0
 #define STREAM_CH1           1      // ADC1
 #define STREAM_CH2           2      // ADC2 (CH1 delayed half a period when interleaved)

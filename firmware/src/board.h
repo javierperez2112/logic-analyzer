@@ -5,8 +5,12 @@
 
 // ---- GPIO --------------------------------------------------------------
 #define PIN_LA_BASE      0   // GPIO 0-15: logic channels (bank L = 0-7, bank H = 8-15)
-#define PIN_ADC1_BASE   16   // GPIO 16-23: ADC1 D2..D9 (LSB first)
-#define PIN_ADC2_BASE   24   // GPIO 24-31: ADC2 D2..D9
+#define PIN_ADC1_BASE   16   // GPIO 16-23: ADC1 D9..D2 (GPIO16 = D9 = MSB: buses run straight on the board)
+#define PIN_ADC2_BASE   24   // GPIO 24-31: ADC2 D9..D2 (GPIO24 = D9)
+// The PIO reads the 8 pins with GPIO16 as bit 0, so the raw sample has its bits reversed.
+// The firmware un-reverses it wherever it reads ADC data (trigger search, min/max, READ):
+// the PC always gets ordinary 8-bit codes. Set to 0 if a board wires D2 to the lowest GPIO.
+#define ADC_BITS_REVERSED 1
 #define PIN_DAC_BASE    32   // GPIO 32-39: DAC DB0..DB7
 #define PIN_DAC_CLK     40
 #define PIN_TRIG1       41   // comparator CH1: high while input > THR1

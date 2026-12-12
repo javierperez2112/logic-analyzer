@@ -258,3 +258,9 @@ El micro no lee el DIP: el usuario indica la posición en el software, por canal
 | ÷1,950 | OFF | ~1,95 MΩ | ±1,95 / ±0,975 / ±0,49 / ±0,195 V (nominal ±2/±1/±0,5/±0,2) |
 
 El factor de cada modo y canal es calibrable y se guarda en la flash del equipo (bloque de calibración, JSON). El firmware no cambia: trabaja en códigos del ADC.
+
+## 17. Orden de bits de los ADC (cambio de hardware)
+
+Los buses de los ADC salen en orden inverso para que queden rectos en la placa: GPIO16 = ADC1 D9 (MSB) … GPIO23 = D2; GPIO24 = ADC2 D9 … GPIO31 = D2. El PIO lee la muestra con GPIO16 como bit 0, así que el byte crudo queda con los bits invertidos.
+
+El firmware lo corrige en un solo lugar (`adc_code()` en `capture.c`, una instrucción `rbit`; se desactiva con `ADC_BITS_REVERSED` en `board.h`), en todo lo que lee datos de los ADC: búsqueda exacta del trigger, mín/máx y lectura. **La PC recibe siempre códigos de 8 bit normales**: Python, el simulador y MATLAB no cambian. La memoria sigue guardando el byte crudo, y el costo es de unos pocos ciclos por muestra al leer.

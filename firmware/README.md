@@ -15,7 +15,7 @@ Para grabarlo: mantener BOOTSEL al conectar (o mandar el comando `CMD_BOOTSEL`) 
 | Archivo | Qué hace |
 |---|---|
 | `boards/instrumento.h` | definición de placa (RP2350B, flash de 2 MB) |
-| `src/board.h` | mapa de GPIO, direcciones I2C, bits del expansor y **tabla conector → GPIO** del analizador (`LA_GPIO`, completar con el ruteo final) |
+| `src/board.h` | mapa de GPIO (ADC: GPIO16 = D9 = MSB; el firmware ordena los bits), direcciones I2C, bits del expansor y **tabla conector → GPIO** del analizador (`LA_GPIO`, completar con el ruteo final) |
 | `src/proto.h` | protocolo con la PC (fuente única; `software/` lo verifica en sus pruebas) |
 | `src/capture.c` | captura lógica y de los ADC con PIO + DMA, trigger en el núcleo 1 |
 | `src/awg.c` | generador (DAC MS9708) |

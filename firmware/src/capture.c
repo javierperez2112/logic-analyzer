@@ -307,9 +307,23 @@ void capture_reset_after_clock_change(void) {
 
 // ---------------------------------------------------------------- data access
 
+// ADC pins are wired MSB-first (see board.h): the raw byte has reversed bit order.
+static inline uint32_t adc_code(uint32_t raw) {
+#if ADC_BITS_REVERSED
+    uint32_t r;
+    __asm__("rbit %0, %1" : "=r"(r) : "r"(raw));
+    return r >> 24;
+#else
+    return raw & 0xFF;
+#endif
+}
+
+static inline bool is_adc(const stream_t *s) { return s != &S[STREAM_LA]; }
+
 static inline uint32_t sample_at(const stream_t *s, uint64_t abs) {
     uint32_t off = (uint32_t)((abs * s->bps) % s->bytes);
-    return s->bps == 2 ? *(const uint16_t *)(s->base + off) : s->base[off];
+    if (s->bps == 2) return *(const uint16_t *)(s->base + off);
+    return is_adc(s) ? adc_code(s->base[off]) : s->base[off];
 }
 
 static uint64_t window_start(const stream_t *s) { return s->abs_total - s->length; }
@@ -712,7 +726,10 @@ uint32_t capture_read_chunk(read_ctx_t *r, uint8_t *dst, uint32_t max) {
             if (len > s->bytes - off) len = s->bytes - off;
             if (len > max - n) len = (max - n) / s->bps * s->bps;
             if (!len) break;
-            memcpy(dst + n, s->base + off, len);
+            if (is_adc(s) && ADC_BITS_REVERSED)
+                for (uint32_t i = 0; i < len; i++) dst[n + i] = (uint8_t)adc_code(s->base[off + i]);
+            else
+                memcpy(dst + n, s->base + off, len);
             n += len;
             r->next += len / s->bps;
         }
