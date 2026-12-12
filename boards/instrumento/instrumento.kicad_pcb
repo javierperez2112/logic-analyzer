@@ -53485,7 +53485,7 @@
 			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "c3e7e217-1c88-475b-b5e5-a4e4c4c45ca2")
+			(uuid "3fc5b218-2170-4d49-9dbf-53bd20fd82e5")
 			(effects
 				(font
 					(size 1 1)
@@ -53498,7 +53498,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1b9c1dba-b802-4878-aa37-5e9b76d29229")
+			(uuid "d10a2725-a155-4a2e-888e-c0aeac1de526")
 			(effects
 				(font
 					(size 1 1)
@@ -53511,7 +53511,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b4736185-c30b-40d2-94d8-ede7a5cf1d81")
+			(uuid "9460f8d3-e551-47da-a7f3-76d3dd1d05b0")
 			(effects
 				(font
 					(size 1 1)
@@ -53524,7 +53524,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d7fd2c10-2d78-4898-8ad9-ce88535a72e5")
+			(uuid "ad3ac6f6-7ccf-4a29-9576-11a3c049dcf5")
 			(effects
 				(font
 					(size 1 1)
@@ -66024,30 +66024,6 @@
 		(uuid "c6e1c0df-b0e3-4cc5-8466-c0c6a1e8525b")
 	)
 	(segment
-		(start 67.5 61.25)
-		(end 67.5 60.5)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "4fc1233f-e4c7-4a71-9f85-17a9df4f210e")
-	)
-	(segment
-		(start 67.15 60.15)
-		(end 67.15 59.275)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "5febfeed-15f5-43d7-8491-98201c460c0a")
-	)
-	(segment
-		(start 67.5 60.5)
-		(end 67.15 60.15)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "8387b210-1317-4621-9bd0-ad89542a57a3")
-	)
-	(segment
 		(start 64.025 53.8)
 		(end 64.025 55)
 		(width 0.2)
@@ -66614,30 +66590,6 @@
 		(layer "B.Cu")
 		(net "/MCU y USB/RUN")
 		(uuid "88e34e97-84ad-4b3e-ba01-a17dc57f7813")
-	)
-	(segment
-		(start 67.1 61.25)
-		(end 67.1 62.95)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "/MCU y USB/XIN")
-		(uuid "1aa828a5-4083-4055-8308-dc833aef18ec")
-	)
-	(segment
-		(start 67.1 61.708026)
-		(end 67.1 61.25)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "/MCU y USB/XIN")
-		(uuid "94edba6c-ecd6-4a4d-b09e-29133dac344e")
-	)
-	(via
-		(at 67.1 62.95)
-		(size 0.6)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "/MCU y USB/XIN")
-		(uuid "d2a50a64-17d2-4cba-ad29-64d5be464c8b")
 	)
 	(segment
 		(start 65.9 61.25)
